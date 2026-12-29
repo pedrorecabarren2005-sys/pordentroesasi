@@ -14,7 +14,7 @@ function fs(fill,lw=6,st=INK){if(fill){c.fillStyle=fill;c.fill()}if(lw){c.lineWi
 function rr(x,y,w,h,r,fill,lw=6,st=INK){c.beginPath();c.roundRect(x,y,w,h,r);fs(fill,lw,st)}
 function ci(x,y,r,fill,lw=6,st=INK){c.beginPath();c.arc(x,y,Math.max(r,0),0,7);fs(fill,lw,st)}
 function T(s,x,y,sz,fill='#fff',o={}){c.font=`900 ${sz}px Montserrat`;c.textAlign=o.al||'center';c.textBaseline='middle';c.lineJoin='round';if(o.sw!==0){c.strokeStyle=o.st||INK;c.lineWidth=o.sw||sz*.24;c.strokeText(s,x,y)}c.fillStyle=fill;c.fillText(s,x,y)}
-function tag(s,x,y,sz,k=1,bg=INK,fg='#fff'){if(k<=0)return;c.save();c.translate(x,y);const e=back(k);c.scale(e,e);c.font=`900 ${sz}px Montserrat`;const w=c.measureText(s).width+sz*1.1;rr(-w/2,-sz*.85,w,sz*1.7,sz*.42,bg,5,'#fff');T(s,0,sz*.05,sz,fg,{sw:0});c.restore()}
+function tag(s,x,y,sz,k=1,bg=INK,fg='#fff'){c.font=`900 ${sz}px Montserrat`;{const L=c.measureText(s).width+sz*.9,M=2*Math.min(x,W-x)-140;if(x>200&&x<W-200&&L>M)sz*=M/L}if(k<=0)return;c.save();c.translate(x,y);const e=back(k);c.scale(e,e);c.font=`900 ${sz}px Montserrat`;const w=c.measureText(s).width+sz*1.1;rr(-w/2,-sz*.85,w,sz*1.7,sz*.42,bg,5,'#fff');T(s,0,sz*.05,sz,fg,{sw:0});c.restore()}
 function leader(x0,y0,x1,y1,k=1){if(k<=0)return;c.beginPath();c.moveTo(x0,y0);c.lineTo(lerp(x0,x1,k),lerp(y0,y1,k));fs(null,12);fs(null,6,'#fff');ci(x0,y0,9,'#fff',4)}
 function arrow(x,y,a,len,w,col,k=1){if(k<=0)return;c.save();c.translate(x,y);c.rotate(a);const L=len*back(k),h=w*1.5;P([[0,-w/2],[L-h,-w/2],[L-h,-w*1.1],[L,0],[L-h,w*1.1],[L-h,w/2],[0,w/2]]);fs(col,7);c.restore()}
 // tubo con aceite que corre

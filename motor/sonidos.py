@@ -1,9 +1,9 @@
 """python3 motor/sonidos.py videos/NNN-nombre  -> mezcla.wav (voz + efectos de guion.json)
-sonidos: [tipo, frase, palabra, repetición, duración]. Tipos: pop golpe metal error conteo hidraulico chorro motor(solo frase)"""
-import sys,json,re,unicodedata,numpy as np,soundfile as sf
+sonidos: [tipo, frase, palabra, repetición, duración]. Reales (motor/efectos/reales, el pico cae justo en la palabra; 6.º valor = volumen): portazo choque fierro fierro2 lata resorte resorte2 vidrio explota martillo madera cruje gong chapuzon burbuja plop maquina herramienta puerta bien mal duda tic papel llave. Fabricados: pop golpe metal error conteo hidraulico chorro motor(solo frase)"""
+import os,sys,json,re,unicodedata,numpy as np,soundfile as sf
 from scipy.signal import butter,sosfilt,resample_poly
 C=sys.argv[1].rstrip('/');G=json.load(open(C+'/guion.json'));D=json.load(open(C+'/tiempos.json'))
-SR=48000;N=int(D['total']*SR);y=np.zeros(N);R=np.random.default_rng(4);S=[s['a'] for s in D['scenes']]+[D['total']]
+EF=os.path.join(os.path.dirname(os.path.abspath(__file__)),'efectos/reales');SR=48000;N=int(D['total']*SR);y=np.zeros(N);R=np.random.default_rng(4);S=[s['a'] for s in D['scenes']]+[D['total']]
 nz=lambda s:re.sub(r'[^a-z0-9]','',unicodedata.normalize('NFD',s.lower()).encode('ascii','ignore').decode())
 at=lambda s,w,n=0:[q['t'] for q in D['words'] if q['s']==s and nz(q['w'])==nz(w)][n]
 bp=lambda x,a,b:sosfilt(butter(2,[a,b],'band',fs=SR,output='sos'),x)
@@ -109,6 +109,7 @@ for q in G.get('sonidos',[]):
     elif k=='hidraulico':put(hid(d),t,.08)
     elif k=='chorro':e=T(d);put(bp(R.normal(size=len(e)),3000,9000)*np.minimum(1,np.minimum(e/.05,(d-e)/.2)),t-.1,.075)
     elif k=='miau':x,q2=sf.read('motor/efectos/miau.wav');x=x if x.ndim==1 else x.mean(1);x=resample_poly(x,SR,q2);x/=abs(x).max();put(x,t,.62)
+    elif os.path.exists(f'{EF}/{k}.ogg'):x,_=sf.read(f'{EF}/{k}.ogg');put(x,t-np.argmax(abs(x)>.3*abs(x).max())/SR,(q[5] if len(q)>5 else 1)*.8)
     else:sys.exit('sonido desconocido: '+k)
 def musica(bpm=94):
     # base suave propia: acordes, bajo, bombo y platillo

@@ -5,11 +5,12 @@ from playwright.sync_api import sync_playwright
 M=os.path.dirname(os.path.abspath(__file__));C=sys.argv[1].rstrip('/');D3=os.path.exists(C+'/escena3d.js')
 def pagina(p):
     ch=shutil.which('google-chrome') or shutil.which('chromium');b=p.chromium.launch(executable_path=ch,args=['--no-sandbox']+(['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist'] if D3 else []));g=b.new_page();E=[]
-    g.on('pageerror',lambda e:E.append(str(e)));g.set_content('<body></body>');g.evaluate('x=>{window.TL=x}',json.load(open(C+'/tiempos.json')))
+    g.on('pageerror',lambda e:E.append(str(e)));g.set_content('<body></body>');g.evaluate('x=>{window.TL=x}',json.load(open(C+'/tiempos.json')));g.evaluate('x=>{window.SON=x}',json.load(open(C+'/guion.json')).get('sonidos',[]))
     
     if D3:
         cu='window.MOV='+open(M+'/mov/mov.json').read()+';'+open(M+'/cuerpo.js').read() if 'Cuerpo(' in open(C+'/escena3d.js').read() else ''
-        g.add_script_tag(content=open(M+'/tres.js').read()+cu+open(C+'/escena3d.js').read())
+        es=open(C+'/escena3d.js').read();pz=''.join(open(M+'/piezas/'+f).read() for f in sorted(os.listdir(M+'/piezas')) if f.endswith('.js')) if 'Motor4(' in es or '/*piezas*/' in es else ''
+        g.add_script_tag(content=open(M+'/tres.js').read()+cu+pz+es)
         import re;md=sorted(set(re.findall(r"Modelo\(E,'(\w+)'",open(C+'/escena3d.js').read())))
         if md:g.add_script_tag(content=open(M+'/vendor/gltf.js').read()+open(M+'/modelos.js').read())
         g.evaluate('x=>{window._MD=x}',{n:base64.b64encode(open(f'{M}/modelos/{n}.glb','rb').read()).decode() for n in md})

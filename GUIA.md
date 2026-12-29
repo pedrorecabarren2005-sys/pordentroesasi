@@ -124,6 +124,38 @@ Pedro lo mandó como referencia. Se copia el método, nunca sus dibujos, frases 
 - Al final se arma todo de nuevo y se ve completo.
 - Duración: hasta 126 s si cada 5 a 8 s aparece un problema nuevo.
 
+## Receta "inventado con un palo" (reel de frenos completo, 126 s, 363 mil me gusta)
+Se copia el método, nunca dibujos, frases ni personajes. Plantilla para el guion:
+1. **0 a 9 s, la solución más tonta ya andando** (frenar con la chancla). Funciona un segundo, se sube la exigencia ("a 60 por hora") y sale pésimo, con choque y todo.
+2. **Cada invento arregla justo lo que falló antes y crea el problema siguiente.** La cadena: chancla se quema → taco de madera se come la llanta → disco de fierro prende el taco → pastilla aguanta → falta quien la apriete → pedal y mangueras → falta fuerza → servofreno → se traba la rueda → ABS → la pastilla se gasta → lengüeta que chilla.
+3. Un problema nuevo cada 5 a 12 s. Cada falla: timbre rojo de 2 a 4 palabras, y rebobinado.
+4. **Un chiste que vuelve:** choca contra la misma casa dos veces ("¡otra vez la tele!"). La segunda vez da más risa que la primera. Elegir uno por video.
+5. Mismo auto y misma calle siempre. Auto transparente. Título arriba con la palabra clave amarilla.
+6. Números que se ven (10 mm → 2 mm → 0, 15 veces por segundo).
+7. **Cierre útil:** "si chilla, revisa tus pastillas". Después se arma todo de nuevo: "construiste los frenos".
+Tema elegido por amplitud: en el mismo canal, lo que todos conocen (limpiaparabrisas 1 M) le gana 10 veces a lo de nicho (diésel desbocado 106 mil).
+
+## Receta del chistoso exagerado (3 reels que mandó Pedro, vistos cuadro a cuadro, 29 dic 2026)
+**Castor (27 s) y excavadora con tacones (22 s), misma cuenta. Partes iguales:**
+1. 0 a 10 s: dato REAL y rápido, con pregunta falsa ("¿se los lava? De hecho, no: es hierro"). Eso lo hace compartible: "mira, sabías que...".
+2. Segundo 9 a 16: la bisagra, "¿pero qué pasaría si...?" (mordiera metal, usara tacones).
+3. **Escalera:** la misma idea crece cada 1,5 a 2 s: un diente, "más", "¡y MÁS!", "¡Y MÁÁÁS!". El texto crece con ella y pasa de blanco a amarillo a rojo.
+4. Cambio de escala: cara → bosque → planeta partido en dos. Siempre un peldaño más de lo que uno espera.
+5. Nombre tonto que se queda pegado ("castor sierra", "excavadiva"). Es lo que la gente comenta.
+6. Termina en lo más alto, sin explicar ni despedirse.
+**Motivación (17 s, 554 mil me gusta):** 11 s serios de consejos sanos, un segundo y medio de silencio con cara seria, y remate seco al revés. El silencio antes del remate es la mitad del chiste.
+Reglas: el objeto o animal tiene cara y reacciona (mucha risa está en la reacción); agacharse antes del golpe; aplastar y estirar; nada de sangre; humor sin burlarse de cómo es la gente.
+**Herramientas:** poner `/*piezas*/` en escena3d.js y `X=Exagera(E)`: `X.carita(s).pon({ojos,mira,cejas,boca,parpado})` le pone cara a cualquier cosa, `X.anticipa`, `X.gelatina`, `X.estira`, `X.tiembla`, `X.pedazos`, `X.polvo` (atrás del personaje, no en la cara), `X.onda`. En escenas.js: `gritazo(t,t0,'¡MÁS!',nivel 0..3,{y})` y `rayasVel(t,1)`. El grito va arriba (y=470) si tapa la cara. Ejemplo completo en videos/_ejemplos/tostadora.js.
+
+## Sonidos reales (29 dic 2026)
+25 sonidos CC0 en motor/efectos/reales, se usan igual que los otros en guion.json: `["portazo",escena,"palabra",corrimiento,duración,volumen]`. El golpe cae justo en la palabra. Efectos unos 6 dB bajo la voz, música 18 a 20 dB bajo la voz, un sonido principal a la vez, y uno que sube antes de cada revelación. Pedro todavía no los escucha: ajustar cuando opine.
+
+## Cámara viva, medidor y motor de 4 cilindros (29 dic 2026)
+- `window.VIVO2D=1` en escenas.js: la cámara 2D respira, se acerca, y se sacude en los golpes. Más estela en lo rápido. Usarlo en todos los 2D nuevos.
+- `medidor(t,'AGARRE',[[0,10],[2.4,45]],{mal:'bajo'})`: reloj que muestra qué tan bien funciona cada solución. Muy bueno para la receta del palo.
+- `tag()` se achica solo para no salirse.
+- `M4=Motor4(E); M4.gira(ang)`: motor de 4 cilindros armado desde cero, orden 1-3-4-2, árbol de levas a mitad de vueltas. Usar para sincronización, válvulas, compresión y bujías.
+
 ## Publicar (desde el 29 dic 2026)
 Metricool gratis permite 20 publicaciones al mes contando cada red: se acabó en diciembre. Instagram se publica por vidIQ: subir el video con su enlace de GitHub, crear el borrador y programarlo (0 créditos), a una hora de distancia o más entre videos.
 
@@ -184,3 +216,4 @@ Pedro: "la idea es que tú mismo te des cuenta que pega y que no y con eso hacer
 
 ### Bitácora
 - 29 dic 2026: primera pista, con videos de 7 a 14 horas, todavía sin 24 h: van arriba check engine (12 compartidos), escáner (18 guardados) y excavadora. Son "¿qué le pasa a mi auto?" y "te mintieron". Abajo, diferencial, Maykol BM y frenos.
+- 29 dic 2026 (tarde): la amplitud del tema manda (algo que todos usan). Empezar con una persona o cosa haciendo mal el trabajo de la pieza. Los chistosos parten con dato real y escalan cada 2 s.

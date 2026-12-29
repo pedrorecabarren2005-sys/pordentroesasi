@@ -1,4 +1,13 @@
 # Temas
+## Chistosos exagerados con dato real primero (receta en GUIA.md)
+- [ ] La tostadora: un electroimán la aguanta abajo y un resorte la suelta. ¿Y si el resorte fuera más fuerte? Techo, nubes, la luna. (escena ya modelada: videos/_ejemplos/tostadora.js)
+- [ ] El camaleón cambia de color según cómo está. ¿Y si se equivocara de color?
+- [ ] La aspiradora no chupa: el aire de afuera empuja. ¿Y si no pararas? El perro, el sillón, la casa.
+- [ ] El pez globo se infla con agua. ¿Y si no supiera parar?
+- [ ] La bocina del auto son dos platitos que vibran. ¿Y si fuera más fuerte?
+## Inventado con un palo, cosas que todos usan
+- [ ] El limpiaparabrisas  - [ ] El cinturón de seguridad  - [ ] El cierre de la ropa  - [ ] El paraguas  - [ ] La llave del agua
+
 - [x] 001 Cómo una excavadora levanta toneladas usando solo aceite
 - [ ] Por qué se quema una bomba de pozo
 - [x] 002 Qué pasa dentro de un motor diésel cuando baja la presión de aceite
