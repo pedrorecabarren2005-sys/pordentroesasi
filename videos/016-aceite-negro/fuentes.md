@@ -1,0 +1,4 @@
+- AMSOIL y NAPA: detergentes y dispersantes mantienen el hollín en suspensión; el color no indica que esté malo; en diésel se oscurece muy rápido.
+- SlashGear, BGR, Jalopnik: cambiar por kilómetros o tiempo del manual, no por color.
+- Engineerfix, Rick's: aspecto lechoso = refrigerante o agua; brillo metálico = desgaste; olor a combustible = dilución.
+- Matiz: un poco de aspecto lechoso solo en la tapa puede ser condensación por viajes cortos; por eso el video dice "puede haber".

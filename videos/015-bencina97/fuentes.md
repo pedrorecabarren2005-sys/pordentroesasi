@@ -1,0 +1,4 @@
+- FTC, "Paying Premium for High Octane Gasoline?": el octanaje mide la resistencia a la detonación; usar más del que pide el manual no aporta, salvo que el motor golpee.
+- AAA (pruebas citadas por NPR, CNN y CBS): sin mejora relevante de potencia ni consumo en autos que piden bencina corriente.
+- Scientific American, Motor1 y Car and Driver: motores turbo o de alta compresión atrasan el encendido con bencina de menos octanos y pierden potencia.
+- "Ni un caballo más" se aplica a autos que piden 93; algunos motores con sensor de golpeteo ganan un poco con más octanos.

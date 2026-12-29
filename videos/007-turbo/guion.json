@@ -4,11 +4,17 @@
  "pausa": 0.5,
  "frases": [
   "Si le echas viento a las brasas con un cartón, ¡ya tienes un turbo! Más aire, más fuego, más fuerza. Quédate, que al final te digo cómo lo matan sin darse cuenta.",
+  "¿Y qué tiene que ver un asado con tu auto? Mira debajo del capó. Adentro del motor también hay un fuego. El pistón baja, y traga aire. Le echan un chorrito de bencina. Salta la chispa, y ¡pum! Esa explosión empuja el pistón, y el pistón mueve las ruedas.",
+  "Pero el motor traga solo el aire que le cabe. Y si le echas más bencina sin más aire, no se quema entera: se ahoga, igual que las brasas. ¿Quieres más fuerza? Tienes que meterle más aire. ¡Igual que con el cartón!",
   "Pero tu motor traga aire cincuenta veces por segundo, y tu brazo no aguanta. Entonces, pones una rueda con aspas, que empuja el aire hacia adentro. Ese es el compresor.",
+  "¡Pero ojo! Si traga aire, ¡también traga tierra! Y una piedrita, a esa velocidad, ¡te hace pedazos las aspas! ¿Y si lo tapamos? ¡No po, se ahoga el motor! Entonces, le pones un papel plisado, lleno de microporos: ¡el aire pasa, y el polvo y las piedritas se quedan afuera! ¡Ese es el filtro de aire!",
   "Pero alguien la tiene que hacer girar. Y mira qué desperdicio: el motor bota gases calientes, con toda la fuerza, por el escape. Entonces, pones otra rueda ahí, y las unes con un eje. Esa es la turbina. ¡El humo que sale, mete el aire que entra!",
+  "¿Y dónde va el turbo en tu auto? Pegado al motor, justo donde salen los gases del escape.",
   "Pero gira a ciento cincuenta mil vueltas por minuto. Un rodamiento común se funde. Entonces, haces que el eje flote en aceite. Esos son los bujes.",
   "Pero al apretar el aire, se calienta, como el bombín de la bici. Y el aire caliente trae menos oxígeno. Entonces, lo enfrías en un radiador antes de que entre. Ese es el intercooler.",
+  "¿Y ese dónde va? En muchos autos va adelante, detrás del parachoques, donde le pega el viento cuando andas. El aire sale del turbo, pasa por ahí, se enfría, y recién entra al motor.",
   "Pero lo más loco es que el turbo no sabe parar. Más gases, más vueltas, y más gases, ¡hasta que revienta el motor! Entonces, le haces una puertita, que se abre sola y suelta lo que sobra. Esa es la wastegate.",
+  "Pero falta un problema: pisas, y no pasa nada. A pocas vueltas salen pocos gases, y la rueda casi no gira. Ese es el famoso hoyo del turbo. ¿Qué haces con una manguera sin fuerza? Le tapas la punta con el dedo. Entonces, le pones aletas alrededor a la turbina. A pocas vueltas se cierran, y el gas entra finito, con fuerza. A muchas vueltas se abren, y pasa todo. Y como también controlan la presión, ¡chao, wastegate! Esa es la geometría variable.",
   "Hasta que un día llegas rajado de la carretera, y apagas el motor altiro. El turbo queda al rojo, y sin aceite nuevo. El aceite se quema, se hace carbón, y se come los bujes. ¿Las señales? Silba raro, bota humo azul, y pierde fuerza.",
   "Así que déjalo un minuto en ralentí antes de cortar, y cambia el aceite a tiempo. ¡Felicidades! Construiste un turbo. Mándaselo a ese amigo que llega rajado, y corta el motor altiro."
  ],
@@ -52,241 +58,495 @@
   ],
   [
    "error",
-   1,
+   3,
    "brazo"
   ],
   [
    "pop",
-   1,
+   3,
    "rueda"
   ],
   [
    "silbido",
-   1,
+   3,
    "empuja",
    0,
    1.6
   ],
   [
    "golpe",
-   1,
+   3,
    "compresor"
   ],
   [
    "motor",
-   1
+   3
   ],
   [
    "pop",
-   2,
+   5,
    "desperdicio"
   ],
   [
    "chorro",
-   2,
+   5,
    "calientes",
    0,
    1.6
   ],
   [
    "pop",
-   2,
+   5,
    "otra"
   ],
   [
    "metal",
-   2,
+   5,
    "unes"
   ],
   [
    "golpe",
-   2,
+   5,
    "turbina"
   ],
   [
    "silbido",
-   2,
+   5,
    "humo",
    0,
    2.2
   ],
   [
    "motor",
-   2
+   5
   ],
   [
    "silbido",
-   3,
+   7,
    "gira",
    0,
    1.8
   ],
   [
    "conteo",
-   3,
+   7,
    "cincuenta",
    0,
    0.9
   ],
   [
    "error",
-   3,
+   7,
    "funde"
   ],
   [
    "pop",
-   3,
+   7,
    "flote"
   ],
   [
    "golpe",
-   3,
+   7,
    "bujes"
   ],
   [
    "pop",
-   4,
+   8,
    "calienta"
   ],
   [
    "pop",
-   4,
+   8,
    "bombin"
   ],
   [
    "error",
-   4,
+   8,
    "menos"
   ],
   [
    "metal",
-   4,
+   8,
    "radiador"
   ],
   [
    "chorro",
-   4,
+   8,
    "radiador",
    0,
    1.4
   ],
   [
    "golpe",
-   4,
+   8,
    "intercooler"
   ],
   [
    "golpe",
-   5,
+   10,
    "loco"
   ],
   [
    "silbido",
-   5,
+   10,
    "mas",
    1,
    2.4
   ],
   [
    "brap",
-   5,
+   10,
    "revienta"
   ],
   [
    "golpe",
-   5,
+   10,
    "revienta"
   ],
   [
    "pop",
-   5,
+   10,
    "puertita"
   ],
   [
    "chorro",
-   5,
+   10,
    "suelta",
    0,
    1.2
   ],
   [
    "golpe",
-   5,
+   10,
    "wastegate"
   ],
   [
    "acelera",
-   6,
+   12,
    "llegas",
    0,
    1.5
   ],
   [
    "error",
-   6,
+   12,
    "apagas"
   ],
   [
    "golpe",
-   6,
+   12,
    "rojo"
   ],
   [
    "pop",
-   6,
+   12,
    "carbon"
   ],
   [
    "silbido",
-   6,
+   12,
    "silba",
    0,
    1
   ],
   [
    "chorro",
-   6,
+   12,
    "humo",
    0,
    1
   ],
   [
    "error",
-   6,
+   12,
    "pierde"
   ],
   [
    "pop",
-   7,
+   13,
    "minuto"
   ],
   [
    "pop",
-   7,
+   13,
    "aceite"
   ],
   [
    "golpe",
-   7,
+   13,
    "felicidades"
   ],
   [
    "silbido",
-   7,
+   13,
    "felicidades",
    0,
    1.8
   ],
   [
    "pop",
-   7,
+   13,
    "mandaselo"
   ],
   [
    "pop",
-   7,
+   13,
    "corta"
+  ],
+  [
+   "pop",
+   1,
+   "debajo"
+  ],
+  [
+   "chorro",
+   1,
+   "fuego",
+   0,
+   1
+  ],
+  [
+   "chorro",
+   1,
+   "traga",
+   0,
+   0.8
+  ],
+  [
+   "pop",
+   1,
+   "chorrito"
+  ],
+  [
+   "metal",
+   1,
+   "chispa"
+  ],
+  [
+   "golpe",
+   1,
+   "pum"
+  ],
+  [
+   "brap",
+   1,
+   "pum"
+  ],
+  [
+   "motor",
+   1
+  ],
+  [
+   "acelera",
+   1,
+   "mueve",
+   0,
+   1.2
+  ],
+  [
+   "pop",
+   2,
+   "bencina"
+  ],
+  [
+   "error",
+   2,
+   "ahoga"
+  ],
+  [
+   "pop",
+   2,
+   "fuerza"
+  ],
+  [
+   "golpe",
+   2,
+   "carton"
+  ],
+  [
+   "pop",
+   6,
+   "turbo"
+  ],
+  [
+   "metal",
+   6,
+   "pegado"
+  ],
+  [
+   "chorro",
+   6,
+   "gases",
+   0,
+   1
+  ],
+  [
+   "pop",
+   9,
+   "donde"
+  ],
+  [
+   "metal",
+   9,
+   "parachoques"
+  ],
+  [
+   "chorro",
+   9,
+   "viento",
+   0,
+   1.4
+  ],
+  [
+   "pop",
+   9,
+   "turbo"
+  ],
+  [
+   "pop",
+   9,
+   "enfria"
+  ],
+  [
+   "pop",
+   9,
+   "entra"
+  ],
+  [
+   "acelera",
+   11,
+   "pisas",
+   0,
+   1
+  ],
+  [
+   "error",
+   11,
+   "nada"
+  ],
+  [
+   "pop",
+   11,
+   "pocos"
+  ],
+  [
+   "golpe",
+   11,
+   "hoyo"
+  ],
+  [
+   "chorro",
+   11,
+   "manguera",
+   0,
+   1
+  ],
+  [
+   "chorro",
+   11,
+   "dedo",
+   0,
+   1.2
+  ],
+  [
+   "metal",
+   11,
+   "aletas"
+  ],
+  [
+   "metal",
+   11,
+   "cierran"
+  ],
+  [
+   "silbido",
+   11,
+   "finito",
+   0,
+   1.6
+  ],
+  [
+   "metal",
+   11,
+   "abren"
+  ],
+  [
+   "silbido",
+   11,
+   "pasa",
+   1,
+   1.4
+  ],
+  [
+   "pop",
+   11,
+   "chao"
+  ],
+  [
+   "golpe",
+   11,
+   "geometria"
+  ],
+  [
+   "golpe",
+   4,
+   "ojo"
+  ],
+  [
+   "chorro",
+   4,
+   "tierra",
+   0,
+   1
+  ],
+  [
+   "metal",
+   4,
+   "piedrita"
+  ],
+  [
+   "error",
+   4,
+   "pedazos"
+  ],
+  [
+   "golpe",
+   4,
+   "pedazos"
+  ],
+  [
+   "pop",
+   4,
+   "tapamos"
+  ],
+  [
+   "metal",
+   4,
+   "tapamos"
+  ],
+  [
+   "error",
+   4,
+   "ahoga"
+  ],
+  [
+   "pop",
+   4,
+   "papel"
+  ],
+  [
+   "chorro",
+   4,
+   "pasa",
+   0,
+   1
+  ],
+  [
+   "golpe",
+   4,
+   "filtro"
   ]
  ],
- "texto": "Si le echas viento a las brasas con un cartón, ya tienes un turbo 🔥💨\n\nPieza por pieza: compresor, turbina, bujes, intercooler y wastegate. Y al final, cómo lo matan sin darse cuenta.\n\n⚠️ Silba raro, bota humo azul o pierde fuerza: revísalo.\n⏱️ Después de andar fuerte, déjalo un minuto en ralentí antes de cortar.\n\n👇 Mándaselo a ese amigo que llega rajado y corta el motor altiro\n\n#turbo #mecanica #autos #comofunciona #sabiasque"
+ "texto": "Si le echas viento a las brasas con un cartón, ya tienes un turbo 🔥💨\n\n¿Qué tiene que ver un asado con tu auto? Los dos son un fuego: más aire, más fuerza.\n\nTe muestro cada pieza y dónde va en el auto: compresor, filtro, turbina, bujes, intercooler, wastegate y geometría variable. Y al final, cómo lo matan sin darse cuenta.\n\n⚠️ Silba raro, bota humo azul o pierde fuerza: revísalo.\n⏱️ Después de andar fuerte, déjalo un minuto en ralentí antes de cortar.\n\n👇 Mándaselo a ese amigo que llega rajado y corta el motor altiro\n\n#turbo #mecanica #autos #comofunciona #sabiasque",
+ "kit": 1
 }

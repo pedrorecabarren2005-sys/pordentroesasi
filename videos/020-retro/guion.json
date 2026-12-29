@@ -1,0 +1,112 @@
+{
+ "titulo": "La retroexcavadora retro",
+ "musica": 0.0,
+ "pausa": 1.2,
+ "kit": 1,
+ "frases": [
+  "¿Sabes por qué se llama retroexcavadora? Porque adelante, carga. Y con el brazo de atrás, excava hacia atrás. O sea: ¡retro! Pero, ¿qué pasaría, si fuera retro... de verdad?",
+  "¡Le sale un afro! ¡Se pone lentes! ¡Y el balde se transforma en una bola disco!",
+  "¡Retro! ¡Excavadora! ¡Retroexcavadoraaa!",
+  "¡Un hoyito para la izquierda! ¡Un hoyito para la derecha! ¡Y el jefe, descontándole el día!"
+ ],
+ "sonidos": [
+  [
+   "motor",
+   0
+  ],
+  [
+   "pop",
+   0,
+   "llama"
+  ],
+  [
+   "hidraulico",
+   0,
+   "adelante",
+   0,
+   1.2
+  ],
+  [
+   "hidraulico",
+   0,
+   "brazo",
+   0,
+   2
+  ],
+  [
+   "pop",
+   0,
+   "retro"
+  ],
+  [
+   "error",
+   0,
+   "pero"
+  ],
+  [
+   "golpe",
+   0,
+   "verdad"
+  ],
+  [
+   "golpe",
+   1,
+   "afro"
+  ],
+  [
+   "pop",
+   1,
+   "afro"
+  ],
+  [
+   "golpe",
+   1,
+   "lentes"
+  ],
+  [
+   "pop",
+   1,
+   "lentes"
+  ],
+  [
+   "golpe",
+   1,
+   "bola"
+  ],
+  [
+   "conteo",
+   1,
+   "transforma",
+   0,
+   0.7
+  ],
+  [
+   "disco",
+   2,
+   "retro",
+   0,
+   9.4
+  ],
+  [
+   "golpe",
+   3,
+   "izquierda"
+  ],
+  [
+   "golpe",
+   3,
+   "derecha"
+  ],
+  [
+   "error",
+   3,
+   "jefe"
+  ],
+  [
+   "error",
+   3,
+   "dia"
+  ]
+ ],
+ "texto": "La RETRO-excavadora 🕺🚜🪩\n\nSe llama así porque el brazo de atrás excava hacia atrás... o eso es lo que te quieren hacer creer.\n\n👇 Etiqueta al operador que baila en la pega\n\n#retroexcavadora #maquinariapesada #humorchileno #disco #animacion3d"
+}

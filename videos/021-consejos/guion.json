@@ -1,0 +1,101 @@
+{
+ "titulo": "Consejos automotrices",
+ "musica": 0.3,
+ "pausa": 1.2,
+ "kit": 1,
+ "frases": [
+  "¿Sabías que si le cambias el aceite a tiempo, le revisas los frenos, le inflas bien los neumáticos, lo lavas todos los domingos, le echas cera, y lo estacionas bien lejos, para que nadie lo toque...",
+  "igual te lo van a rayar en el supermercado?",
+  "Sígueme, para más consejos automotrices."
+ ],
+ "sonidos": [
+  [
+   "chorro",
+   0,
+   "aceite",
+   0,
+   1
+  ],
+  [
+   "pop",
+   0,
+   "aceite"
+  ],
+  [
+   "pop",
+   0,
+   "frenos"
+  ],
+  [
+   "chorro",
+   0,
+   "inflas",
+   0,
+   0.4
+  ],
+  [
+   "chorro",
+   0,
+   "bien",
+   0,
+   0.4
+  ],
+  [
+   "pop",
+   0,
+   "neumaticos"
+  ],
+  [
+   "chorro",
+   0,
+   "lavas",
+   0,
+   1.4
+  ],
+  [
+   "pop",
+   0,
+   "domingos"
+  ],
+  [
+   "conteo",
+   0,
+   "cera",
+   0,
+   0.5
+  ],
+  [
+   "pop",
+   0,
+   "lejos"
+  ],
+  [
+   "error",
+   1,
+   "igual"
+  ],
+  [
+   "golpe",
+   1,
+   "van"
+  ],
+  [
+   "rayon",
+   1,
+   "van",
+   0,
+   1.0
+  ],
+  [
+   "golpe",
+   1,
+   "supermercado"
+  ],
+  [
+   "pop",
+   2,
+   "sigueme"
+  ]
+ ],
+ "texto": "Consejos automotrices que te van a cambiar la vida 🧽✨🛒\n\n👇 Etiqueta al que se estaciona a tres cuadras de la entrada\n\n#autos #humorchileno #consejos #supermercado #animacion3d"
+}

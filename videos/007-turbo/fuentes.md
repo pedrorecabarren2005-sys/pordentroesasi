@@ -7,3 +7,5 @@
 - Humo azul, silbido, falta de fuerza: MAHLE y Cummins, https://www.cummins.com/sites/default/files/2019-04/5544148_0718.pdf
 - 50 aspiraciones por segundo: motor de 4 cilindros a 1.500 rpm (cálculo).
 - Simplificado: un cilindro, wastegate externa, eje con bujes (hay turbos con rodamientos de bolas).
+- Geometría variable: aletas que se cierran a bajas vueltas y se abren a altas (Garrett VNT, https://www.garrettmotion.com/turbocharger-technology/how-a-turbo-works/broadest-turbo-range/vnt-turbochargers). Puede eliminar la wastegate externa (patente US 6729134); algunos igual la llevan (US 8191368).
+- Motor atravesado: turbo hacia el frente, corrección de Pedro (técnico). En otros autos va al revés.
