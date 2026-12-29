@@ -183,6 +183,15 @@ Reglas: el objeto o animal tiene cara y reacciona (mucha risa está en la reacci
 - `MU=Mundo(E)`: `MU.cielo('dia'|'tarde'|'noche')` (llamarlo primero), `MU.nubes(7)`, `MU.pasto(1400,18,{calle:[z,ancho]})`, `MU.calle({z,an})`, `MU.barrio(7,-7)`, `MU.taller({y})`, y en cada cuadro `MU.t(t)`.
 - Sonidos propios de dibujo animado: pito_sube, pito_baja, boing, boing_chico, bocina, salpica, xilo_sube, xilo_baja, disco_raya, redoble, remate, golpazo, subida, grillos, aplauso, zas. `subida` y `redoble` terminan justo en la palabra.
 
+## Comercial falso (reel "inmunidad diplomática", 109 mil me gusta y 739 comentarios, lo mandó Pedro el 29 dic)
+Se toma una maña que todos odian y se vende como producto premium, con voz de locutor serio.
+1. 0 a 8 s: el invento con nombre rimbombante y focos de teatro. 2. Qué hace, con ejemplos que todos han sufrido. 3. "Además incluye..." (función absurda con reloj que miente: "cinco minutitos" → 45:00). 4. Requisitos: permiso NO, esfuerzo UN DEDO, caradura 99 %. 5. Remate que deja en vergüenza al que lo hace.
+- Se comenta porque todos conocen a uno. Cierre: "¿a quién conoces?".
+- Nunca copiar su botón ni sus frases: buscar otra maña (el intermitente, el que va pegado atrás, el que toca la bocina apenas da la verde, el carro del súper botado, "ya voy llegando").
+
+## Servicio puro (reel de filtro de cabina y aire acondicionado, 24 mil me gusta, 179 s, lo mandó Pedro el 29 dic)
+Un solo auto transparente y todo el sistema recorrido: filtro sucio → humedad → moho → qué hacer → no usar hidrolavadora en el condensador → apagar el A/C 2 o 3 minutos antes de llegar. Aguanta 3 minutos porque cada parte trae un consejo que se puede hacer hoy, gratis. Versión nuestra: 50 s, "si tu auto huele a calcetín al prender el aire".
+
 ## Calidad al publicar (29 dic 2026)
 - Pedro avisó que un video recién subido se veía mal. Medido: a los 18 minutos Instagram lo daba en 720x1280 y a los 35 minutos ya en 1080x1920. **Recién subido se ve peor y mejora solo.** Subir con tiempo antes de la hora fuerte.
 - El grano de imagen (17) se comía casi la mitad del peso y ensuciaba al comprimir. Quedó en 5 (apenas para que los degradados no hagan franjas). No volver a subirlo.

@@ -9,6 +9,13 @@ Tuyo + síntoma + "no todavía":
 - [ ] Si tu bomba de agua prende y apaga a cada rato (estanque sin aire)
 - [ ] Si se te corta la luz al prender el hervidor (automático)
 - [ ] Si el auto huele a huevo podrido
+Comercial falso (sarcasmo):
+- [ ] El intermitente: la función secreta de tu auto que casi nadie conoce
+- [ ] El que se pega atrás: "modo sombra"
+- [ ] La bocina de la luz verde: 0,2 segundos
+- [ ] "Ya voy llegando": el viaje en el tiempo
+Servicio puro:
+- [ ] Si tu auto huele a calcetín al prender el aire: filtro de cabina, moho y apagar el A/C antes de llegar
 Consejo con plan absurdo:
 - [ ] ¿Qué hacer si el vecino te tapa la salida con el auto? Tocarle el timbre... y no levantarlo con un electroimán de 14 toneladas
 - [ ] ¿Qué hacer si no te devuelven la herramienta que prestaste? Pedirla... y no mandar una excavadora anfibia
