@@ -9,7 +9,7 @@
 - [x] 004 Aire acondicionado del auto: hierve helado
 
 ## Turbo (Pedro, 28 dic)
-- [ ] 007 Construye un turbo desde cero (animación lista, falta juntar la voz)
+- [x] 007 Construye un turbo desde cero (hecho, falta aprobar)
 - [ ] ¿Por qué el turbo hace "stu-tu-tu"?
 - [ ] El hoyo del turbo: pisas y no pasa nada
 - [ ] Turbo contra motor grande: 1.0 contra 2.0
