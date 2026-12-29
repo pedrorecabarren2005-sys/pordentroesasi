@@ -263,3 +263,13 @@ Pedro: "la idea es que tú mismo te des cuenta que pega y que no y con eso hacer
 ### Bitácora
 - 29 dic 2026: primera pista, con videos de 7 a 14 horas, todavía sin 24 h: van arriba check engine (12 compartidos), escáner (18 guardados) y excavadora. Son "¿qué le pasa a mi auto?" y "te mintieron". Abajo, diferencial, Maykol BM y frenos.
 - 29 dic 2026 (tarde): la amplitud del tema manda (algo que todos usan). Empezar con una persona o cosa haciendo mal el trabajo de la pieza. Los chistosos parten con dato real y escalan cada 2 s.
+
+## Errores míos con los personajes 3D (29 dic 2026) y la regla que los evita
+- Dos manos izquierdas: la mano se hace por lado (`mano(1)` izquierda, `mano(-1)` derecha). El pulgar siempre queda hacia adelante con el brazo abajo.
+- Manos de maniquí: nunca abiertas y tiesas. `manos:'suelta'|'puno'|'agarra'|'apunta'|'abierta'` según lo que hace.
+- Mano que hace como que toca: usar `agarra:[izq,der]` con el punto real del objeto (timbre, volante, vidrio). Si `M.falta` da más de 0,02 el brazo no alcanza: acercar al personaje, no estirar el brazo.
+- Dedo que apunta: el índice va AL LADO del pulgar y el pulgar se ve. Al centro parece el dedo del medio. La uña va del lado contrario a la palma.
+- Cabeza flotando en un asiento o ventana: si se ve el volante, poner el cuerpo entero.
+- Tobillo que sale por la suela, boca que sobresale de perfil, hueco bajo el gorro, hombro que no sube con el brazo, pies flotando: arreglados en `cuerpo.js` y `actores.js`.
+- Antes de publicar algo con personajes: mirar `videos/_aud` (16 movimientos por delante, lado y atrás) si se tocó el cuerpo, y revisar en el video cada momento en que una mano toca algo. `motor/ayuda/audita_cuerpo.py` mide choques de brazos con los movimientos originales (no mide los pies ya corregidos).
+- Brazos en 2D (`brazo` de kit2d): el hombro va DENTRO de la polera y centrado con el cuerpo que se mueve; si queda afuera parece una píldora suelta. Ninguna mano por delante de un disco de corte.
