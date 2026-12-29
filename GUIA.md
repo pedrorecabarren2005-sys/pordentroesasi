@@ -74,3 +74,8 @@ Gancho, qué se llevan si se quedan, dato útil, bucle abierto ("pero eso no es 
 - Regla nuestra: decir "mándaselo a…" en los primeros 6 s, con un tipo de persona que todos conocen (el que anda con el check prendido).
 - Segundo formato, corto (35 a 50 s): lista numerada con un personaje. Ej.: "El que anda con el check prendido tiene estos 5 problemas".
 - Para cifras: es una comparación de dos videos y de temas distintos, no una prueba.
+
+## Personajes (corrección de Pedro: al Maykol "se le salía un brazo")
+- Todo brazo sale de un hombro con polera, tiene codo y mano con dedos. Nada flotando: ni manos, ni teléfonos, ni herramientas.
+- El que maneja va a la izquierda del auto. En la calle se refleja la imagen (ver D en 006).
+- Antes de entregar, mirar a cada personaje de cerca en todas sus escenas.
