@@ -7,4 +7,4 @@ with sync_playwright() as p:
     g.add_script_tag(content=R('motor/base.js')+R('videos/002-presion-de-aceite/escenas.js')+R('motor/cierre.js')+R('marca/marca.js'));g.evaluate('init()')
     s=lambda f,x:open(f,'wb').write(base64.b64decode(x))
     for n in ['maquinas','motores','electricidad','naturaleza','ciencia','preguntas']:s(f'marca/destacadas/{n}.png',g.evaluate('n=>destacada(n)',n))
-    for n,t in [(1,'001-excavadora'),(2,'002-presion-de-aceite')]:s(f'marca/portadas/{t}.png',g.evaluate('n=>portada(n)',n))
+    for n,t in [(1,'001-excavadora'),(2,'002-presion-de-aceite'),(3,'003-refrigerador')]:s(f'marca/portadas/{t}.png',g.evaluate('n=>portada(n)',n))

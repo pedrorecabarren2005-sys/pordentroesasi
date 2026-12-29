@@ -1,0 +1,125 @@
+{
+ "titulo": "Tu refrigerador no fabrica frío",
+ "frases": [
+  "Tu refrigerador no fabrica frío. Hace algo mucho más raro: ¡saca el calor!",
+  "Por estos tubos corre un gas especial, capaz de hervir a doce grados bajo cero.",
+  "Adentro, ese líquido hierve, y al hervir le roba el calor a tu comida.",
+  "Después el compresor, el motor que suena atrás, aprieta el gas, y lo calienta.",
+  "En la parrilla de atrás, bota ese calor a tu cocina. Por eso se siente tibia.",
+  "Luego pasa por un tubo muy finito, pierde presión, se enfría de golpe, y vuelve a empezar.",
+  "¿Y si dejas la puerta abierta para enfriar la cocina? ¡La calientas! ¿Lo sabías?"
+ ],
+ "sonidos": [
+  [
+   "pop",
+   0,
+   "no"
+  ],
+  [
+   "error",
+   0,
+   "frio"
+  ],
+  [
+   "golpe",
+   0,
+   "calor"
+  ],
+  [
+   "hidraulico",
+   1,
+   "corre",
+   0,
+   2
+  ],
+  [
+   "conteo",
+   1,
+   "doce",
+   0,
+   0.8
+  ],
+  [
+   "golpe",
+   1,
+   "cero"
+  ],
+  [
+   "pop",
+   2,
+   "hierve"
+  ],
+  [
+   "pop",
+   2,
+   "roba"
+  ],
+  [
+   "pop",
+   2,
+   "comida"
+  ],
+  [
+   "motor",
+   3
+  ],
+  [
+   "pop",
+   3,
+   "compresor"
+  ],
+  [
+   "golpe",
+   3,
+   "aprieta"
+  ],
+  [
+   "pop",
+   3,
+   "calienta"
+  ],
+  [
+   "pop",
+   4,
+   "parrilla"
+  ],
+  [
+   "pop",
+   4,
+   "tibia"
+  ],
+  [
+   "pop",
+   5,
+   "finito"
+  ],
+  [
+   "chorro",
+   5,
+   "pierde",
+   0,
+   1.6
+  ],
+  [
+   "metal",
+   5,
+   "enfria"
+  ],
+  [
+   "pop",
+   6,
+   "abierta"
+  ],
+  [
+   "error",
+   6,
+   "calientas"
+  ],
+  [
+   "golpe",
+   6,
+   "calientas"
+  ]
+ ],
+ "texto": "Tu refrigerador no fabrica frío: saca el calor 🧊🔥\n\nUn gas especial hierve dentro de los tubos y le roba el calor a tu comida. Después lo bota por atrás, a tu cocina. Por eso la parrilla se siente tibia.\n\n🚪 Y si dejas la puerta abierta, la cocina no se enfría: ¡se calienta!\n\n👇 ¿Lo sabías? ¿Qué quieres ver por dentro ahora?\n\n#refrigerador #comofunciona #sabiasque #ciencia #curiosidades"
+}

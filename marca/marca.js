@@ -14,4 +14,5 @@ const titulo=(l,y,sz=132)=>l.forEach(([s,col],i)=>T(s,W/2,y+i*sz*1.12,sz,col||'#
 window.portada=n=>lienzo(()=>{
  if(n==1){mundo(BG.dia,215,-215,.98,()=>{c.fillStyle='rgba(50,30,10,.28)';c.beginPath();c.ellipse(0,2,300,16,0,0,7);c.fill();const r=pose(.55);carga(r.K([135,-25]),0,.03);excav(r,0,{oil:1})});titulo([['LEVANTA'],['TONELADAS',YEL]],375,138);tag('SOLO CON ACEITE',W/2,1490,82,1,RED)}
  if(n==2){fondo('#7a2a33','#1a0c16');rr(190,690,700,520,90,'#22080c',20,RED);aceitera(520,955,1.9,'#ff4634',1);titulo([['SI VES'],['ESTA LUZ',YEL]],400,150);tag('¡APAGA EL MOTOR!',W/2,1430,70,1,RED)}
+ if(n==3){fondo('#2d7f8f','#0f3344');c.save();c.translate(540,1010);c.scale(.88,.88);c.translate(-540,-1045);rr(270,600,540,890,38,grad(270,0,810,0,'#f4f7fa','#b4bfce'),14);c.beginPath();c.moveTo(274,880);c.lineTo(806,880);fs(null,11);rr(730,700,24,130,10,pal.g1,8);rr(730,930,24,250,10,pal.g1,8);for(const[q,y]of[[-1,800],[-1,1250],[1,800],[1,1250]])arrow(540+q*300,y,q>0?0:Math.PI,240,64,'#ff5a2e',1);c.restore();titulo([['NO FABRICA'],['FRÍO','#4fc3f7']],345,140);tag('¿QUÉ HACE ENTONCES?',W/2,1500,68,1,RED)}
  tag('@pordentroesasi',W/2,1640,44,1,'#1d5b6e',YEL)});
