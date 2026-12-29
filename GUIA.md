@@ -27,3 +27,5 @@ Canal en español latino (Chile) que explica cómo funcionan las cosas por dentr
 
 ## Portadas
 Hacer una portada por video en `marca/marca.js` (título grande de 2 a 4 palabras, un dibujo, etiqueta roja) y generarla con `python3 marca/hacer.py`. En Metricool va como `videoThumbnailUrl`; TikTok personal la ignora.
+- Gancho: los primeros 2 segundos deciden. Partir con algo raro o sorprendente y con texto grande y movimiento desde el cuadro 0. No repetir el mismo inicio entre videos.
+- Los temas que interesan se explican a fondo: primero el porqué (con un ejemplo cotidiano), después cada pieza. Puede durar más de un minuto.

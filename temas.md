@@ -6,3 +6,4 @@
 - [x] 003 Tu refrigerador no fabrica frío
 - [ ] Caja automática: cómo sabe cuándo pasar el cambio
 - [ ] Cómo se perfora un pozo y se saca el agua
+- [x] 004 Aire acondicionado del auto: hierve helado
