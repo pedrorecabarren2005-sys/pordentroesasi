@@ -1,0 +1,65 @@
+{
+ "titulo": "Prueba 3D: caja automática",
+ "musica": 0.35,
+ "pausa": 0.5,
+ "frases": [
+  "Pon dos ventiladores frente a frente. Prendes uno, ¡y el otro gira solo! Ya tienes media caja automática.",
+  "Pero el aire empuja poquito. Entonces los encierras en una carcasa, y la llenas de aceite. Ese es el convertidor de par."
+ ],
+ "sonidos": [
+  [
+   "pop",
+   0,
+   "pon"
+  ],
+  [
+   "pop",
+   0,
+   "ventiladores"
+  ],
+  [
+   "golpe",
+   0,
+   "prendes"
+  ],
+  [
+   "hidraulico",
+   0,
+   "otro",
+   0,
+   1.6
+  ],
+  [
+   "pop",
+   0,
+   "media"
+  ],
+  [
+   "golpe",
+   1,
+   "encierras"
+  ],
+  [
+   "metal",
+   1,
+   "carcasa"
+  ],
+  [
+   "golpe",
+   1,
+   "carcasa"
+  ],
+  [
+   "chorro",
+   1,
+   "llenas",
+   0,
+   1.4
+  ],
+  [
+   "pop",
+   1,
+   "convertidor"
+  ]
+ ]
+}

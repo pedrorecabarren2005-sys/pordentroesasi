@@ -40,3 +40,13 @@ Referentes: @beltrix.ai (lavadora 5,9M; frenos 4,6M), @construyelowey (lubricaci
 - Duración vista: 65 a 175 s. Música de fondo suave en casi todos (a los nuestros les falta).
 - Portada con la pregunta de la falla ("¿Tus frenos chillan?").
 Límite: la búsqueda solo muestra los que despegaron, no los que fracasaron.
+
+## Motor 3D (motor/tres.js)
+Three.js dentro de Chrome: luz en escalones, sombras duras de color y contorno de tinta por profundidad, normales e identidad de cada objeto.
+- Si la carpeta del video tiene `escena3d.js` (window.Escena devuelve E con E.draw(t,k)), render.py carga el 3D solo. `escenas.js` dibuja E3.draw(t,K3) y encima pone subtítulos y etiquetas en 2D.
+- `window.SIN_CORTE=1` quita la cortinilla: en 3D la cámara no se corta, se mueve.
+- Corte de piezas: `clippingPlanes` en el material y tapa amarilla en la cara cortada.
+- Mallas finas (alambres, aire): `userData.sinTinta=1`, para que la tinta no las ensucie.
+- Música: `"musica": 0.35` en guion.json. Es una base propia, sin derechos de terceros.
+- Tarda: 16 s de video, unos 4 min. Un video de 90 s son unos 25 min: hacerlo por partes, porque cada orden tiene un máximo de 10 min.
+- Ambiente siempre: taller, mesa, herramientas. Nada de fondos vacíos.

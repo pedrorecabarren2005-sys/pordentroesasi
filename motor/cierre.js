@@ -6,7 +6,7 @@ function subs(t){let i=GR.findIndex((g,i)=>t>=g[0].t-.03&&(i+1>=GR.length||t<GR[
 const cv=document.createElement('canvas');cv.width=W;cv.height=H;document.body.appendChild(cv);const main=cv.getContext('2d',{willReadFrequently:true});
 window.draw=t=>{c=main;c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;
  const S=TL.scenes.map((s,i)=>i?s.a-.17:0);let i=S.length-1;while(t<S[i])i--;
- const d=.2,k=i?pr(t,S[i],d):1;
+ const d=.2,k=i&&!window.SIN_CORTE?pr(t,S[i],d):1;
  if(k<1){c.save();SC[i-1](t);c.restore();c.save();const e=ez(k);c.beginPath();c.rect(0,H*(1-e),W,H*e+2);c.clip();c.translate(0,H*(1-e)*.35);SC[i](t);c.restore();c.fillStyle=YEL;c.fillRect(0,H*(1-e)-14,W,14)}
  else{c.save();SC[i](t);c.restore()}
  c.drawImage(BG.noise,0,0);subs(t)};

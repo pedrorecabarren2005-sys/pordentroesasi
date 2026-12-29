@@ -33,6 +33,26 @@ for q in G.get('sonidos',[]):
     elif k=='hidraulico':put(hid(d),t,.08)
     elif k=='chorro':e=T(d);put(bp(R.normal(size=len(e)),3000,9000)*np.minimum(1,np.minimum(e/.05,(d-e)/.2)),t-.1,.075)
     else:sys.exit('sonido desconocido: '+k)
+def musica(bpm=94):
+    # base suave propia: acordes, bajo, bombo y platillo
+    z=np.zeros(N+SR*3);b=60/bpm;A=[[57,60,64,67],[53,57,60,64],[60,64,67,71],[55,59,62,65]];hz=lambda m:440*2**((m-69)/12);G2=np.random.default_rng(7)
+    def p(x,t,g):
+        i=int(t*SR);x=x[:max(0,len(z)-i)];z[i:i+len(x)]+=x*g
+    n=int(N/SR/b)+1
+    for i in range(n):
+        t=i*b;ac=A[(i//4)%4]
+        if i%4==0:
+            e=T(b*4);p(lp(sum(np.sin(2*np.pi*hz(m)*e+.6*np.sin(2*np.pi*hz(m)*2*e)*np.exp(-e*3)) for m in ac),1800)*np.minimum(1,e/.02)*np.exp(-e*.9),t,.10)
+        for j,m in enumerate([ac[0],ac[2],ac[1],ac[3]][i%2*2:][:2]):
+            e=T(.4);p(np.sin(2*np.pi*hz(m+12)*e)*np.exp(-e*9),t+j*b/2,.13)
+        e=T(.35)
+        if i%4 in(0,2):p(np.sin(2*np.pi*(52*e+5*(1-np.exp(-e*40))))*np.exp(-e*11),t,.55)
+        if i%4 in(1,3):p(bp(G2.normal(size=len(e)),900,5000)*np.exp(-e*26),t,.10)
+        for q in(0,.5):e=T(.06);p(bp(G2.normal(size=len(e)),6000,14000)*np.exp(-e*70),t+q*b,.07)
+        e=T(b*.9);p(np.tanh(1.5*np.sin(2*np.pi*hz(ac[0]-24)*e))*np.exp(-e*3)*np.minimum(1,e/.01),t,.18 if i%2==0 else .09)
+    return z[:N]
 v,sr=sf.read(C+'/voz.wav');v=resample_poly(v,SR//sr,1);v=np.pad(v,(0,max(0,N-len(v))))[:N];v/=abs(v).max()
 env=sosfilt(butter(1,6,'low',fs=SR,output='sos'),abs(v));y*=1-.45*np.clip(env/.12,0,1)
-m=v*.85+y*.55;m[-int(.4*SR):]*=np.linspace(1,0,int(.4*SR));sf.write(C+'/mezcla.wav',np.column_stack([m,m]).clip(-1,1)*.9,SR);print('mezcla lista')
+m=v*.85+y*.55;
+if G.get('musica'):m+=musica()*float(G['musica'])*(1-.5*np.clip(env/.12,0,1))
+m[-int(.4*SR):]*=np.linspace(1,0,int(.4*SR));sf.write(C+'/mezcla.wav',np.column_stack([m,m]).clip(-1,1)*.9,SR);print('mezcla lista')

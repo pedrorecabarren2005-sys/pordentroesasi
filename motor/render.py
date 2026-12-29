@@ -2,10 +2,14 @@
 python3 motor/render.py videos/NNN-nombre cuadros 1.5 8 ... -> imágenes de prueba en /tmp/cuadros y hoja.jpg"""
 import sys,os,json,base64,subprocess,shutil
 from playwright.sync_api import sync_playwright
-M=os.path.dirname(os.path.abspath(__file__));C=sys.argv[1].rstrip('/')
+M=os.path.dirname(os.path.abspath(__file__));C=sys.argv[1].rstrip('/');D3=os.path.exists(C+'/escena3d.js')
 def pagina(p):
-    ch=shutil.which('google-chrome') or shutil.which('chromium');b=p.chromium.launch(executable_path=ch,args=['--no-sandbox']);g=b.new_page();E=[]
+    ch=shutil.which('google-chrome') or shutil.which('chromium');b=p.chromium.launch(executable_path=ch,args=['--no-sandbox']+(['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist'] if D3 else []));g=b.new_page();E=[]
     g.on('pageerror',lambda e:E.append(str(e)));g.set_content('<body></body>');g.evaluate('x=>{window.TL=x}',json.load(open(C+'/tiempos.json')))
+    
+    if D3:
+        g.add_script_tag(content=open(M+'/tres.js').read()+open(C+'/escena3d.js').read())
+        g.evaluate("async s=>{window.THREE=await import('data:text/javascript;base64,'+s);window.E3=Escena(THREE)}",base64.b64encode(open(M+'/vendor/three.module.min.js','rb').read()).decode())
     g.add_script_tag(content=open(M+'/base.js').read()+open(C+'/escenas.js').read()+open(M+'/cierre.js').read())
     if E:sys.exit('ERROR en escenas.js: '+E[0])
     g.evaluate('init()');return g
