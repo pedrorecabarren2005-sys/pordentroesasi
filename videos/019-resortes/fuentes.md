@@ -1,0 +1,4 @@
+- Hagerty: cortar un resorte lo acorta y lo endurece; si se corta de más, no queda bien asentado.
+- Tire Rack y Engineerfix: menos recorrido, más riesgo de llegar al tope.
+- Carscoops y YourMechanic: cortar es la peor forma de bajar un auto; la buena son resortes para ese modelo con amortiguadores que calcen.
+- El Maykol es un personaje inventado del canal.

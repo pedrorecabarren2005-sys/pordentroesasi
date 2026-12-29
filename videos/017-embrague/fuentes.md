@@ -1,0 +1,3 @@
+- Jalopnik, SlashGear, The Drive, Auto Express, Autodoc: apoyar el pie en el pedal hace patinar el disco y gasta el rodamiento de empuje; aguantar en subida con el embrague lo recalienta; olor a quemado = disco patinando.
+- Overdrive (Eaton): el resorte aprieta el disco y el rodamiento, al empujar, le quita la carga.
+- Dibujo: auto con motor adelante y tracción atrás. "Cientos de kilos" es el orden de fuerza habitual de una prensa de auto (conocimiento general, no de una de esas páginas).

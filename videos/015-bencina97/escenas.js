@@ -22,7 +22,7 @@ function cilindro(t,o){const cm=o.cm,p=o.p,y0=170-cm*110,yT=lerp(y0,440,p),te=o.
  // bujía
  rr(-26,-250,52,120,9,'#f4f1e6',9);rr(-40,-150,80,44,6,'#c9a13c',8);rr(-20,-108,40,58,4,'#c9d0da',7);rr(-5,-52,10,22,1,'#8b95a5',4);if(o.sp>0)chispas(0,-20,t,1-o.sp,'#dff3ff',12,130)}
 function bombaB(x,y,s,t){c.save();c.translate(x,y);c.scale(s,s);rr(-150,-560,300,560,26,'#e8372c',12);rr(-120,-530,240,150,14,'#0f3344',8);T('97',0,-452,120,YEL,{sw:0});[['93','#46b85f'],['95','#3aa0dd'],['97','#ffc928']].forEach(([n,q],i)=>{rr(-122+i*84,-350,76,96,12,i==2?q:mz(q,'#444a5a',.35),7);T(n,-84+i*84,-300,44,i==2?INK:'#fff',{sw:0})});rr(-120,-220,240,170,12,'#fff',7);T('BENCINA',0,-135,44,INK,{sw:0});rr(-180,-30,360,40,10,'#5a6176',9);c.restore()}
-function mundoB(t){const v=t<Z.men?ez(pr(t,Z.vue-.75,.7)):1-clamp((t-Z.men)/.28)**2,ca=t>=Z.men+.28?Math.exp(-(t-Z.men-.28)*6)*Math.sin((t-Z.men)*34):0,h=v*330+Math.sin(t*3)*16*v;patio(v*t*160,1480);bombaB(-330,1470,1.35,t);
+function mundoB(t){const v=t<Z.men?ez(pr(t,Z.vue-.75,.7)):1-clamp((t-Z.men)/.28)**2,ca=t>=Z.men+.28?Math.exp(-(t-Z.men-.28)*6)*Math.sin((t-Z.men)*34):0,h=v*330+Math.sin(t*3)*16*v;patio(-v*t*160,1480);bombaB(-330,1470,1.35,t);
  c.save();c.translate(0,-h+ca*26);c.rotate(-.05*v);if(v>.05)for(const q of[0,1]){c.save();c.translate(1300+q*70,760+q*24);c.scale(v,v);c.rotate(Math.sin(t*12)*.32-.2);for(let i=0;i<5;i++){c.beginPath();c.ellipse(150+i*92,-150+i*24,150,44,-.62+i*.13,0,7);fs(q?'#dfe9f5':'#fff',9)}c.restore()}coupe(t,{corte:0,rueda:t*v*5,cara2:{boca:t<Z.men?.7:.2,susto:0}});c.restore();
  // manguera al estanque
  const mg=1-pr(t,Z.vue-1,.25);if(mg>0){c.save();c.globalAlpha=mg;P([[-130,1010],[300,1500,700,1300],[1500,1000,2600,760]],false);fs(null,46);fs(null,28,'#2b2f3a');c.restore()}

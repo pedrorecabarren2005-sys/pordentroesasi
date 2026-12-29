@@ -9,7 +9,7 @@
 - [x] 004 Aire acondicionado del auto: hierve helado
 
 ## Turbo (Pedro, 28 dic)
-- [x] 007 Construye un turbo desde cero (hecho, falta aprobar)
+- [x] 007 Construye un turbo desde cero 
 - [ ] ¿Por qué el turbo hace "stu-tu-tu"?
 - [ ] El hoyo del turbo: pisas y no pasa nada
 - [ ] Turbo contra motor grande: 1.0 contra 2.0
@@ -19,12 +19,26 @@
 ## Preguntas del auto (prioridad)
 - [x] 006 El Maykol y su BM: por qué suenan así los deportivos
 - [x] 005 ¿Por qué tu auto automático avanza solo al soltar el freno? (convertidor de par, 3D)
-- [ ] ¿Por qué se encendió el check? Fijo o parpadeando
 - [ ] ¿Por qué sale aire caliente del A/C?
 - [ ] ¿Por qué suena la suspensión en los baches?
 - [ ] ¿Para qué sirve el botón de recircular?
 - [ ] ¿Por qué el motor consume aceite?
 - [ ] ¿Hay que calentar el auto en la mañana?
-- [x] 008 El termostato, inventado desde cero (2D, borrador, falta aprobar)
-- [ ] 009 Los frenos, inventados desde cero (2D)
-- [ ] 010 El check engine, inventado desde cero (2D)
+- [x] 008 El termostato, inventado desde cero (2D)
+- [x] 009 Los frenos, inventados desde cero (2D)
+- [x] 010 El check engine, inventado desde cero (2D)
+
+- [x] 011 El escáner no te dice la falla
+- [x] 012 El diferencial
+- [x] 013 El martillo hidráulico
+- [x] 014 Échale agua nomás
+- [x] 015 La 97 no da más fuerza
+- [x] 016 Aceite negro no es aceite malo
+- [x] 017 El embrague, inventado desde cero
+- [x] 018 La válvula que nadie revisa (PCV)
+- [x] 019 El Maykol se cortó los resortes
+- [x] 022 Aprende a escuchar tu auto (6 ruidos)
+
+## Humor 3D (17 a 27 s: dato serio, "¿y si...?", escalada absurda, remate)
+- [x] 020 La RETRO-excavadora
+- [x] 021 Consejos automotrices

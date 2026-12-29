@@ -1,0 +1,6 @@
+- AAA, PartsAvatar, Family Handyman: chillido de correa, sobre todo en frío.
+- Bob Vila, Carfax, SlashGear: tic tic que sube con las vueltas = poco aceite o taqués.
+- Family Handyman, AA Nueva Zelanda, AutoGuide: clac al doblar = homocinética, casi siempre con el fuelle roto y sin grasa.
+- RealTruck, RepairPal: zumbido que sube con la velocidad = rodamiento.
+- Golpe de biela más fuerte con carga: guía de ruidos de motor encontrada en la búsqueda, y conocimiento de taller.
+- Los ruidos son sintéticos, hechos con motor/sonidos.py. No son grabaciones.

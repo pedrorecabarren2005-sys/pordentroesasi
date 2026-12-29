@@ -1,0 +1,2 @@
+- eBay Motors (3 guías), Cars.com, JEGS, Jalopnik: gases que pasan por los anillos (blow-by), presión en el cárter, goteras por retenes, lodo, consumo de aceite y ralentí inestable si queda abierta; sistemas PCV en autos desde los años 60.
+- Prueba del cascabel: conocimiento general de taller; no sirve en válvulas integradas a la tapa o de diafragma (aclarado en la descripción).

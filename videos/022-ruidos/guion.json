@@ -1,0 +1,177 @@
+{
+ "titulo": "Aprende a escuchar tu auto",
+ "musica": 0.18,
+ "pausa": 0.4,
+ "kit": 1,
+ "frases": [
+  "Tu auto te habla, ¡y tú le subes la radio! Aprende a escucharlo. ¡Sube el volumen!",
+  "Uno. Este chillido, al partir en la mañana.",
+  "¡Es la correa! Está gastada, o está suelta.",
+  "Dos. Este tiqui tiqui, arriba del motor.",
+  "Son los taqués. ¡Mira el nivel de aceite, ahora!",
+  "Tres. Este golpe sordo, que suena más fuerte cuando aceleras.",
+  "¡Uy! Eso es biela. ¡Apágalo, y llama a la grúa!",
+  "Cuatro. Este clac clac, solo cuando doblas.",
+  "Es la homocinética. Se rompió la goma, y se le fue la grasa.",
+  "Cinco. Este zumbido, que sube con la velocidad.",
+  "Es un rodamiento de la rueda. ¡Y no se arregla solo!",
+  "Y este, cada vez que frenas.",
+  "¡Fierro con fierro! Se te acabaron las pastillas.",
+  "¿Cuál tiene tu auto? Mándaselo al que le sube a la radio, para no escuchar."
+ ],
+ "huecos": {
+  "1": 2.2,
+  "3": 2.2,
+  "5": 2.4,
+  "7": 2.4,
+  "9": 2.6,
+  "11": 1.9
+ },
+ "sonidos": [
+  [
+   "pop",
+   0,
+   "habla"
+  ],
+  [
+   "error",
+   0,
+   "radio"
+  ],
+  [
+   "pop",
+   0,
+   "volumen"
+  ],
+  [
+   "pop",
+   1,
+   "este"
+  ],
+  [
+   "chirrido",
+   1,
+   "@hueco",
+   0,
+   2.0
+  ],
+  [
+   "pop",
+   2,
+   "correa"
+  ],
+  [
+   "pop",
+   3,
+   "este"
+  ],
+  [
+   "taques",
+   3,
+   "@hueco",
+   0,
+   2.0
+  ],
+  [
+   "pop",
+   4,
+   "taques"
+  ],
+  [
+   "error",
+   4,
+   "nivel"
+  ],
+  [
+   "pop",
+   5,
+   "este"
+  ],
+  [
+   "biela",
+   5,
+   "@hueco",
+   0,
+   2.2
+  ],
+  [
+   "error",
+   6,
+   "biela"
+  ],
+  [
+   "golpe",
+   6,
+   "apagalo"
+  ],
+  [
+   "pop",
+   7,
+   "este"
+  ],
+  [
+   "homocinetica",
+   7,
+   "@hueco",
+   0,
+   2.2
+  ],
+  [
+   "pop",
+   8,
+   "homocinetica"
+  ],
+  [
+   "chorro",
+   8,
+   "grasa",
+   0,
+   0.7
+  ],
+  [
+   "pop",
+   9,
+   "este"
+  ],
+  [
+   "zumbido",
+   9,
+   "@hueco",
+   0,
+   2.5
+  ],
+  [
+   "pop",
+   10,
+   "rodamiento"
+  ],
+  [
+   "pop",
+   11,
+   "este"
+  ],
+  [
+   "raspa",
+   11,
+   "@hueco",
+   0,
+   1.8
+  ],
+  [
+   "golpe",
+   12,
+   "fierro"
+  ],
+  [
+   "error",
+   12,
+   "acabaron"
+  ],
+  [
+   "pop",
+   13,
+   "mandaselo"
+  ]
+ ],
+ "texto": "Tu auto te habla... ¡y tú le subes la radio! 🔊🚗\n\n1️⃣ Chillido al partir: la correa, gastada o suelta.\n2️⃣ Tiqui tiqui arriba del motor: taqués. Mira el nivel de aceite.\n3️⃣ Golpe sordo, más fuerte al acelerar: biela. Apágalo y grúa.\n4️⃣ Clac clac al doblar: homocinética.\n5️⃣ Zumbido que sube con la velocidad: rodamiento de rueda.\n6️⃣ Fierro con fierro al frenar: chao pastillas.\n\n🎧 Los ruidos están recreados. Cada auto suena distinto: si dudas, que lo escuche tu mecánico.\n\n👇 ¿Cuál tiene el tuyo? Mándaselo al que le sube a la radio\n\n#ruidos #mecanica #autos #taller #sabiasque"
+}

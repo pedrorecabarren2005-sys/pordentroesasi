@@ -52,4 +52,10 @@ off=.1;W=[dict(w=w,t=round(t+off,3),s=s) for (w,s),t in zip(sw,TT)];sc=[]
 for s in range(len(L)):
     a=[w for w in W if w['s']==s];b=[w for w in W if w['s']==s+1];sc.append(dict(a=a[0]['t'],b=round(b[0]['t']-.25 if b else len(y)/SR+off,3)))
 tot=len(y)/SR+off+1;v=np.zeros(int(tot*SR),dtype='float32');v[int(off*SR):int(off*SR)+len(y)]=y
+# huecos: {"frase": segundos} deja silencio después de esa frase, para que se escuche un ruido
+for k,d in sorted(((int(a),b) for a,b in G.get('huecos',{}).items()),reverse=True):
+    m=sc[k]['b']-.02 if k+1<len(sc) else tot;i=int(m*SR);v=np.concatenate([v[:i],np.zeros(int(d*SR),dtype='float32'),v[i:]]);tot+=d;sc[k]['b']=round(sc[k]['b']+d,3)
+    for q in W:
+        if q['s']>k:q['t']=round(q['t']+d,3)
+    for q in sc[k+1:]:q['a']=round(q['a']+d,3);q['b']=round(q['b']+d,3)
 sf.write(C+'/voz.wav',v,SR);json.dump(dict(total=tot,scenes=sc,words=W),open(C+'/tiempos.json','w'),ensure_ascii=False);print('duración',round(tot,1),'s')

@@ -57,6 +57,25 @@ def disco(d,bpm=124):
     return z[:int(d*SR)]
 def rayon(d):
     t=T(d);f=2300+700*np.sin(2*np.pi*3.1*t)+500*np.sin(2*np.pi*11*t);return(np.sin(2*np.pi*np.cumsum(f)/SR)*.4*(1+np.sin(2*np.pi*47*t))/2+bp(R.normal(size=len(t)),2500,8000)*.8)*np.minimum(1,np.minimum(t/.04,(d-t)/.1))
+def cabra(d=.9):
+    t=T(d);f=np.cumsum(430+40*np.sin(np.pi*t/d)-90*(t/d)**2+22*np.sign(np.sin(2*np.pi*13*t)))/SR;x=sum(np.sin(2*np.pi*f*h)*a for h,a in((1,.6),(2,1),(3,.8),(4,.5),(5,.35),(7,.2)))
+    return bp(np.tanh(x),350,3600)*(.55+.45*np.sin(2*np.pi*13*t))*np.minimum(1,np.minimum(t/.05,(d-t)/.18))
+def chirrido(d):
+    # correa: chillido agudo que va y viene con las vueltas
+    t=T(d);f=2700+160*np.sin(2*np.pi*1.7*t)+60*np.sin(2*np.pi*23*t);p=2*np.pi*np.cumsum(f)/SR;return(np.sin(p)+.5*np.sin(2*p)+.25*np.sin(3*p)+bp(R.normal(size=len(t)),2000,6000)*.4)*(.45+.55*np.clip(np.sin(2*np.pi*7*t)*2,0,1))*np.minimum(1,np.minimum(t/.05,(d-t)/.12))
+def repite(d,hz,f,k,ruido=.5,sube=0):
+    # golpes repetidos: tac tac de taqués, toc de biela, clac de homocinética
+    x=np.zeros(int((d+.3)*SR));t=0
+    while t<d:
+        e=T(.12);g=(np.sin(2*np.pi*f*e)+.5*np.sin(2*np.pi*f*2.7*e)+ruido*bp(R.normal(size=len(e)),f*.8,min(f*6,15000)))*np.exp(-e*k)*(.85+.3*R.random());j=int(t*SR);x[j:j+len(g)]+=g[:len(x)-j];t+=1/(hz+sube*t/d)
+    return x
+def zumbido(d):
+    # rodamiento gastado: ronquido grave que sube con la velocidad
+    t=T(d);f=np.cumsum(70+75*t/d)/SR;x=np.tanh(1.5*(np.sin(2*np.pi*f)+.6*np.sin(4*np.pi*f+1)+.4*np.sin(6*np.pi*f)))+.6*bp(R.normal(size=len(t)),150,1100)*(1+np.sin(2*np.pi*f*.5))
+    return lp(x,1500)*np.minimum(1,np.minimum(t/.3,(d-t)/.2))
+def corta(d):
+    # esmeril cortando fierro
+    t=T(d);p=2*np.pi*np.cumsum(620+25*np.sin(2*np.pi*3*t))/SR;return(np.tanh(np.sin(p)+.6*np.sin(2*p)+.5*np.sin(3.02*p))*.5+bp(R.normal(size=len(t)),2500,11000)*1.1*(.7+.3*np.sin(2*np.pi*31*t)))*np.minimum(1,np.minimum(t/.08,(d-t)/.12))
 def pops(d):
     x=np.zeros(int((d+.3)*SR));t=.0
     while t<d:
@@ -66,7 +85,7 @@ for s in S[1:-1]:put(whoosh(),s-.3,.5)
 for q in G.get('sonidos',[]):
     k,s=q[0],q[1]
     if k=='motor':put(motor(S[s+1]-S[s]+(.1 if s else 0)),max(0,S[s]-.15),.09);continue
-    t=at(s,q[2],q[3] if len(q)>3 else 0);d=q[4] if len(q)>4 else 1.5
+    t=D['scenes'][s]['b']-G['huecos'][str(s)] if q[2]=='@hueco' else at(s,q[2],q[3] if len(q)>3 else 0);d=q[4] if len(q)>4 else 1.5
     if k=='pop':put(pop(),t,.28)
     elif k=='golpe':put(golpe(),t,.8)
     elif k=='metal':put(metal(),t,.3)
@@ -79,6 +98,14 @@ for q in G.get('sonidos',[]):
     elif k=='disco':put(disco(d),t,.34)
     elif k=='rayon':put(rayon(d),t,.2)
     elif k=='pops':put(pops(d),t,.42)
+    elif k=='cabra':put(cabra(d if len(q)>4 else .9),t,.4)
+    elif k=='chirrido':put(chirrido(d),t,.16)
+    elif k=='taques':put(repite(d,11,3100,95),t,.62)
+    elif k=='biela':put(repite(d,6,170,30,.7),t,.75)
+    elif k=='homocinetica':put(repite(d,5,1500,60,.9,6),t,.55)
+    elif k=='zumbido':put(zumbido(d),t,.3)
+    elif k=='raspa':x=rayon(d)*.5+corta(d)*.5;put(lp(x,5200)*(.55+.45*np.sin(2*np.pi*7*np.arange(len(x))/SR)),t,.62)
+    elif k=='corta':put(corta(d),t,.14)
     elif k=='hidraulico':put(hid(d),t,.08)
     elif k=='chorro':e=T(d);put(bp(R.normal(size=len(e)),3000,9000)*np.minimum(1,np.minimum(e/.05,(d-e)/.2)),t-.1,.075)
     else:sys.exit('sonido desconocido: '+k)
