@@ -1,0 +1,10 @@
+window.SIN_CORTE=1;window.HABLA={N:'#ffffff',T:'#8fe3ff',M:'#ff9ad0'};
+const fuego=(t,t0,x,y,r,col)=>{const d=t-t0;if(d<0||d>1.3)return;const k=1-Math.pow(1-Math.min(1,d/.7),3);c.save();c.translate(x,y+40*d*d);c.globalAlpha=Math.max(0,1-d/1.3);for(let i=0;i<14;i++){const a=i*.4488,q=r*k;c.beginPath();c.moveTo(Math.cos(a)*q*.55,Math.sin(a)*q*.55);c.lineTo(Math.cos(a)*q,Math.sin(a)*q);c.lineWidth=11;c.lineCap='round';c.strokeStyle=col;c.stroke();ci(Math.cos(a)*q*1.1,Math.sin(a)*q*1.1,7,'#fff',0)}c.restore()};
+const papel=(t,n)=>{for(let i=0;i<n;i++){const r=k=>{const v=Math.sin(i*31.7+k*17.3)*9999;return v-Math.floor(v)},y=((t*(260+200*r(1))+r(2)*2000)%2000)-40,x=r(3)*1080+40*Math.sin(t*3+i);c.save();c.translate(x,y);c.rotate(t*4*(r(4)-.5)*3+i);c.fillStyle=['#ffd21f','#ff5a8a','#3dc3b8','#8f6bff','#ff9a1f'][i%5];c.fillRect(-9,-14,18,28);c.restore()}};
+const D=t=>{c.drawImage(E3.draw(t,{}),0,0);const K=E3.K,Z=E3.Z,z=E3.z,S=K.S,Y=1620;const v=(a,b)=>t>=a&&t<b?Math.min(1,(t-a)/.18,(b-t)/.12):0;
+ if(z==0||Z=='H'){[[.3,220,520,170,'#ffd21f'],[.9,860,600,200,'#ff5a8a'],[1.6,480,470,190,'#5ad1ff'],[2.4,250,620,180,'#9dff7a'],[3.1,850,480,190,'#ffd21f'],[4.0,520,560,200,'#ff9a1f'],[4.8,240,500,170,'#ff5a8a']].forEach(([a,x,y,r,q])=>fuego(t,(z==0?0:K.ll-.2)+a*(z==0?1:.75),x,y,r,q))}
+ if(Z=='B'||Z=='H')papel(t,34);tag('00:00',540,Y,120,v(.25,1.5),INK,'#7dffb0');tag('A SUS MARCAS',540,Y,80,v(K.mal,S[1]-.1),INK,'#ffd21f');
+ tag('12 UVAS. 0 DESEOS PEDIDOS',540,Y,56,v(K.uv+.1,S[3]-.15),INK,'#9dff7a');tag('TU MAMÁ: 38 KM/H',540,Y,72,v(S[3]+.3,S[4]-.12),INK,'#ff9ad0');tag('NO COMPITE',540,Y,80,v(S[5]+.5,K.pe-.15),INK,'#ffd21f');gritazo(t,K.tu,'¡FUUUSH!',2,{y:560,d:.9,col:'#ff9a1f'});
+ tag('PERSONAS AFUERA: 3',540,Y,68,v(S[7]+.35,S[8]-.6),INK,'#ffd21f');tag('LLAVES: ADENTRO',540,1480,76,v(S[10]-.95,S[10]-.12),'#c4302b');
+ const f=v(K.ce+.9,99);if(f>0){tag('MÁNDASELO AL DE LA MALETA',540,1500,58,f,INK,'#ffd21f');tag('¡FELIZ 2027!',540,1630,84,v(K.ce+1.3,99),'#2f8f4a')}};
+const SC=TL.scenes.map(()=>D);const KW={};const SIN_SUB=[];
