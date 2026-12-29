@@ -337,3 +337,5 @@ Y de maurii_mon_: contador que baja con cada desgracia ("ALFOMBRA: -1", "GUANTER
   6. 75–95 s, pero sin relleno. Cierre: "mándaselo a ese amigo" en pantalla.
 - Para nosotros: Maykol con lentes no puede actuar solo; siempre al lado de alguien con ojos grandes que reacciona.
 - Buscar temas parecidos en Instagram: `/explore/search/keyword/?q=…` funciona; los "me gusta" salen con fetch('/p/CODIGO/') → og:description.
+- **Cómo armar un cuento con varias voces** (040-amigo es el ejemplo): cada personaje se genera aparte (ElevenLabs v4 devuelve el tiempo de cada palabra), guion.json lleva `habla`, `pausas` y `voces`, y `python3 motor/ayuda/voces.py videos/NNN` corta y arma todo. `window.HABLA={A:'#ffb84d',…}` pinta el subtítulo según quién habla. Voces que sirven: narrador Antonio htFfPSZGJwjBv1CL0aMD; amigo Wenatito lPiQ34tgThUsD6wRH544; tú Carlos noaVHWy2woNTVUCZEZEI; mamá Guadalupe 4SvoAvHFF1wAZU7uCg9D. Un cuento de 50 s gasta unos 400 créditos.
+- Primer plano: la cabeza va DEBAJO del subtítulo (mirar con la cámara a y≈1,65 cuando el personaje mide 1,75).
