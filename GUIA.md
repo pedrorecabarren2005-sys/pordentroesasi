@@ -24,3 +24,6 @@ Canal en español latino (Chile) que explica cómo funcionan las cosas por dentr
 - Contornos oscuros, etiquetas con `tag`, @pordentroesasi en la última escena.
 - Todo original: sin marcas, logos ni personajes conocidos, y sin copiar otros videos.
 - En temas de electricidad o maquinaria: nunca enseñar a saltarse una protección ni a trabajar con tensión o presión.
+
+## Portadas
+Hacer una portada por video en `marca/marca.js` (título grande de 2 a 4 palabras, un dibujo, etiqueta roja) y generarla con `python3 marca/hacer.py`. En Metricool va como `videoThumbnailUrl`; TikTok personal la ignora.
