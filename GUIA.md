@@ -140,3 +140,8 @@ Pedro lo mandó y lo explicó: "te dice que todos los autos tienen pero no te di
 6. **Cierre útil:** qué hacer antes, y "guárdalo para...".
 Reglas: la promesa se cumple siempre dentro del video y antes de los últimos 15 s. No se promete algo falso ni se exagera ("todos" solo si son todos). En seguridad, lo urgente nunca se deja en suspenso en el texto de la publicación: ahí van los pasos completos y las fuentes.
 Usarlo en al menos 2 de los 6 videos del día, y no en todos, para que no canse.
+
+## Movimientos y modelos 3D libres
+- KayKit (licencia CC0, se clona desde GitHub): `git clone --depth 1 https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0`. Cada personaje .glb trae 76 movimientos: caminar, correr, saltar, sentarse, celebrar, caerse, recoger. Pendiente de probar: pasar esos movimientos al Maykol (mismo dibujo de siempre, solo cambia cómo se mueve).
+- Quaternius y Kenney (CC0): animales, autos y casas. Bajan de su página, no de GitHub.
+- Mixamo: sirve para videos, pero sus archivos originales NO se pueden dejar en este repositorio, porque es público.
