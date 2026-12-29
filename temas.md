@@ -143,6 +143,6 @@ Hechos: 040 el amigo que arregla el auto en 10 minutos, 041 la revisión técnic
 - [ ] Cambiaste la ampolleta del auto y sacaste medio auto (dato real: hay autos donde hay que sacar el parachoques)
 Fechas que sirven en Chile: patente terminada en 9 = enero, 0 = febrero; marzo permiso de circulación; revisión técnica 1 = abril … 8 = noviembre.
 - [ ] Dichos chilenos al pie de la letra en el taller: "échale una mirá", "le falta una manito de gato", "quedó cototo", "anda como avión", "se le fue la mano", "me salió un ojo de la cara", "hagamos una vaca" para la bencina
-- [ ] ¿Quién tiene la culpa? Choque en rotonda / incorporación / cruce sin señal visto desde arriba, y la regla de la Ley de Tránsito al final (buscarla antes). Genera comentarios
+- [x] (045 rotonda; quedan incorporación, cruce sin señal, cambio de pista) ¿Quién tiene la culpa? Choque en rotonda / incorporación / cruce sin señal visto desde arriba, y la regla de la Ley de Tránsito al final (buscarla antes). Genera comentarios
 - [ ] El tarro de galletas con hilos y agujas, la cassata con porotos, el cajón de los cables: casa chilena
 - [ ] Este motor no tiene pistones (Wankel), 3D con corte
