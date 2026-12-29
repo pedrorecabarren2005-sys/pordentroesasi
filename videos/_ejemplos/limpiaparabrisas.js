@@ -1,0 +1,2 @@
+/*piezas*/window.Escena=THREE=>{const E=Tres(THREE,{SS:1.35,sombra:'#3a4a9a'}),{T,S,cam,m}=E;S.background=new T.Color('#f2c879');const pa=m(new T.PlaneGeometry(40,30),'#f2c879');pa.position.z=-2;S.add(pa);const L=Limpia(E);console.log('barrido',L.barrido*57.3);window.LL=L;
+E.draw=t=>{L.gira(t*3.2);const u=Math.min(1,Math.max(0,(t-2)/1.2)),k=u*u*(3-2*u);cam.position.set(.3*Math.sin(t*.6)+k*.4,1.0-k*1.4,9.4-k*4.6);cam.lookAt(-.02,.75-k*1.2,0);return E.frame()};return E};

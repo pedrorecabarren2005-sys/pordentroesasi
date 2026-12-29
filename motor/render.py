@@ -7,6 +7,11 @@ def pagina(p):
     ch=shutil.which('google-chrome') or shutil.which('chromium');b=p.chromium.launch(executable_path=ch,args=['--no-sandbox']+(['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist'] if D3 else []));g=b.new_page();E=[]
     g.on('pageerror',lambda e:E.append(str(e)));g.set_content('<body></body>');g.evaluate('x=>{window.TL=x}',json.load(open(C+'/tiempos.json')));g.evaluate('x=>{window.SON=x}',json.load(open(C+'/guion.json')).get('sonidos',[]))
     
+    # volumen de la voz por cuadro, para mover bocas: habla(t) -> 0..1
+    if os.path.exists(C+'/voz.wav'):
+        import soundfile as sf,numpy as np
+        v,sr=sf.read(C+'/voz.wav');v=v if v.ndim==1 else v.mean(1);h=sr//30;v=np.sqrt(np.mean(v[:len(v)//h*h].reshape(-1,h)**2,1));v=np.clip(v/(np.percentile(v,95)+1e-9),0,1);g.evaluate('x=>{window.VOL=x}',[round(float(x),2) for x in v])
+    g.evaluate("window.habla=(t,d=0)=>{const V=window.VOL||[],q=t*30+d,i=Math.floor(q),f=q-i,a=V[i]||0,b=V[i+1]||0,v=a+(b-a)*f;return v<.12?0:Math.pow(v,.8)}")
     if D3:
         cu='window.MOV='+open(M+'/mov/mov.json').read()+';'+open(M+'/cuerpo.js').read() if 'Cuerpo(' in open(C+'/escena3d.js').read() else ''
         es=open(C+'/escena3d.js').read();pz=''.join(open(M+'/piezas/'+f).read() for f in sorted(os.listdir(M+'/piezas')) if f.endswith('.js')) if 'Motor4(' in es or '/*piezas*/' in es else ''

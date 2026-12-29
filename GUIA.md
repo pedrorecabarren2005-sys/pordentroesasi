@@ -156,6 +156,12 @@ Reglas: el objeto o animal tiene cara y reacciona (mucha risa está en la reacci
 - `tag()` se achica solo para no salirse.
 - `M4=Motor4(E); M4.gira(ang)`: motor de 4 cilindros armado desde cero, orden 1-3-4-2, árbol de levas a mitad de vueltas. Usar para sincronización, válvulas, compresión y bujías.
 
+## Bocas que hablan y estela en 3D (29 dic 2026)
+- `habla(t)` devuelve de 0 a 1 el volumen de la voz en ese momento (lo saca solo de voz.wav). Ej.: `ca.pon({boca:.7*habla(t),ojos:1+.15*habla(t)})`.
+- `window.ESTELA3D=[[1,1.35],[5.6,7.1]]` en escenas.js: estela solo en esos tramos rápidos. Dibuja 7 veces, así que solo tramos cortos.
+- `L=Limpia(E); L.gira(ang)`: limpiaparabrisas completo (tornillo sin fin, corona, manivela, varillas), barrido de 101 grados.
+- Guiones listos para hacer en la carpeta guiones/.
+
 ## Publicar (desde el 29 dic 2026)
 Metricool gratis permite 20 publicaciones al mes contando cada red: se acabó en diciembre. Instagram se publica por vidIQ: subir el video con su enlace de GitHub, crear el borrador y programarlo (0 créditos), a una hora de distancia o más entre videos.
 

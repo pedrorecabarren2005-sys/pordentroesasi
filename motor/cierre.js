@@ -15,6 +15,8 @@ const mundo2d=t=>{const S=TL.scenes.map((s,i)=>i?s.a-.17:0);let i=S.length-1;whi
 let acu=null;const rapido=t=>{const S=TL.scenes;if(S.some(s=>t>s.a-.25&&t<s.a+.35))return true;return eventos().some(([a])=>t>a-.22&&t<a+.32)};
 window.draw=t=>{c=main;c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;
  if(window.VIVO2D&&!window.E3&&rapido(t)){acu=acu||document.createElement('canvas');acu.width=W;acu.height=H;const g=acu.getContext('2d'),n=4;for(let j=0;j<n;j++){c=main;c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;mundo2d(Math.max(0,t+(j-(n-1)/2)*(.5/30/n)*1.6));g.globalAlpha=1/(j+1);g.drawImage(cv,0,0)}c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.drawImage(acu,0,0)}
+ // ESTELA3D=[[desde,hasta],...] en escenas.js: 7 muestras por cuadro en esos tramos (7 veces más lento de dibujar)
+ else if(window.E3&&(window.ESTELA3D||[]).some(([a,b])=>t>=a&&t<b)){acu=acu||document.createElement('canvas');acu.width=W;acu.height=H;const g=acu.getContext('2d'),n=7;for(let j=0;j<n;j++){c=main;c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;mundo2d(Math.max(0,t+(j/(n-1)-.5)*.6/30));g.globalAlpha=1/(j+1);g.drawImage(cv,0,0)}c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.drawImage(acu,0,0)}
  else mundo2d(t);
  if(window.LUZ2D&&BG.luz){c.globalCompositeOperation='soft-light';c.drawImage(BG.luz,0,0);c.globalCompositeOperation='source-over'}
  c.drawImage(BG.noise,0,0);subs(t)};
