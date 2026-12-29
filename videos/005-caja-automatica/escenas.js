@@ -1,6 +1,22 @@
 window.SIN_CORTE=1;
-const K3={prende:at(0,'Prendes'),otro:at(0,'otro'),enc:at(1,'encierras'),carcasa:at(1,'carcasa,'),aceite:at(1,'llenas'),final:at(1,'Ese')};
-const D=t=>c.drawImage(E3.draw(t,K3),0,0);
+const A_=(s,w,n)=>at(s,w,n),I=i=>TL.scenes[i].a;
+const K3={prende:at(0,'Prendes'),otro:at(0,'otro'),enc:at(1,'encierras'),carcasa:at(1,'carcasa,'),aceite:at(1,'llenas'),final:at(1,'Ese'),union:I(2),
+ frena:at(4,'frenas?')-.3,azul:at(4,'azul')-.45,medio:at(5,'medio'),emb:at(6,'une'),plan:I(7)-.17,frenas:at(7,'frenas'),juntos:at(7,'juntos,'),falla:at(8,'aceleras,')-.3,fin:at(8,'¿El',3)};
+{const k=K3,c0=I(3)-.17,c1=at(3,'motor')-.4,c2=I(4)-.17,c3=k.azul,c4=I(6)-.17,c5=at(6,'embrague')-.45,c6=I(8)-.17;
+ k.modo=t=>t>=c0&&t<c1||t>=c2&&t<c3||t>=c4&&t<c5||t>=c6?'calle':t>=k.plan&&t<c6?'plan':'conv';
+ k.Vauto=[[at(3,'avanza')-.35,1.5],[c2-.6,3],[k.frena,0],[c4-1.4,11],[c6-1,1.2],[k.fin-.3,4]];
+ k.Vrojo=[[k.enc,4.2],[c1-.1,2.6],[c4,6]];k.Vazul=[[k.enc,3.5],[c1-.1,1.5],[k.azul-.6,0],[at(5,'parte')-.3,2.2],[c4,4.6],[k.emb,6]];k.Vaceite=[[k.enc,3.4],[c1,2.2],[k.azul,3],[c4,4]];
+ const pf=(()=>{let a=0,v=0,q=.9,t=k.frena+1;for(const[t0,w]of k.Vauto){const x=t-t0,d=w-v;if(x>0)a+=d*(x<q?x*x/(2*q):x-q/2);v=w}return a})();k.semX=pf+.9}
+const D=t=>c.drawImage(E3.draw(t,K3),0,0),on=(t,a,b)=>pr(t,a,.3)*(1-pr(t,b-.12,.12));
+function reloj(x,y,r,v,s,col,k){if(k<=0)return;c.save();c.translate(x,y);const e=back(k);c.scale(e,e);ci(0,0,r,'#1d1826',12,'#fff');for(let i=0;i<=8;i++){const a=2.4+i*.56;c.beginPath();c.moveTo(Math.cos(a)*r*.74,Math.sin(a)*r*.74);c.lineTo(Math.cos(a)*r*.9,Math.sin(a)*r*.9);fs(null,8,i>5&&col==RED?RED:'#fff')}const a=2.4+v*4.48;c.beginPath();c.moveTo(0,0);c.lineTo(Math.cos(a)*r*.68,Math.sin(a)*r*.68);fs(null,13,col);ci(0,0,15,col,0);T(s,0,r*.62,r*.24,'#fff',{sw:0});c.restore()}
 const SC=[t=>{D(t);tag('MOTOR',250,1500,50,pr(t,at(0,'uno,'),.3),RED);tag('GIRA SOLO',800,1500,50,pr(t,at(0,'gira'),.3),'#1f6fa8')},
-t=>{D(t);const f=pr(t,K3.final,.35);tag('ACEITE',W/2,1560,56,pr(t,K3.aceite,.3)*(1-pr(t,K3.final-.15,.12)),YEL,INK);tag('CONVERTIDOR DE PAR',W/2,1560,66,f,RED)}];
-const KW={ventiladores:YEL,solo:'#5fd0ff',caja:YEL,automatica:YEL,poquito:YEL,carcasa:YEL,aceite:YEL,convertidor:YEL,par:YEL};const SIN_SUB=[];
+t=>{D(t);tag('ACEITE',W/2,1560,56,on(t,K3.aceite,K3.final-.05),YEL,INK);tag('CONVERTIDOR DE PAR',W/2,1560,66,pr(t,K3.final,.35),RED)},
+t=>{D(t);const n=at(2,'Nunca');tag('MOTOR',270,1510,58,pr(t,at(2,'motor.')-.2,.3),RED);tag('CAJA',810,1510,58,pr(t,at(2,'caja.')-.2,.3),'#1f6fa8');tag('NO SE TOCAN',W/2,1660,64,pr(t,n,.3),YEL,INK)},
+t=>{D(t);const m2=at(3,'motor');if(t<m2-.4){tag('SUELTAS EL FRENO',W/2,1500,64,on(t,at(3,'sueltas'),at(3,'avanza')-.2),INK);tag('¡AVANZA SOLO!',W/2,1500,84,pr(t,at(3,'avanza')-.2,.3),RED)}else{tag('MOTOR LENTO',290,1540,46,pr(t,m2,.3),RED);tag('IGUAL EMPUJA',780,1540,46,pr(t,at(3,'empuja')-.2,.3),'#1f6fa8')}},
+t=>{D(t);if(t<K3.azul)tag('¿POR QUÉ NO SE APAGA?',W/2,1520,58,pr(t,at(4,'apaga')-.4,.3),RED);else{tag('QUIETO',800,1510,60,pr(t,at(4,'quieto,')-.3,.3),'#1f6fa8');tag('GIRANDO',275,1510,60,pr(t,at(4,'rojo'),.3),RED);tag('EL ACEITE RESBALA',W/2,1660,60,pr(t,at(4,'aceite'),.3),YEL,INK)}},
+t=>{D(t);const e=at(5,'Ese',1),g=at(5,'Gracias');tag('EL ACEITE VUELVE AL REVÉS',W/2,1600,50,on(t,at(5,'vuelve')-.2,K3.medio-.3),INK);tag('RUEDA CHICA',W/2,1600,60,on(t,K3.medio,e-.1),'#2b8f45');tag('ESTATOR',W/2,1600,90,on(t,e,g-.1),'#2b8f45');tag('¡PARTE CON MÁS FUERZA!',W/2,1600,60,pr(t,g+.3,.3),RED)},
+t=>{D(t);if(t<at(6,'embrague')-.45)tag('EN CARRETERA',W/2,1500,70,pr(t,at(6,'carretera,')-.2,.3),INK);else{tag('EMBRAGUE',W/2,1510,70,on(t,at(6,'embrague')-.2,at(6,'giran')-.1),'#7a3fc0');tag('GIRAN COMO UNO SOLO',W/2,1510,60,pr(t,at(6,'giran'),.3),'#7a3fc0')}},
+t=>{D(t);const f=K3.frenas,j=K3.juntos;tag('LOS CAMBIOS',W/2,1560,74,on(t,at(7,'cambios?')-.3,at(7,'planetas')-.2),INK);tag('EL SOL Y SUS PLANETAS',W/2,1560,58,on(t,at(7,'planetas')-.1,f-.2),YEL,INK);tag('MÁS FUERZA',W/2,1560,80,on(t,at(7,'fuerza.')-.35,j-.5),RED);tag('MÁS VELOCIDAD',W/2,1560,80,pr(t,at(7,'velocidad.')-.4,.3),'#1f6fa8')},
+t=>{D(t);const g=at(8,'grita,'),r=at(8,'Revisa'),q=K3.fin;if(t<q-.1){const k=on(t,K3.falla,r-.1),s=ez(pr(t,g-.5,.8));reloj(290,600,150,.15+.75*s+.02*Math.sin(t*30),'MOTOR',RED,k);reloj(790,600,150,.06+.04*s,'KM/H',YEL,on(t,at(8,'auto')-.2,r-.1));tag('¿ESTÁ PATINANDO?',W/2,1520,76,on(t,at(8,'patinando.')-.6,r-.1),RED);tag('REVISA EL ACEITE',W/2,1470,76,pr(t,r,.3),YEL,INK);tag('DE LA CAJA',W/2,1610,76,pr(t,r+.4,.3),YEL,INK)}
+ else{tag('@pordentroesasi',W/2,560,60,pr(t,q,.3),'#1d5b6e',YEL);tag('¿AUTOMÁTICO',W/2,1450,82,pr(t,at(8,'automático')-.2,.3),RED);tag('O MECÁNICO?',W/2,1600,82,pr(t,at(8,'mecánico?')-.2,.3),'#1f6fa8')}}];
+const KW={ventiladores:YEL,solo:'#5fd0ff',caja:YEL,automatica:YEL,poquito:YEL,carcasa:YEL,aceite:YEL,convertidor:YEL,par:YEL,rojo:'#ff7a5c',azul:'#5fd0ff',motor:YEL,freno:YEL,solito:YEL,apaga:YEL,estator:'#7ee08f',fuerza:YEL,embrague:'#d9b3ff',cambios:YEL,planetas:'#5fd0ff',sol:YEL,velocidad:YEL,ojo:'#ff7a5c',patinando:'#ff7a5c',grita:YEL};const SIN_SUB=[];

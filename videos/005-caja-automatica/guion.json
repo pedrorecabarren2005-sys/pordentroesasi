@@ -1,10 +1,17 @@
 {
- "titulo": "Prueba 3D: caja automática",
+ "titulo": "¿Por qué tu auto automático avanza solo?",
  "musica": 0.35,
  "pausa": 0.5,
  "frases": [
   "Pon dos ventiladores frente a frente. Prendes uno, ¡y el otro gira solo! Ya tienes media caja automática.",
-  "Pero el aire empuja poquito. Entonces los encierras en una carcasa, y la llenas de aceite. Ese es el convertidor de par."
+  "Pero el aire empuja poquito. Entonces los encierras en una carcasa, y la llenas de aceite. Ese es el convertidor de par.",
+  "El rojo va unido al motor. El azul, a la caja. Nunca se tocan: ¡se empujan con aceite!",
+  "Por eso, cuando sueltas el freno, tu auto avanza solito. El motor va lento, pero igual empuja aceite.",
+  "¿Y por qué no se apaga cuando frenas? Porque el azul se queda quieto, y el rojo sigue girando. El aceite resbala entre los dos.",
+  "Pero ese aceite vuelve al revés, y frena al motor. Entonces, al medio le pones una rueda chica que lo endereza. Ese es el estator. ¡Gracias a él, tu auto parte con más fuerza!",
+  "Y en carretera, un embrague une los dos lados, y giran como uno solo. Así no pierdes fuerza.",
+  "¿Y los cambios? Los hacen unos engranajes que giran alrededor de otro, como planetas alrededor del sol. Si frenas el de afuera, sale fuerza. Si giran todos juntos, sale velocidad.",
+  "Ahora, ojo. Si aceleras, el motor grita, y el auto casi no avanza, la caja puede estar patinando. Revisa el aceite de la caja, antes de que te salga más caro. ¿El tuyo es automático o mecánico?"
  ],
  "sonidos": [
   [
@@ -60,6 +67,146 @@
    "pop",
    1,
    "convertidor"
+  ],
+  [
+   "pop",
+   2,
+   "motor"
+  ],
+  [
+   "pop",
+   2,
+   "caja"
+  ],
+  [
+   "golpe",
+   2,
+   "nunca"
+  ],
+  [
+   "golpe",
+   3,
+   "avanza"
+  ],
+  [
+   "motor",
+   3
+  ],
+  [
+   "pop",
+   3,
+   "empuja"
+  ],
+  [
+   "error",
+   4,
+   "frenas"
+  ],
+  [
+   "golpe",
+   4,
+   "quieto"
+  ],
+  [
+   "pop",
+   4,
+   "rojo"
+  ],
+  [
+   "chorro",
+   4,
+   "resbala",
+   0,
+   1
+  ],
+  [
+   "pop",
+   5,
+   "vuelve"
+  ],
+  [
+   "metal",
+   5,
+   "medio"
+  ],
+  [
+   "golpe",
+   5,
+   "estator"
+  ],
+  [
+   "golpe",
+   5,
+   "fuerza"
+  ],
+  [
+   "motor",
+   6
+  ],
+  [
+   "metal",
+   6,
+   "une"
+  ],
+  [
+   "golpe",
+   6,
+   "uno"
+  ],
+  [
+   "pop",
+   7,
+   "cambios"
+  ],
+  [
+   "pop",
+   7,
+   "planetas"
+  ],
+  [
+   "metal",
+   7,
+   "frenas"
+  ],
+  [
+   "golpe",
+   7,
+   "fuerza"
+  ],
+  [
+   "golpe",
+   7,
+   "velocidad"
+  ],
+  [
+   "motor",
+   8
+  ],
+  [
+   "error",
+   8,
+   "grita"
+  ],
+  [
+   "golpe",
+   8,
+   "patinando"
+  ],
+  [
+   "pop",
+   8,
+   "revisa"
+  ],
+  [
+   "pop",
+   8,
+   "automatico"
+  ],
+  [
+   "pop",
+   8,
+   "mecanico"
   ]
- ]
+ ],
+ "texto": "¿Por qué tu auto automático avanza solo cuando sueltas el freno? 🚗💨\n\nAdentro hay dos ruedas que nunca se tocan: una la mueve el motor y la otra va a la caja. Se empujan con aceite, y por eso el auto parte solito y no se apaga cuando frenas.\n\n⚠️ Si aceleras, el motor sube y el auto casi no avanza, revisa el aceite de la caja.\n\n👇 ¿El tuyo es automático o mecánico?\n\n#cajaautomatica #mecanica #autos #comofunciona #sabiasque"
 }
