@@ -19,6 +19,29 @@ def motor(d,f=29):
     t=T(d);p=f*t+.25*np.sin(2*np.pi*.6*t);s=np.tanh(.8*sum(np.sin(2*np.pi*p*h+h)/h**.8 for h in(1,2,3,4,6,8)))+.25*bp(R.normal(size=len(t)),90,600)*(1+np.sin(4*np.pi*p))/2
     return lp(s,900)*np.minimum(1,np.minimum(t/.25,(d-t)/.35))
 def hid(d):t=T(d);f=170+70*np.sin(np.pi*t/d);return(np.sin(2*np.pi*np.cumsum(f)/SR)*.5+bp(R.normal(size=len(t)),500,1500)*.7)*np.sin(np.pi*t/d)**.6
+def _mot(f,d,k=6):
+    # motor deportivo: armónicos impares del encendido más aspereza
+    p=np.cumsum(f)/SR;t=np.arange(len(f))/SR;x=sum(np.sin(2*np.pi*p*h+h*h)/h**.75 for h in(.5,1,1.5,2,3,4,5,6)[:k+2]);x=np.tanh(1.1*x)+.22*bp(R.normal(size=len(f)),200,2600)*(1+np.sin(2*np.pi*p))/2
+    return lp(x,3200)
+def brap():
+    t=T(.34);f=np.full(len(t),62.)-60*t;x=np.sign(np.sin(2*np.pi*np.cumsum(f)/SR))*np.exp(-t*7)+.9*bp(R.normal(size=len(t)),120,2200)*np.exp(-t*13)*(1+np.sin(2*np.pi*58*t))
+    return lp(np.tanh(1.6*x),2600)*np.minimum(1,t/.003)
+def estallido(a=1):
+    t=T(.22);return a*np.tanh(2.2*(bp(R.normal(size=len(t)),90,3800)*np.exp(-t*34)*1.5+np.sin(2*np.pi*(75*t+3*np.exp(-t*50)))*np.exp(-t*26)))
+def acelera(d):
+    # sube de vueltas y pasa dos marchas
+    n=3 if d>2.5 else 2 if d>1.3 else 1;L=[]
+    for i in range(n):
+        m=int(d/n*SR);u=np.arange(m)/m;L.append(95+i*14+(235-95-i*14)*u**.85)
+    f=np.concatenate(L);x=_mot(f,d);t=np.arange(len(x))/SR;x*=np.minimum(1,np.minimum(t/.35,(len(x)/SR-t)/.25))*(.55+.45*t/t[-1])
+    for i in range(1,n):
+        j=int(i*d/n*SR);b=brap()*1.5;x[j:j+len(b)]+=b[:len(x)-j]
+    return x
+def pops(d):
+    x=np.zeros(int((d+.3)*SR));t=.0
+    while t<d:
+        e=estallido(.6+.7*R.random());j=int(t*SR);x[j:j+len(e)]+=e[:len(x)-j];t+=.07+.17*R.random()
+    return x
 for s in S[1:-1]:put(whoosh(),s-.3,.5)
 for q in G.get('sonidos',[]):
     k,s=q[0],q[1]
@@ -30,6 +53,9 @@ for q in G.get('sonidos',[]):
     elif k=='error':e=T(.3);put(np.sign(np.sin(2*np.pi*150*e))*np.exp(-e*5),t-.2,.1)
     elif k=='conteo':
         for i in range(16):put(pop(320+i*28),t-.1+i*d/16,.1)
+    elif k=='acelera':put(acelera(d),t-.05,.17)
+    elif k=='brap':put(brap(),t,.55)
+    elif k=='pops':put(pops(d),t,.42)
     elif k=='hidraulico':put(hid(d),t,.08)
     elif k=='chorro':e=T(d);put(bp(R.normal(size=len(e)),3000,9000)*np.minimum(1,np.minimum(e/.05,(d-e)/.2)),t-.1,.075)
     else:sys.exit('sonido desconocido: '+k)

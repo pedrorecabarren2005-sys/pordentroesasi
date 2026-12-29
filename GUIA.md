@@ -54,3 +54,16 @@ Three.js dentro de Chrome: luz en escalones, sombras duras de color y contorno d
 ## Línea del canal (Pedro, 28 dic 2026)
 Preguntas del dueño del auto: por qué hace esto, por qué se encendió el check, por qué sale aire caliente. La pieza se explica como respuesta a esa pregunta, no como clase.
 Primeras cifras en Instagram (28 dic, 22:25, pocas horas publicados): luz de aceite 875 vistas y 34 me gusta; excavadora 360 y 15; refrigerador 88 y 2; aire del auto 4 y 1, recién subido. Gana la luz de falla. Faltan días para compararlos bien.
+
+## FORMATO PRINCIPAL: inventar la máquina desde cero (Pedro: "empecemos así, me gusta esa forma")
+Referencia estudiada: la lavadora de @beltrix.ai (5,9 M). Se usa la forma, nunca su guion, dibujos ni ejemplos.
+1. Versión de las cavernas: "Si haces X con dos cosas de la casa, ya tienes un Y".
+2. "Pero…" y un problema gracioso que se ve (se moja, se cae, explota).
+3. "Entonces…" le agregas UNA pieza. "Ese es el ___": recién ahí se dice el nombre, con etiqueta.
+4. Se repite 5 a 7 veces, cada vez más parecido a la máquina real. Una comparación cotidiana por pieza.
+5. La falla de verdad: qué pasa cuando se gasta o la ignoras, y qué hacer.
+6. "¡Felicidades! Construiste un ___." y una pregunta para revisar el propio.
+Todo sin cortes: la misma máquina se va transformando.
+
+## Las 8 piezas para que lleguen al final (video que mandó Pedro)
+Gancho, qué se llevan si se quedan, dato útil, bucle abierto ("pero eso no es lo más loco"), otro dato, otro bucle, último dato, qué hacer ahora. El bucle abierto siempre se cierra más adelante.

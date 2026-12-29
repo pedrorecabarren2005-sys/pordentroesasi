@@ -10,7 +10,7 @@
 
 ## Preguntas del auto (prioridad)
 - [ ] ¿Por qué los BMW y deportivos suenan así al cambiar de marcha? (pedido de Pedro, siguiente)
-- [ ] 005 ¿Por qué tu auto automático avanza solo al soltar el freno? (convertidor de par, 3D)
+- [x] 005 ¿Por qué tu auto automático avanza solo al soltar el freno? (convertidor de par, 3D)
 - [ ] ¿Por qué se encendió el check? Fijo o parpadeando
 - [ ] ¿Por qué sale aire caliente del A/C?
 - [ ] ¿Por qué suena la suspensión en los baches?

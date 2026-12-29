@@ -31,5 +31,7 @@ else:
     if any([q.wait() for q in P]):sys.exit('falló un tramo')
     open(T+'/l.txt','w').write(''.join(f'file {i}.mp4\n' for i in range(k)))
     subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-f','concat','-i',T+'/l.txt','-c','copy',T+'/v.mp4'],check=True)
-    subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-i',T+'/v.mp4','-i',C+'/mezcla.wav','-map','0:v','-map','1:a','-c:v','copy','-af','loudnorm=I=-14:TP=-1.5:LRA=9','-ar','48000','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',C+'/video.mp4'],check=True)
+    # GitHub no acepta más de 100 MB
+    TAM=['-c:v','copy'] if os.path.getsize(T+'/v.mp4')<88e6 else ['-c:v','libx264','-preset','veryfast','-b:v',f'{min(8000,int(78e6*8/(N/30)/1000))}k','-maxrate','12M','-bufsize','16M','-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709']
+    subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-i',T+'/v.mp4','-i',C+'/mezcla.wav','-map','0:v','-map','1:a',*TAM,'-af','loudnorm=I=-14:TP=-1.5:LRA=9','-ar','48000','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',C+'/video.mp4'],check=True)
     print(C+'/video.mp4',os.path.getsize(C+'/video.mp4')//1000000,'MB')
