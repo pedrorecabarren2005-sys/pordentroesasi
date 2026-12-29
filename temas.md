@@ -63,3 +63,10 @@
 - [ ] Cómo se inventó: el freno de aire, el cierre, el refrigerador, la bicicleta, el semáforo, la ampolleta
 - [ ] Mecánica: diferencial, alternador, bomba de pozo, radiador, dirección hidráulica
 - [ ] Humor 3D (no solo mecánica): caballo de fuerza, pez martillo, araña de techo, banco de peces, ratón del computador
+
+## Con el gancho "ya lo tienes y casi nadie lo usa" (verificar cada dato antes del guion)
+- [ ] La flechita del marcador de bencina: te dice de qué lado está la tapa
+- [ ] El aire acondicionado desempaña el parabrisas más rápido que la pura calefacción
+- [ ] La llave de paso y el automático general: ¿sabes dónde están los de tu casa?
+- [ ] El botón de prueba del diferencial: casi nadie lo aprieta
+- [ ] El apoyacabezas: mal puesto casi no te cuida el cuello en un choque por atrás

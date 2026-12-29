@@ -129,3 +129,14 @@ Metricool gratis permite 20 publicaciones al mes contando cada red: se acabó en
 
 ## Voces
 Antonio es la voz principal: en la medición es la que más cambia de tono (6,1 semitonos, contra 3,6 a 4,2 de las otras). Para humor se prueba Nestor, `docnJuK8quOBUXe3sDlt`, y se compara cómo le va.
+
+## Gancho de "te dejo con las ganas" (reel de quedarse sin frenos, 130 mil me gusta, visto el 29 dic 2026)
+Pedro lo mandó y lo explicó: "te dice que todos los autos tienen pero no te dice, es como para engancharte". Se usa el método, no sus frases ni dibujos.
+1. **0 a 5 s:** una situación de miedo que le pasa a cualquiera, y el error que casi todos cometen. Se muestra qué pasa si lo haces.
+2. **5 a 10 s, la promesa sin decir qué es:** la solución ya la tienes (en tu auto, en tu casa, en tu cuerpo) y casi nadie la usa. No se nombra ni se dibuja: silueta, signo "?" o caja cerrada.
+3. **10 a 25 s:** cómo se llegó a ese problema, con apuro (reloj, curva que se acerca) y una cuenta: "te quedan tres oportunidades".
+4. **La respuesta por partes:** un intento a la vez. Cada uno ayuda y deja una duda que empuja al siguiente ("¿y si la curva ya está encima?").
+5. **Dato que sorprende** cerca del final, y remate: "no falló de repente: te venía avisando".
+6. **Cierre útil:** qué hacer antes, y "guárdalo para...".
+Reglas: la promesa se cumple siempre dentro del video y antes de los últimos 15 s. No se promete algo falso ni se exagera ("todos" solo si son todos). En seguridad, lo urgente nunca se deja en suspenso en el texto de la publicación: ahí van los pasos completos y las fuentes.
+Usarlo en al menos 2 de los 6 videos del día, y no en todos, para que no canse.
