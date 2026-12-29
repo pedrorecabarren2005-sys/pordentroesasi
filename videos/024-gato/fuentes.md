@@ -1,0 +1,3 @@
+- Prensa hidráulica y principio de Pascal: física general. El 20 → 1.000 kilos del panel es un ejemplo con pistones de área 1 a 50, no la ficha de un gato en particular.
+- El resto es humor.
+- Maullido generado con ElevenLabs.

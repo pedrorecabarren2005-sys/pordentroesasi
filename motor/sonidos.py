@@ -108,6 +108,7 @@ for q in G.get('sonidos',[]):
     elif k=='corta':put(corta(d),t,.14)
     elif k=='hidraulico':put(hid(d),t,.08)
     elif k=='chorro':e=T(d);put(bp(R.normal(size=len(e)),3000,9000)*np.minimum(1,np.minimum(e/.05,(d-e)/.2)),t-.1,.075)
+    elif k=='miau':x,q2=sf.read('motor/efectos/miau.wav');x=x if x.ndim==1 else x.mean(1);x=resample_poly(x,SR,q2);x/=abs(x).max();put(x,t,.62)
     else:sys.exit('sonido desconocido: '+k)
 def musica(bpm=94):
     # base suave propia: acordes, bajo, bombo y platillo

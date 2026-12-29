@@ -57,3 +57,9 @@ function motorCorte(t,w,o={}){const fz=o.fz===undefined?1:o.fz;rr(690,700,320,60
  ci(850,1125,56,'#596274',6);c.beginPath();c.moveTo(850,1125);c.lineTo(850+px,py);fs(null,34);fs(null,20,'#8b95a5');ci(850+px,py,14,'#dfe5ec',5);ci(850,1125,16,'#dfe5ec',5);rr(834,690,32,62,6,'#f4f1e6',6);rr(828,744,44,24,4,'#c9a13c',5)}
 // símbolo de falla de motor
 function luzMotor(x,y,s,on_,col='#ffb21e'){c.save();c.translate(x,y);c.scale(s,s);const f=()=>P([[-62,-20],[-40,-20],[-40,-46],[-14,-46],[-14,-62],[-34,-62],[-34,-80],[34,-80],[34,-62],[14,-62],[14,-46],[46,-46],[70,-22],[70,-6],[84,-6],[84,-26],[104,-26],[104,46],[84,46],[84,26],[70,26],[70,52],[-22,52],[-44,30],[-62,30],[-62,46],[-82,46],[-82,-36],[-62,-36]]);if(on_>.05){c.save();c.globalAlpha=on_*.35;ci(10,-10,150,col,0);c.globalAlpha=on_*.25;ci(10,-10,210,col,0);c.restore()}f();fs(null,20,INK);f();fs(null,13,on_>.05?mz('#4a4438',col,on_):'#4a4438');c.restore()}
+
+// piezas con volumen: luz arriba a la izquierda, sombra con achurado abajo a la derecha
+const clarea=(h,k)=>mz(h,'#ffffff',k),oscu=(h,k)=>mz(h,'#1d1a4a',k);
+const vol=(x,y,w,h,r,col,lw=8)=>{rr(x,y,w,h,r,grad(x,y,x+w*.6,y+h,clarea(col,.22),col,oscu(col,.28)),0);c.save();c.beginPath();c.roundRect(x,y,w,h,r);c.clip();c.lineWidth=Math.max(3,Math.min(w,h)*.02);c.strokeStyle='rgba(25,20,70,.16)';const n=Math.min(w,h)*.5;for(let i=0;i<9;i++){c.beginPath();c.moveTo(x+w-n+i*n/9,y+h+4);c.lineTo(x+w+4,y+h-n+i*n/9);c.stroke()}c.beginPath();c.roundRect(x+lw,y+lw,w-2*lw,h-2*lw,Math.max(0,r-lw));c.lineWidth=lw*.8;c.strokeStyle='rgba(255,255,255,.28)';c.stroke();c.restore();rr(x,y,w,h,r,null,lw)};
+const bola=(x,y,r,col,lw=8)=>{const g=c.createRadialGradient(x-r*.35,y-r*.4,r*.1,x,y,r*1.1);g.addColorStop(0,clarea(col,.4));g.addColorStop(.55,col);g.addColorStop(1,oscu(col,.35));ci(x,y,r,g,lw)};
+const sombra=(x,y,w,h=.18)=>{c.beginPath();c.ellipse(x,y,w,w*h,0,0,7);c.fillStyle='rgba(20,18,60,.28)';c.fill()};

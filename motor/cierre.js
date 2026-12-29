@@ -9,6 +9,7 @@ window.draw=t=>{c=main;c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;
  const d=.2,k=i&&!window.SIN_CORTE?pr(t,S[i],d):1;
  if(k<1){c.save();SC[i-1](t);c.restore();c.save();const e=ez(k);c.beginPath();c.rect(0,H*(1-e),W,H*e+2);c.clip();c.translate(0,H*(1-e)*.35);SC[i](t);c.restore();c.fillStyle=YEL;c.fillRect(0,H*(1-e)-14,W,14)}
  else{c.save();SC[i](t);c.restore()}
+ if(window.LUZ2D&&BG.luz){c.globalCompositeOperation='soft-light';c.drawImage(BG.luz,0,0);c.globalCompositeOperation='source-over'}
  c.drawImage(BG.noise,0,0);subs(t)};
 window.shot=(t,q=.93)=>{draw(t);return cv.toDataURL('image/jpeg',q).slice(23)};
-window.init=async()=>{await document.fonts.load('900 60px Montserrat');initBG();return true};
+window.init=async()=>{await document.fonts.load('900 60px Montserrat');initBG();BG.luz=mk(W,H,()=>{c.fillStyle=grad(0,0,W,H,'rgba(255,240,200,.75)','rgba(255,255,255,.08)','rgba(20,20,90,.6)');c.fillRect(0,0,W,H)});return true};
