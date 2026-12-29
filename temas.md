@@ -70,3 +70,13 @@
 - [ ] La llave de paso y el automático general: ¿sabes dónde están los de tu casa?
 - [ ] El botón de prueba del diferencial: casi nadie lo aprieta
 - [ ] El apoyacabezas: mal puesto casi no te cuida el cuello en un choque por atrás
+
+## Para mandárselo a alguien (Pedro, 29 dic 2026: "vídeos que se puedan compartir"). Primeros en la fila; verificar cada dato
+- [ ] Al que maneja con la luz del check prendida hace meses: qué se está rompiendo mientras tanto
+- [ ] Al que anda con el estanque en reserva: qué le pasa a la bomba de bencina
+- [ ] Al que sube los pies al tablero: qué hace el airbag cuando se abre
+- [ ] Al que le echa agua fría al motor hirviendo: por qué se parte
+- [ ] Al que deja el cargador enchufado: cuánto gasta de verdad
+- [ ] A tu mamá, que guarda la olla caliente en el refrigerador: ¿se echa a perder o no?
+- [ ] A tu amigo que dice que no ronca: qué suena ahí adentro
+- [ ] Al que infla los neumáticos "al ojo": cómo se gasta la goma
