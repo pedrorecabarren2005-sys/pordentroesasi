@@ -351,3 +351,5 @@ Y de maurii_mon_: contador que baja con cada desgracia ("ALFOMBRA: -1", "GUANTER
 - Ojo con "¿quién tiene la culpa?": en autosaldescubierto casi todos hacen 2 a 5 mil vistas y uno solo explotó (52 mil me gusta, 2.300 comentarios). Piso bajo, techo alto. Los cuentos de moraoepico y quepasaen3d nunca bajan de 12 mil. **Prioridad: 2 cuentos por cada quiz de tránsito.**
 - Pieza nueva `Wankel(E)` (motor/piezas/wankel.js): rotor, caja y cámaras con la fórmula real (epitrocoide); `W.fase(i)` dice en qué tiempo va cada cámara. Ejemplo: 047.
 - Revisar que ningún grito o etiqueta dure más que su plano (el "¡CLAC!" de 043 se colaba al plano siguiente).
+- **Nombre correcto de la herramienta:** lo que se mete en la chicharra es un DADO, no una llave. En 046 decía "la llave del 10" y se veía un dado: los mecánicos lo corrigen en los comentarios. Antes de poner un nombre en pantalla, mirar qué se está dibujando.
+- **Rayas del piso con sentido:** la línea de "ceda" va solo en la pista que ENTRA a la rotonda. Revisar cada raya, flecha y letrero con la pregunta "¿a quién le habla?".
