@@ -14,6 +14,14 @@ Comercial falso (sarcasmo):
 - [ ] El que se pega atrás: "modo sombra"
 - [ ] La bocina de la luz verde: 0,2 segundos
 - [ ] "Ya voy llegando": el viaje en el tiempo
+Tipos de conductor (cariositylab: 160 a 416 mil vistas cada uno; se etiqueta al amigo). Siempre con un dato técnico real adentro:
+- [ ] El que anda con dos soles en vez de focos (por qué encandila: altura y ángulo del foco)
+- [ ] El que se va por la pista izquierda a 80 y no se corre
+- [ ] El amigo que no maneja porque ya tiene tres choferes (y nunca pone para la bencina)
+- [ ] Lavas el auto y llueve: ¿te persiguen las nubes?
+- [ ] "¿Te vas?" y te quedas diez minutos más en el estacionamiento
+- [ ] La paloma que tiene fichado tu auto
+- [ ] El que usa dos estacionamientos: uno para el auto y otro para el ego
 Servicio puro:
 - [ ] Si tu auto huele a calcetín al prender el aire: filtro de cabina, moho y apagar el A/C antes de llegar
 Consejo con plan absurdo:
