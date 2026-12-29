@@ -1,0 +1,3 @@
+- 48 % no avisa al cambiar de pista, 25 % al doblar, 12.000 vehículos observados (SAE 2012-01-0261): https://saemobilus.sae.org/content/2012-01-0261/ , https://www.autoblog.com/2012/05/01/turn-signal-neglect-study/
+- Parpadeo rápido por ampolleta quemada o LED de bajo consumo: https://7zap.com/en/articles/lighting/turn-signal-flashes-too-fast-on-one-side-bulb-load-ground-issue-or-socket-heat-damage
+- Inspirado en el tipo de humor del reel que mandó Pedro (comercial falso). Tema, textos, personajes y escenas propios.
