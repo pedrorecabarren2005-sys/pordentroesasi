@@ -158,5 +158,13 @@
  "040-amigo": [
   "cuento-varias-voces",
   "autos"
+ ],
+ "041-revision": [
+  "cuento-varias-voces",
+  "autos-chile"
+ ],
+ "042-ruidito": [
+  "cuento-varias-voces",
+  "autos"
  ]
 }

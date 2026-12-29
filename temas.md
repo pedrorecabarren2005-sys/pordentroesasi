@@ -129,3 +129,16 @@ Animal o cosa con cara + dato real:
 2. El que "te ayuda" a estacionar: dale, dale, dale... (¡PUM!) "ahí no más". Torre de control de aeropuerto, y cobra propina.
 3. El que dice "yo te lo arreglo" y le sobran tres tornillos: el auto cada vez con menos piezas y siempre "quedó mejor que de fábrica".
 4. El copiloto que frena con el pie sin tener pedal: hoyo en el piso, pedal imaginario con ficha técnica.
+
+## Cuentos con varias voces (la receta más fuerte, 29 dic). Nuestros, no copiados
+Hechos: 040 el amigo que arregla el auto en 10 minutos, 041 la revisión técnica, 042 el ruidito que se esconde del mecánico.
+- [ ] Le echas diez lucas de bencina y la aguja ni se despeina (la aguja con cara, mirándote)
+- [ ] Te subes al auto en enero: el cinturón está a mil grados y el volante no se puede tocar (dato real: dejar una rendija y el parasol)
+- [ ] Tu papá enseñándole a manejar a tu hermano chico
+- [ ] El mall: 40 minutos buscando el auto y estaba en el piso de abajo
+- [ ] El amigo que pone mil pesos para la bencina y elige la música
+- [ ] Tu mamá llama cuando vas manejando / la mamá y "te corrí el auto un poquito"
+- [ ] Prestaste el auto: el asiento, el espejo, la radio y la luz roja que apareció
+- [ ] El vecino que calienta el auto media hora a las 6 de la mañana
+- [ ] Cambiaste la ampolleta del auto y sacaste medio auto (dato real: hay autos donde hay que sacar el parachoques)
+Fechas que sirven en Chile: patente terminada en 9 = enero, 0 = febrero; marzo permiso de circulación; revisión técnica 1 = abril … 8 = noviembre.

@@ -81,7 +81,7 @@ def pops(d):
     while t<d:
         e=estallido(.6+.7*R.random());j=int(t*SR);x[j:j+len(e)]+=e[:len(x)-j];t+=.07+.17*R.random()
     return x
-for s in S[1:-1]:put(whoosh(),s-.3,.5)
+for s in S[1:-1]:put(whoosh(),s-.3,.14 if G.get('habla') else .5) # en los cuentos con diálogo, casi sin soplido entre frases
 for q in G.get('sonidos',[]):
     k,s=q[0],q[1]
     if k=='motor':put(motor(S[s+1]-S[s]+(.1 if s else 0)),max(0,S[s]-.15),.09);continue
