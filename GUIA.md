@@ -349,3 +349,5 @@ Y de maurii_mon_: contador que baja con cada desgracia ("ALFOMBRA: -1", "GUANTER
 - Para nosotros: dichos chilenos de autos al pie de la letra, objetos de casa chilena, y "¿quién tiene la culpa?" con la regla real de tránsito al final.
 - controlmalo (60 mil me gusta, 1.700 enviados): la vida contada como **videojuego**: "MISIÓN: HELADO", "¡OBTIENES… CALDO!", menú de pausa donde alguien apagó el sonido y por eso no suena la fanfarria (chiste que vuelve en el último segundo, sobre negro). Formato para usar con autos: "MISIÓN: encontrar la llave del 10", "¡OBTIENES… UNA DEL 11!".
 - Ojo con "¿quién tiene la culpa?": en autosaldescubierto casi todos hacen 2 a 5 mil vistas y uno solo explotó (52 mil me gusta, 2.300 comentarios). Piso bajo, techo alto. Los cuentos de moraoepico y quepasaen3d nunca bajan de 12 mil. **Prioridad: 2 cuentos por cada quiz de tránsito.**
+- Pieza nueva `Wankel(E)` (motor/piezas/wankel.js): rotor, caja y cámaras con la fórmula real (epitrocoide); `W.fase(i)` dice en qué tiempo va cada cámara. Ejemplo: 047.
+- Revisar que ningún grito o etiqueta dure más que su plano (el "¡CLAC!" de 043 se colaba al plano siguiente).
