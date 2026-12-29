@@ -1,0 +1,3 @@
+- Parpadeo por la atmósfera y planetas vistos como discos: EarthSky, Scientific American, UW-Madison, Space.com.
+- Óptica adaptativa (espejo deformable): astronomía general.
+- Ojo: cerca del horizonte un planeta también puede titilar; por eso el texto dice "casi seguro".

@@ -63,3 +63,9 @@ const clarea=(h,k)=>mz(h,'#ffffff',k),oscu=(h,k)=>mz(h,'#1d1a4a',k);
 const vol=(x,y,w,h,r,col,lw=8)=>{rr(x,y,w,h,r,grad(x,y,x+w*.6,y+h,clarea(col,.22),col,oscu(col,.28)),0);c.save();c.beginPath();c.roundRect(x,y,w,h,r);c.clip();c.lineWidth=Math.max(3,Math.min(w,h)*.02);c.strokeStyle='rgba(25,20,70,.16)';const n=Math.min(w,h)*.5;for(let i=0;i<9;i++){c.beginPath();c.moveTo(x+w-n+i*n/9,y+h+4);c.lineTo(x+w+4,y+h-n+i*n/9);c.stroke()}c.beginPath();c.roundRect(x+lw,y+lw,w-2*lw,h-2*lw,Math.max(0,r-lw));c.lineWidth=lw*.8;c.strokeStyle='rgba(255,255,255,.28)';c.stroke();c.restore();rr(x,y,w,h,r,null,lw)};
 const bola=(x,y,r,col,lw=8)=>{const g=c.createRadialGradient(x-r*.35,y-r*.4,r*.1,x,y,r*1.1);g.addColorStop(0,clarea(col,.4));g.addColorStop(.55,col);g.addColorStop(1,oscu(col,.35));ci(x,y,r,g,lw)};
 const sombra=(x,y,w,h=.18)=>{c.beginPath();c.ellipse(x,y,w,w*h,0,0,7);c.fillStyle='rgba(20,18,60,.28)';c.fill()};
+
+// REBOBINAR: tras cada solución que falla, la escena vuelve atrás como cinta de video.
+// tReb(t,t0,d,atras): tiempo que hay que dibujar (entre t0 y t0+d retrocede 'atras' segundos).
+// rebobina(t,t0,d): rayas y flechas encima; llamar al final de la escena.
+const tReb=(t,t0,d=.55,atras=1.6)=>t>=t0&&t<t0+d?t0-atras*((t-t0)/d):t;
+function rebobina(t,t0,d=.55){if(t<t0||t>t0+d)return;const f=Math.floor(t*30);c.save();c.globalAlpha=.34;c.fillStyle='#1b2540';c.fillRect(-90,-90,W+180,H+180);c.globalAlpha=.16;c.fillStyle='#fff';for(let y=(f*7)%12;y<H;y+=12)c.fillRect(0,y,W,3);c.globalAlpha=.75;for(let i=0;i<3;i++){const y=((f*173+i*677)%H);c.fillStyle=i?'#dfe9ff':'#ff4d5e';c.fillRect(0,y,W,i?5:8)}c.globalAlpha=1;c.fillStyle='#fff';for(const x of[470,560]){c.beginPath();c.moveTo(x,960);c.lineTo(x+76,905);c.lineTo(x+76,1015);c.closePath();c.fill()}c.restore()}

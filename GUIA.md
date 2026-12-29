@@ -112,3 +112,20 @@ Si el enlace con `attachment` no baja, abrir en el navegador integrado el otro e
 - Voz con ganas: signos de exclamación en el problema y en el nombre de la pieza, y `[excited]` al inicio del texto en ElevenLabs.
 - Decir el nombre técnico cuando existe (papel microporoso, geometría variable, elemento filtrante), explicado con algo de la casa.
 - No saltarse problemas reales de la máquina: preguntarse "¿y qué le falta para que un mecánico diga que está completa?" (filtro de aire, hoyo en bajas).
+
+## Método "pasa a paso con rebobinado" (estudiado en un reel de frenos con 363 mil me gusta, 29 dic 2026)
+Pedro lo mandó como referencia. Se copia el método, nunca sus dibujos, frases ni personajes.
+- Empieza con la solución más tonta, ya en acción desde el primer cuadro.
+- Un solo lugar y un solo objeto en todo el video. El objeto se vuelve transparente para ver la pieza trabajar.
+- Título de capítulo arriba en 2 a 4 palabras, con la palabra clave en amarillo. Cambia con cada invento.
+- Cada pieza se nombra con una etiqueta solo cuando aparece.
+- Cuando algo falla, timbre rojo ("¡SIN FRENOS!") y después **rebobinado** de medio segundo (`tReb` y `rebobina` en kit2d.js). Eso explica por qué se vuelve a empezar.
+- La cámara va del plano general a la pieza y vuelve. Nunca queda quieta más de 3 segundos.
+- Al final se arma todo de nuevo y se ve completo.
+- Duración: hasta 126 s si cada 5 a 8 s aparece un problema nuevo.
+
+## Publicar (desde el 29 dic 2026)
+Metricool gratis permite 20 publicaciones al mes contando cada red: se acabó en diciembre. Instagram se publica por vidIQ: subir el video con su enlace de GitHub, crear el borrador y programarlo (0 créditos), a una hora de distancia o más entre videos.
+
+## Voces
+Antonio es la voz principal: en la medición es la que más cambia de tono (6,1 semitonos, contra 3,6 a 4,2 de las otras). Para humor se prueba Nestor, `docnJuK8quOBUXe3sDlt`, y se compara cómo le va.

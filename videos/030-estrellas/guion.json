@@ -1,0 +1,156 @@
+{
+ "titulo": "Las estrellas no parpadean",
+ "musica": 0.33,
+ "pausa": 0.45,
+ "kit": 1,
+ "frases": [
+  "¿Por qué las estrellas parpadean? ¡No parpadean! Te están engañando, y el culpable está encima de tu cabeza.",
+  "La luz de una estrella viaja años, derechita, sin chocar con nada. Y justo al final, ¡se encuentra con nuestro aire!",
+  "El aire está revuelto: un pedazo caliente, otro frío. Cada uno dobla la luz un poquito. Por eso te llega temblando. Es como mirar una moneda, en el fondo de una piscina.",
+  "¿Y ese punto que brilla, pero no parpadea? ¡Casi seguro es un planeta! Está mucho más cerca, y su luz llega más gorda. Unos rayos tiemblan para acá, otros para allá, ¡y se compensan!",
+  "¿Cómo lo arreglan los astrónomos? ¿La solución tonta? Soplar el aire. La buena: poner el telescopio arriba, en el espacio. O en un cerro bien alto y seco, ¡como en el norte de Chile!",
+  "Y hay un truco todavía más vivo: un espejo que se dobla cientos de veces por segundo, para borrar el temblor. Se llama óptica adaptativa.",
+  "Esta noche haz la prueba: si parpadea, es estrella. Si no, es planeta. Mándaselo a alguien, para mirar juntos."
+ ],
+ "sonidos": [
+  [
+   "pop",
+   0,
+   "estrellas"
+  ],
+  [
+   "golpe",
+   0,
+   "no"
+  ],
+  [
+   "error",
+   0,
+   "enganando"
+  ],
+  [
+   "golpe",
+   0,
+   "culpable"
+  ],
+  [
+   "silbido",
+   1,
+   "viaja",
+   0,
+   1.2
+  ],
+  [
+   "golpe",
+   1,
+   "aire"
+  ],
+  [
+   "chorro",
+   2,
+   "revuelto",
+   0,
+   1.2
+  ],
+  [
+   "pop",
+   2,
+   "caliente"
+  ],
+  [
+   "pop",
+   2,
+   "frio"
+  ],
+  [
+   "chorro",
+   2,
+   "moneda",
+   0,
+   1.4
+  ],
+  [
+   "pop",
+   3,
+   "punto"
+  ],
+  [
+   "golpe",
+   3,
+   "planeta"
+  ],
+  [
+   "pop",
+   3,
+   "cerca"
+  ],
+  [
+   "pop",
+   3,
+   "gorda"
+  ],
+  [
+   "golpe",
+   3,
+   "compensan"
+  ],
+  [
+   "error",
+   4,
+   "soplar"
+  ],
+  [
+   "silbido",
+   4,
+   "espacio",
+   0,
+   0.8
+  ],
+  [
+   "golpe",
+   4,
+   "cerro"
+  ],
+  [
+   "golpe",
+   4,
+   "chile"
+  ],
+  [
+   "metal",
+   5,
+   "espejo"
+  ],
+  [
+   "metal",
+   5,
+   "segundo"
+  ],
+  [
+   "pop",
+   5,
+   "borrar"
+  ],
+  [
+   "golpe",
+   5,
+   "optica"
+  ],
+  [
+   "pop",
+   6,
+   "parpadea"
+  ],
+  [
+   "pop",
+   6,
+   "planeta"
+  ],
+  [
+   "golpe",
+   6,
+   "mandaselo"
+  ]
+ ],
+ "texto": "Las estrellas no parpadean: te engaña el aire ⭐👀\n\nSu luz llega derechita, y al final cruza nuestro aire revuelto, que la dobla para todos lados.\n\n🔭 La prueba de esta noche:\n✨ Parpadea: casi seguro es una estrella.\n🪐 Brilla fijo: casi seguro es un planeta.\n\n👇 Mándaselo a alguien para mirar juntos\n\n#estrellas #astronomia #planetas #cielo #curiosidades"
+}

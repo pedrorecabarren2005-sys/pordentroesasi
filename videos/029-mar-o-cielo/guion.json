@@ -1,0 +1,190 @@
+{
+ "titulo": "¿Por qué ya no se explora el mar?",
+ "musica": 0.33,
+ "pausa": 0.45,
+ "kit": 1,
+ "frases": [
+  "¿Por qué ya nadie explora el mar, y todos miran al cielo? Ojo: ¡el mar sí se explora! Pero es mucho más difícil de lo que crees.",
+  "Problema uno: el peso del agua. Bajas diez metros, y ya tienes el doble de presión encima. En lo más hondo, ¡es como tener un auto parado en cada uña!",
+  "¿La solución tonta? Un traje de buzo más grueso. ¡Te aplasta igual! La buena: una esfera de metal, porque la bola reparte el apretón por todos lados.",
+  "Así llegaron dos hombres al fondo más hondo, en mil novecientos sesenta. ¡Nueve años antes de pisar la Luna!",
+  "Problema dos: allá abajo no se ve nada. La luz del sol se acaba. Y la radio casi no pasa por el agua. ¡Ni wifi, ni GPS!",
+  "En el espacio es al revés: está casi vacío. La luz viaja libre, y un telescopio ve galaxias, sin moverse de aquí.",
+  "¿Entonces cómo miramos el fondo? ¡A gritos! El barco tira un sonido, rebota, y vuelve. Eso es el sonar. Con eso llevamos mapeada, poco más de la cuarta parte.",
+  "Pero verlo, con cámaras, ¡menos del cero coma cero cero uno por ciento del fondo profundo! El resto, nadie lo ha visto. Y además, el espacio se lleva mucha más plata.",
+  "¿Y tú? ¿Bajarías al fondo del mar, o subirías al espacio?"
+ ],
+ "sonidos": [
+  [
+   "chorro",
+   0,
+   "mar",
+   0,
+   1.2
+  ],
+  [
+   "pop",
+   0,
+   "cielo"
+  ],
+  [
+   "golpe",
+   0,
+   "explora"
+  ],
+  [
+   "error",
+   0,
+   "dificil"
+  ],
+  [
+   "golpe",
+   1,
+   "peso"
+  ],
+  [
+   "pop",
+   1,
+   "doble"
+  ],
+  [
+   "golpe",
+   1,
+   "auto"
+  ],
+  [
+   "golpe",
+   1,
+   "una"
+  ],
+  [
+   "pop",
+   2,
+   "traje"
+  ],
+  [
+   "golpe",
+   2,
+   "aplasta"
+  ],
+  [
+   "error",
+   2,
+   "igual"
+  ],
+  [
+   "metal",
+   2,
+   "esfera"
+  ],
+  [
+   "pop",
+   2,
+   "bola"
+  ],
+  [
+   "chorro",
+   3,
+   "fondo",
+   0,
+   1.2
+  ],
+  [
+   "golpe",
+   3,
+   "nueve"
+  ],
+  [
+   "pop",
+   3,
+   "luna"
+  ],
+  [
+   "error",
+   4,
+   "nada"
+  ],
+  [
+   "error",
+   4,
+   "radio"
+  ],
+  [
+   "error",
+   4,
+   "wifi"
+  ],
+  [
+   "error",
+   4,
+   "gps"
+  ],
+  [
+   "silbido",
+   5,
+   "luz",
+   0,
+   0.8
+  ],
+  [
+   "pop",
+   5,
+   "galaxias"
+  ],
+  [
+   "golpe",
+   6,
+   "gritos"
+  ],
+  [
+   "pop",
+   6,
+   "sonido"
+  ],
+  [
+   "pop",
+   6,
+   "rebota"
+  ],
+  [
+   "pop",
+   6,
+   "vuelve"
+  ],
+  [
+   "golpe",
+   6,
+   "cuarta"
+  ],
+  [
+   "golpe",
+   7,
+   "menos"
+  ],
+  [
+   "error",
+   7,
+   "nadie"
+  ],
+  [
+   "metal",
+   7,
+   "plata"
+  ],
+  [
+   "chorro",
+   8,
+   "mar",
+   0,
+   0.8
+  ],
+  [
+   "silbido",
+   8,
+   "espacio",
+   0,
+   0.8
+  ]
+ ],
+ "texto": "¿Por qué ya nadie explora el mar? 🌊🚀\n\nSí se explora, pero cuesta mucho más que mirar el cielo:\n⚖️ Cada 10 metros se suma otra atmósfera de presión.\n🌑 Allá abajo no llega el sol, y la radio casi no pasa.\n📡 Por eso el fondo se \"mira\" con sonido: va mapeado poco más de la cuarta parte.\n👀 Y visto con cámaras, menos del 0,001 % del fondo profundo.\n\n¿Bajarías al fondo del mar o subirías al espacio? 👇\n\n#mar #oceano #espacio #curiosidades #sabiasque"
+}

@@ -1,0 +1,4 @@
+- Menos de 0,001 % del fondo profundo visto con cámaras: Science Advances, 2025 (Scientific American, EurekAlert).
+- 28,7 % del fondo mapeado con sonar: Seabed 2030 (NOAA/IHO), abril 2026.
+- El espacio recibe varias veces más fondos públicos en Estados Unidos: CAP, Issues in Science and Technology.
+- Batiscafo Trieste, 1960, y Luna, 1969: historia conocida. Presión: 1 atmósfera más cada 10 m; unos 1.100 kg por cm² en lo más hondo.
