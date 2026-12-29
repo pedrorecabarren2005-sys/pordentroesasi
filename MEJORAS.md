@@ -14,7 +14,7 @@ La tarea diaria de investigación (3 horas) lee esto primero, hace lo de "Pendie
 - Cuentos con varias voces: `motor/ayuda/voces.py`, subtítulo de color por personaje (`window.HABLA`). Decorados para reusar en `motor/piezas/decorados.js`: Cabina, Calle, Sala (taller o planta), Ruidito (bichito morado).
 - Calendario ya puesto (descontar de los 3 del día):
   - 31 dic: 042 ruidito 10:00, tostadora 13:20, 044 maleta 18:00
-  - 1 ene: 038 calentado 10:30, 033 vecino 13:20, 034 limpiaparabrisas 19:00
+  - 1 ene: 038 calentado 10:30, (13:20 LIBRE: 033 vecino salió el 29 dic, llenar con uno nuevo), 034 limpiaparabrisas 19:00
   - 2 ene: 037 playa 10:30, 035 intermitente 13:20, 036 bocina 19:00
   - 3 ene: mar o cielo 10:30, 039 copiloto 13:20, 041 revisión 19:00
   - 4 ene: 043 diez lucas 10:30, estrellas 13:20, estrella de mar 19:00
