@@ -22,6 +22,12 @@ La tarea diaria de investigación (3 horas) lee esto primero, hace lo de "Pendie
   (Los que no aparezcan en la lista quedaron sin dibujar o sin revisar: terminarlos y programarlos a esa hora.)
   (Mirar `vidiq_social_post_list` con estado scheduled: esa lista manda.)
 
+## TikTok (Pedro aceptó el 29 dic 2026: público, con comentarios, reglas de música)
+- Cada video nuevo va a los DOS: Instagram y TikTok, a la misma hora, en la misma publicación de vidIQ. Destino TikTok: platformAccountId `_000J8_n0chxJPiHRYesZ1oN1GTvzGGhbo-Q`, privacyLevel PUBLIC_TO_EVERYONE, allowComment true, musicUsageConfirmed true, isAiGenerated true.
+- Si más adelante él cambia algo de esto, manda lo último que diga.
+- Atrasados programados solo en TikTok hasta el 6 ene (15:00 y 21:00). No repetirlos.
+- Ya estaban antes: excavadora, presión de aceite, aire acondicionado, retro, turbo, caja automática, Maykol BM.
+
 ## Presupuesto de voz
 Quedan unos 14.900 créditos de ElevenLabs hasta el 28 de enero: como máximo 500 por día. Un cuento gasta unos 400. Mezcla diaria: 1 cuento con voces + 1 corto SIN voz (8 a 11 s, frase fija arriba, solo ruidos: ejemplos 039 y 043) + 1 más si alcanza.
 
