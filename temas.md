@@ -44,9 +44,22 @@
 - [x] 021 Consejos automotrices
 - [x] 024 El gato hidráulico (gato de verdad)
 - [x] 023 La grúa horquilla de peluquería
+- [x] 031 La estrella de mar famosa (paparazzi)
 
 ## Curiosidades y "cómo se inventó"
 - [x] 025 Ventanas redondas del avión
 - [x] 026 Los puntitos del microondas
 - [x] 027 El inodoro, inventado desde cero
 - [x] 028 El ascensor, inventado desde cero
+- [x] 029 ¿Por qué ya no se explora el mar?
+- [x] 030 Las estrellas no parpadean
+
+## Siguientes (alternar: uno de mecánica, uno de otra cosa)
+- [ ] ¿Por qué se arrugan los dedos en el agua? (los nervios aprietan los vasos; agarra mejor en mojado)
+- [ ] ¿Por qué tiembla tanto Chile? (placa de Nazca, unos 7 cm al año; Valdivia 1960, 9,5)
+- [ ] ¿Por qué el gato cae parado? (columna flexible; no siempre)
+- [ ] ¿Por qué la cebolla te hace llorar? (gas; cuchillo sin filo lanza más gotitas; PNAS 2025)
+- [ ] ¿Por qué el mar es salado? (rocas por los ríos y fuentes del fondo)
+- [ ] Cómo se inventó: el freno de aire, el cierre, el refrigerador, la bicicleta, el semáforo, la ampolleta
+- [ ] Mecánica: diferencial, alternador, bomba de pozo, radiador, dirección hidráulica
+- [ ] Humor 3D (no solo mecánica): caballo de fuerza, pez martillo, araña de techo, banco de peces, ratón del computador

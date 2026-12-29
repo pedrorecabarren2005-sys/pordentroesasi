@@ -1,0 +1,2 @@
+# uso: fin.sh NNN-nombre  -> mide y saca hoja del video terminado
+cd "$(dirname "$0")/../.."; f=videos/$1/video.mp4; ffmpeg -nostdin -i $f -af ebur128=peak=true -f null - 2>&1 | grep -E "I:|Peak:" | tail -2; d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $f); echo dur $d $(stat -c %s $f); ffmpeg -nostdin -v error -y -i $f -vf "fps=32/$d,scale=240:-1,tile=8x4" -frames:v 1 /tmp/hoja_$1.jpg

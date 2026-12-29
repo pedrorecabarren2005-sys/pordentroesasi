@@ -1,0 +1,1 @@
+function maykol(x,y,s,o={}){c.save();c.translate(x,y);c.scale(s,s);rr(-251,500,502,1200,0,'#f4f1e6',12);torso(0,60,1.5,'#f4f1e6');c.fillStyle='#f4f1e6';c.fillRect(-244,530,488,60);cara(0,40,1.6,{gorro:'#e8372c',lentes:1,...o});c.restore()}

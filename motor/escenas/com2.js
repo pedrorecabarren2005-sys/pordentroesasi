@@ -1,0 +1,4 @@
+const sello=(s,t,a,b,col,y=640,sz=120)=>{const k=on(t,a,b);if(k<=0)return;c.save();c.translate(540,y);c.rotate(-.08);const z=1+(1-out(pr(t,a,.2)))*1.5;c.scale(z,z);c.font=`900 ${sz}px Montserrat`;const w=c.measureText(s).width+90;rr(-w/2-18,-sz*.86,w+36,sz*1.72,26,'#fff',9);rr(-w/2,-sz*.7,w,sz*1.4,18,col,0);T(s,0,6,sz,'#fff',{sw:0});c.restore()};
+const pared=(a,b,f)=>{c.fillStyle=grad(0,0,0,H,a,b);c.fillRect(-90,-90,W+180,H+180);if(f){c.fillStyle=f;for(let y=0;y<9;y++)for(let x=-1;x<8;x++)rr(x*170+(y%2)*85,y*120+300,158,108,8,f,0)}};
+const MK={gorro:'#e8372c',lentes:1};
+const barrido=(t,a,f)=>{const k=ez(pr(t,a,.35));if(k<=0)return false;c.save();c.beginPath();c.rect(-90,H*(1-k)-90,W+180,H*k+180);c.clip();f();c.restore();if(k<1){c.fillStyle=YEL;c.fillRect(-90,H*(1-k)-104,W+180,14)}return k>=1};

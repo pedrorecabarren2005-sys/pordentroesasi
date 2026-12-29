@@ -1,0 +1,131 @@
+{
+ "titulo": "La estrella de mar",
+ "musica": 0,
+ "pausa": 1.2,
+ "kit": 1,
+ "frases": [
+  "¿Sabías que si una estrella de mar pierde un brazo, le vuelve a crecer? Pero, ¿qué pasaría, si fuera una estrella... de verdad?",
+  "¡Se pone lentes! ¡Le ponen alfombra roja! ¡Y los cangrejos, sacándole fotos!",
+  "¡Estrella! ¡De mar! ¡Estrella de maaar!",
+  "¡Un autógrafo para el pulpo! ¡Una selfi con el pez globo! Y la almeja, de guardaespaldas, ¡no deja pasar a nadie!"
+ ],
+ "sonidos": [
+  [
+   "pop",
+   0,
+   "estrella"
+  ],
+  [
+   "golpe",
+   0,
+   "pierde"
+  ],
+  [
+   "error",
+   0,
+   "brazo"
+  ],
+  [
+   "pop",
+   0,
+   "crecer"
+  ],
+  [
+   "error",
+   0,
+   "pero"
+  ],
+  [
+   "golpe",
+   0,
+   "verdad"
+  ],
+  [
+   "golpe",
+   1,
+   "lentes"
+  ],
+  [
+   "pop",
+   1,
+   "lentes"
+  ],
+  [
+   "chorro",
+   1,
+   "alfombra",
+   0,
+   0.6
+  ],
+  [
+   "pop",
+   1,
+   "cangrejos"
+  ],
+  [
+   "metal",
+   1,
+   "sacandole"
+  ],
+  [
+   "metal",
+   1,
+   "fotos"
+  ],
+  [
+   "disco",
+   2,
+   "estrella",
+   0,
+   2.8
+  ],
+  [
+   "golpe",
+   2,
+   "mar"
+  ],
+  [
+   "golpe",
+   2,
+   "maaar"
+  ],
+  [
+   "pop",
+   3,
+   "autografo"
+  ],
+  [
+   "raspa",
+   3,
+   "pulpo",
+   0,
+   0.35
+  ],
+  [
+   "pop",
+   3,
+   "selfi"
+  ],
+  [
+   "metal",
+   3,
+   "globo"
+  ],
+  [
+   "golpe",
+   3,
+   "almeja"
+  ],
+  [
+   "golpe",
+   3,
+   "pasar"
+  ],
+  [
+   "error",
+   3,
+   "nadie"
+  ]
+ ],
+ "texto": "¿Y si la estrella de mar fuera una estrella DE VERDAD? ⭐🕶️\n\nLo real: si pierde un brazo, le vuelve a crecer. Se demora meses, pero crece.\nLo otro... los cangrejos paparazzi no descansan. 🦀📸\n\n¿A quién le pedirías un autógrafo tú? 👇\n\n#estrellademar #mar #humorchileno #curiosidades #animacion3d"
+}
