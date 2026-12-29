@@ -183,6 +183,16 @@ Reglas: el objeto o animal tiene cara y reacciona (mucha risa está en la reacci
 - `MU=Mundo(E)`: `MU.cielo('dia'|'tarde'|'noche')` (llamarlo primero), `MU.nubes(7)`, `MU.pasto(1400,18,{calle:[z,ancho]})`, `MU.calle({z,an})`, `MU.barrio(7,-7)`, `MU.taller({y})`, y en cada cuadro `MU.t(t)`.
 - Sonidos propios de dibujo animado: pito_sube, pito_baja, boing, boing_chico, bocina, salpica, xilo_sube, xilo_baja, disco_raya, redoble, remate, golpazo, subida, grillos, aplauso, zas. `subida` y `redoble` terminan justo en la palabra.
 
+## Calidad al publicar (29 dic 2026)
+- Pedro avisó que un video recién subido se veía mal. Medido: a los 18 minutos Instagram lo daba en 720x1280 y a los 35 minutos ya en 1080x1920. **Recién subido se ve peor y mejora solo.** Subir con tiempo antes de la hora fuerte.
+- El grano de imagen (17) se comía casi la mitad del peso y ensuciaba al comprimir. Quedó en 5 (apenas para que los degradados no hagan franjas). No volver a subirlo.
+- `bash motor/ayuda/rehace.sh NNN-nombre` vuelve a dibujar un video y mide que siga siendo el mismo.
+
+## Actores y escenarios hechos piezas (29 dic 2026)
+- `AutoMK(E,{color})`, `cabezaMK(E,{gorro,lentes,pelo,piel})` (con `.boca(0..1)` para hablar), `Casa(E,{an,al,fo,col,techo})`, `Grua(E)` con pluma, cable e imán. El vecino con bigote: `cabezaMK(E,{gorro:'#8fd0f0',lentes:false,pelo:'#8a8f9c'})` y pijama '#9bb8e8'. Es un personaje fijo del canal.
+- Tres modelos para copiar: videos/032-tostadora (dato real y exageración), videos/033-vecino (consejo con plan absurdo), videos/034-limpiaparabrisas (inventado con un palo, con medidor, rebobinado, verde limón y chiste que vuelve).
+- Cámara por lista de claves `[tiempo,[x,y,z,mirarX,mirarY]]`: es lo más cómodo para que nunca quede quieta (ver 034).
+
 ## Publicar (desde el 29 dic 2026)
 Metricool gratis permite 20 publicaciones al mes contando cada red: se acabó en diciembre. Instagram se publica por vidIQ: subir el video con su enlace de GitHub, crear el borrador y programarlo (0 créditos), a una hora de distancia o más entre videos.
 

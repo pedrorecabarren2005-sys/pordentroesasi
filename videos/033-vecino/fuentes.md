@@ -1,0 +1,3 @@
+- Electroimán MW5-180L/1-75: diámetro 1.800 mm, peso 4.690 kg, 16,3 kW, levanta 14.500 kg de bola de acero: https://liftingmagnet.en.made-in-china.com (ficha del fabricante)
+- Generadores para imanes de chatarra: 5 a 30 kW: https://www.recyclingproductnews.com/product/5639/sm-series
+- La capacidad con chatarra suelta es mucho menor (1.600 kg o más). El video dice "fierro macizo" en la descripción.
