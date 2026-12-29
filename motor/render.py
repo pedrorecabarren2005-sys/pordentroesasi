@@ -10,7 +10,7 @@ def pagina(p):
     if D3:
         g.add_script_tag(content=open(M+'/tres.js').read()+open(C+'/escena3d.js').read())
         g.evaluate("async s=>{window.THREE=await import('data:text/javascript;base64,'+s);window.E3=Escena(THREE)}",base64.b64encode(open(M+'/vendor/three.module.min.js','rb').read()).decode())
-    g.add_script_tag(content=open(M+'/base.js').read()+open(C+'/escenas.js').read()+open(M+'/cierre.js').read())
+    g.add_script_tag(content=open(M+'/base.js').read()+(open(M+'/kit2d.js').read() if json.load(open(C+'/guion.json')).get('kit') else '')+open(C+'/escenas.js').read()+open(M+'/cierre.js').read())
     if E:sys.exit('ERROR en escenas.js: '+E[0])
     g.evaluate('init()');return g
 def tramo(a,b,o):
@@ -26,7 +26,7 @@ if len(sys.argv)>2 and sys.argv[2]=='cuadros':
     n=len(sys.argv)-3;subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-i','/tmp/cuadros/%02d.jpg','-vf',f'scale=360:-1,tile=4x{(n+3)//4}','-frames:v','1','/tmp/cuadros/hoja.jpg'],check=True);print('/tmp/cuadros/hoja.jpg')
 elif len(sys.argv)>2 and sys.argv[2]=='tramo':tramo(int(sys.argv[3]),int(sys.argv[4]),sys.argv[5])
 else:
-    N=int(json.load(open(C+'/tiempos.json'))['total']*30);k=max(2,os.cpu_count() or 2);k=min(k,4);T='/tmp/tramos';shutil.rmtree(T,ignore_errors=True);os.makedirs(T);L=[N*i//k for i in range(k+1)]
+    N=int(json.load(open(C+'/tiempos.json'))['total']*30);k=max(2,os.cpu_count() or 2);k=min(k,4);T='/tmp/tramos-'+os.path.basename(C);shutil.rmtree(T,ignore_errors=True);os.makedirs(T);L=[N*i//k for i in range(k+1)]
     P=[subprocess.Popen([sys.executable,__file__,C,'tramo',str(L[i]),str(L[i+1]),f'{T}/{i}.mp4']) for i in range(k)]
     if any([q.wait() for q in P]):sys.exit('falló un tramo')
     open(T+'/l.txt','w').write(''.join(f'file {i}.mp4\n' for i in range(k)))

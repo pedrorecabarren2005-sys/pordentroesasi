@@ -31,7 +31,7 @@ void main(){vec2 h=px*.5;vec3 col=(texture2D(c,u+h*vec2(-1,-1)).rgb+texture2D(c,
 }`,depthTest:false,depthWrite:false});
  const qs=new T.Scene(),qc=new T.Camera();qs.add(new T.Mesh(new T.PlaneGeometry(2,2),post));
  const frame=()=>{post.uniforms.near.value=cam.near;post.uniforms.far.value=cam.far;R.setRenderTarget(rc);R.render(S,cam);
-  const L=[];S.traverse(o=>{if(o.isMesh){if(!o.userData.id)o.userData.id=id++;L.push([o,o.material,o.visible]);if(o.userData.sinTinta||o.material.transparent&&!o.userData.tinta)o.visible=o.userData.cont?true:false;const q=(o.userData.im||=idm.clone());q.uniforms.uid.value=o.userData.id;q.clippingPlanes=o.material.clippingPlanes;o.material=q}});
+  const L=[];S.traverse(o=>{if(o.isMesh){if(!o.userData.id)o.userData.id=id++;L.push([o,o.material,o.visible]);if(o.userData.sinTinta||o.material.transparent&&!o.userData.tinta)o.visible=o.userData.cont?true:false;const q=(o.userData.im||=idm.clone());q.uniforms.uid.value=o.userData.id;q.clippingPlanes=o.material.clippingPlanes||null;o.material=q}});
   const bg=S.background;S.background=null;R.shadowMap.enabled=false;R.setClearColor(0,0);R.setRenderTarget(ri);R.clear();R.render(S,cam);R.shadowMap.enabled=true;S.background=bg;L.forEach(([o,m,v])=>{o.material=m;o.visible=v});R.setRenderTarget(null);R.render(qs,qc);return cv};
  // ayudas de modelado
  const m=(geo,color,o={})=>{const q=new T.Mesh(geo,color.isMaterial?color:mat(color,o));q.castShadow=q.receiveShadow=true;return q};

@@ -25,3 +25,6 @@
 - [ ] ¿Para qué sirve el botón de recircular?
 - [ ] ¿Por qué el motor consume aceite?
 - [ ] ¿Hay que calentar el auto en la mañana?
+- [x] 008 El termostato, inventado desde cero (2D, borrador, falta aprobar)
+- [ ] 009 Los frenos, inventados desde cero (2D)
+- [ ] 010 El check engine, inventado desde cero (2D)

@@ -91,3 +91,24 @@ Gancho, qué se llevan si se quedan, dato útil, bucle abierto ("pero eso no es 
 ## Descargar la voz
 Si el enlace con `attachment` no baja, abrir en el navegador integrado el otro enlace (`media[0].url`). Puede quedar una ventana de "Guardar" que solo Pedro puede aceptar.
 
+## Correcciones de Pedro en el turbo (29 dic) - no repetir
+- Nada de saltos: antes de pasar de la comparación (asado) a la máquina, explicar qué tienen en común y llevar la cámara de una a otra.
+- La máquina se muestra DENTRO del auto y diciendo dónde va cada pieza. Primero el auto entero, después el acercamiento.
+- Las piezas van donde van de verdad: el turbo cuelga del múltiple de escape, al costado del motor, nunca debajo. Motor atravesado de tracción delantera: múltiple de escape y turbo hacia el FRENTE, admisión hacia la cabina, y el escape baja y pasa por debajo hacia atrás. El intercooler detrás del parachoques. Antes de dibujar, anotar la ubicación real de cada pieza.
+- El auto de un personaje es siempre el mismo modelo: copiar el existente (`cu` + `ru`), no dibujar otro.
+- Objetos cotidianos al derecho y reconocibles: la parrilla es un medio tambor abierto hacia ARRIBA.
+- Mirar la hoja de cuadros completa y preguntarse "¿un mecánico se reiría de esto?" antes de mostrarla.
+
+## Cómo se arma una máquina en cámara (Pedro, 29 dic)
+- **Todo conectado siempre.** Las cañerías parten como un circuito entero que ya funciona. Cuando llega una pieza, el tubo se abre en ese punto, la pieza entra en el hueco y el tubo se cierra contra ella. Si la pieza va lejos (intercooler, radiador), el tubo se estira hasta allá. Nunca puntas sueltas flotando.
+- Se diseña al revés: primero la máquina terminada y correcta, después se le van sacando piezas para saber cómo parte cada etapa.
+- Una pieza de referencia (el motor) no se mueve nunca; lo demás aparece, se estira o se va alrededor de ella.
+- Lo que sigue en pantalla se queda en su lugar: no borrar y volver a dibujar.
+- Orden de cada cambio: la voz nombra el problema, el tubo se abre, entra la pieza, se cierra, y recién ahí sale el nombre.
+- En 3D: `flex` + `mezcla` en `videos/007-turbo/escena3d.js`. En 2D: mezclar los puntos de la ruta con el mismo sistema.
+
+## Entusiasmo y solución tonta primero (Pedro, 29 dic)
+- Antes de la solución buena, probar una mala que da risa y falla: "¿Y si lo tapamos? ¡No po, se ahoga el motor!". Recién ahí llega la pieza de verdad.
+- Voz con ganas: signos de exclamación en el problema y en el nombre de la pieza, y `[excited]` al inicio del texto en ElevenLabs.
+- Decir el nombre técnico cuando existe (papel microporoso, geometría variable, elemento filtrante), explicado con algo de la casa.
+- No saltarse problemas reales de la máquina: preguntarse "¿y qué le falta para que un mecánico diga que está completa?" (filtro de aire, hoyo en bajas).
