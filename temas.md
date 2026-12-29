@@ -7,3 +7,12 @@
 - [ ] Caja automática: cómo sabe cuándo pasar el cambio
 - [ ] Cómo se perfora un pozo y se saca el agua
 - [x] 004 Aire acondicionado del auto: hierve helado
+
+## Preguntas del auto (prioridad)
+- [ ] 005 ¿Por qué tu auto automático avanza solo al soltar el freno? (convertidor de par, 3D)
+- [ ] ¿Por qué se encendió el check? Fijo o parpadeando
+- [ ] ¿Por qué sale aire caliente del A/C?
+- [ ] ¿Por qué suena la suspensión en los baches?
+- [ ] ¿Para qué sirve el botón de recircular?
+- [ ] ¿Por qué el motor consume aceite?
+- [ ] ¿Hay que calentar el auto en la mañana?

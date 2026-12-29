@@ -50,3 +50,7 @@ Three.js dentro de Chrome: luz en escalones, sombras duras de color y contorno d
 - Música: `"musica": 0.35` en guion.json. Es una base propia, sin derechos de terceros.
 - Tarda: 16 s de video, unos 4 min. Un video de 90 s son unos 25 min: hacerlo por partes, porque cada orden tiene un máximo de 10 min.
 - Ambiente siempre: taller, mesa, herramientas. Nada de fondos vacíos.
+
+## Línea del canal (Pedro, 28 dic 2026)
+Preguntas del dueño del auto: por qué hace esto, por qué se encendió el check, por qué sale aire caliente. La pieza se explica como respuesta a esa pregunta, no como clase.
+Primeras cifras en Instagram (28 dic, 22:25, pocas horas publicados): luz de aceite 875 vistas y 34 me gusta; excavadora 360 y 15; refrigerador 88 y 2; aire del auto 4 y 1, recién subido. Gana la luz de falla. Faltan días para compararlos bien.
