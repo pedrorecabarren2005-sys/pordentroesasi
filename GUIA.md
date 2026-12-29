@@ -324,3 +324,16 @@ Mismo dibujo, misma voz, misma cuenta: **lo único que cambia es que el video ha
 Personas grabándose, no animación: 8,5 s con 1,6 M de vistas y 41 mil compartidos ("La caja de cambios ahora no cambia"); 10,7 s con 1,2 M y 40 mil. Una sola situación de pareja, frase arriba todo el rato, sin explicación. Sus videos de 60 s de la tienda: 1.700 vistas.
 Prueba para nosotros: micro de 8 a 12 s, una frase fija arriba ("Tu copiloto cuando frenas un poquito tarde"), sin voz, una sola exageración. Cuesta 0 créditos y 5 minutos de dibujo.
 Y de maurii_mon_: contador que baja con cada desgracia ("ALFOMBRA: -1", "GUANTERA: -1") o que suma parientes ("+ TÍA MARTA"). Hace que uno espere la siguiente.
+
+## Receta nueva y la más fuerte que he visto (29 dic, tarde): cuentas NUEVAS con 3D igual al nuestro
+- **moraoepico** (18 videos, 10,8 mil seguidores): el que menos hizo fue 25 mil vistas, el mejor 3 millones. **quepasaen3d** (argentino, 14 videos): ninguno bajo 12 mil, mejor 665 mil. **animado.y.decidido**: "cuando dejas la luz prendida" 460 mil en un día, 11,8 mil enviados. O sea: ser cuenta nueva no es excusa, es la historia.
+- El de autos: "Tu amigo con escape libre" = 665 mil vistas y **25,6 mil enviados (casi 4 de cada 100)**. El texto dice "Mándaselo sin decir nada a tu amigo que…".
+- Qué tienen igual todos:
+  1. Primera frase en **segunda persona** y situación que ya te pasó ("Tu madre te escribe: tenemos que hablar"). Sin saludo, sin explicar.
+  2. **Es un cuento con personajes que hablan**, no una explicación: el narrador cuenta y los personajes contestan con su propia voz. Subtítulo de otro color para cada personaje.
+  3. Ojos ENORMES y caras de susto en primer plano; un plano cada 1,5–2 s; casi todo del pecho para arriba.
+  4. Escala de a poco hasta lo absurdo, con objetos concretos (el celular con la hora, el motor, el cartel con la fecha).
+  5. **Vuelta de tuerca a los 2/3** (no era ese auto / no era por eso) y un chiste del principio que vuelve al final.
+  6. 75–95 s, pero sin relleno. Cierre: "mándaselo a ese amigo" en pantalla.
+- Para nosotros: Maykol con lentes no puede actuar solo; siempre al lado de alguien con ojos grandes que reacciona.
+- Buscar temas parecidos en Instagram: `/explore/search/keyword/?q=…` funciona; los "me gusta" salen con fetch('/p/CODIGO/') → og:description.

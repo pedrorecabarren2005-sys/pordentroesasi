@@ -130,7 +130,7 @@ def musica(bpm=94):
         for q in(0,.5):e=T(.06);p(bp(G2.normal(size=len(e)),6000,14000)*np.exp(-e*70),t+q*b,.07)
         e=T(b*.9);p(np.tanh(1.5*np.sin(2*np.pi*hz(ac[0]-24)*e))*np.exp(-e*3)*np.minimum(1,e/.01),t,.18 if i%2==0 else .09)
     return z[:N]
-v,sr=sf.read(C+'/voz.wav');v=resample_poly(v,SR//sr,1);v=np.pad(v,(0,max(0,N-len(v))))[:N];v/=abs(v).max()
+v,sr=sf.read(C+'/voz.wav');v=resample_poly(v,SR//sr,1);v=np.pad(v,(0,max(0,N-len(v))))[:N];v/=max(abs(v).max(),.01)
 env=sosfilt(butter(1,6,'low',fs=SR,output='sos'),abs(v));y*=1-.45*np.clip(env/.12,0,1)
 m=v*.85+y*.55;
 if G.get('musica'):m+=musica()*float(G['musica'])*(1-.5*np.clip(env/.12,0,1))
