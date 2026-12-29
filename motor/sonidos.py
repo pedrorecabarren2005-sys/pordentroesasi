@@ -1,5 +1,5 @@
 """python3 motor/sonidos.py videos/NNN-nombre  -> mezcla.wav (voz + efectos de guion.json)
-sonidos: [tipo, frase, palabra, repetición, duración]. Reales (motor/efectos/reales, el pico cae justo en la palabra; 6.º valor = volumen): portazo choque fierro fierro2 lata resorte resorte2 vidrio explota martillo madera cruje gong chapuzon burbuja plop maquina herramienta puerta bien mal duda tic papel llave. Fabricados: pop golpe metal error conteo hidraulico chorro motor(solo frase)"""
+sonidos: [tipo, frase, palabra, repetición, duración]. Reales (motor/efectos/reales, el pico cae justo en la palabra; 6.º valor = volumen): portazo choque fierro fierro2 lata resorte resorte2 vidrio explota martillo madera cruje gong chapuzon burbuja plop maquina herramienta puerta bien mal duda tic papel llave pito_sube pito_baja boing boing_chico bocina salpica xilo_sube xilo_baja disco_raya remate golpazo grillos aplauso zas; subida y redoble TERMINAN en la palabra. Fabricados: pop golpe metal error conteo hidraulico chorro motor(solo frase)"""
 import os,sys,json,re,unicodedata,numpy as np,soundfile as sf
 from scipy.signal import butter,sosfilt,resample_poly
 C=sys.argv[1].rstrip('/');G=json.load(open(C+'/guion.json'));D=json.load(open(C+'/tiempos.json'))
@@ -109,7 +109,7 @@ for q in G.get('sonidos',[]):
     elif k=='hidraulico':put(hid(d),t,.08)
     elif k=='chorro':e=T(d);put(bp(R.normal(size=len(e)),3000,9000)*np.minimum(1,np.minimum(e/.05,(d-e)/.2)),t-.1,.075)
     elif k=='miau':x,q2=sf.read('motor/efectos/miau.wav');x=x if x.ndim==1 else x.mean(1);x=resample_poly(x,SR,q2);x/=abs(x).max();put(x,t,.62)
-    elif os.path.exists(f'{EF}/{k}.ogg'):x,_=sf.read(f'{EF}/{k}.ogg');put(x,t-np.argmax(abs(x)>.3*abs(x).max())/SR,(q[5] if len(q)>5 else 1)*.8)
+    elif os.path.exists(f'{EF}/{k}.ogg'):x,_=sf.read(f'{EF}/{k}.ogg');put(x,t-(len(x) if k in('subida','redoble') else np.argmax(abs(x)>.3*abs(x).max()))/SR,(q[5] if len(q)>5 else 1)*.8)
     else:sys.exit('sonido desconocido: '+k)
 def musica(bpm=94):
     # base suave propia: acordes, bajo, bombo y platillo
