@@ -86,10 +86,12 @@ function excav(r,t,o={}){const oil=o.oil||0;
   c.save();P([[8,-272],[8,-398],[98,-398],[112,-392],[136,-272]]);c.clip();rr(26,-322,44,70,14,'#2c6e8f',4);ci(52,-342,20,'#d59a6c',4);P([[30,-348],[32,-374,54,-374],[76,-372,76,-350]]);fs('#fff',4);P([[60,-300],[88,-288],[100,-292]],false);fs(null,13);fs(null,7,'#2c6e8f');c.globalAlpha=.4;P([[20,-272],[80,-398],[100,-398],[40,-272]]);c.fillStyle='#fff';c.fill();c.restore();
   // brazo: balde, balancín, pluma
   const {B,S,K}=r;
+  const lk=add(r.S([205,-50]),[0,0]);if(o.balde!==0){
   c.save();c.translate(...r.end);c.rotate(r.k);
   P([[-22,-6],[0,-62],[60,-98,120,-70],[172,-40,168,18],[186,58],[150,44],[96,46],[36,22]]);fs(grad(0,-90,0,60,'#7f8494',pal.g1,pal.g2),6);P([[20,-40],[80,-72,124,-40],[146,-20,146,14]],false);fs(null,5,'#22242d');P([[168,18],[196,62],[150,44]]);fs(pal.st,5);
   c.restore();
-  const lk=add(r.S([205,-50]),[0,0]),lug=r.K([2,-50]);c.beginPath();c.moveTo(...lk);c.lineTo(...lug);fs(null,24);fs(null,13,pal.g3);c.beginPath();c.moveTo(...lk);c.lineTo(...S([222,0]));fs(null,22);fs(null,12,pal.g3);
+  const lug=r.K([2,-50]);c.beginPath();c.moveTo(...lk);c.lineTo(...lug);fs(null,24);fs(null,13,pal.g3);c.beginPath();c.moveTo(...lk);c.lineTo(...S([222,0]));fs(null,22);fs(null,12,pal.g3);
+  }
   c.save();c.translate(...r.tip);c.rotate(r.s);P([[-92,-14],[-60,-40],[10,-46],[150,-30],[280,-18],[284,16],[120,22],[0,30],[-40,18],[-92,10]]);fs(grad(0,-46,0,30,pal.o3,pal.o1,pal.o2),7);c.restore();
   cyl(S([-6,-62]),lk,128,30,oil*.0,t);
   c.save();c.translate(...P0);c.rotate(r.b);P([[-24,-22],[0,-34],[120,-112],[200,-160,270,-138],[540,-30],[566,-6],[548,26],[500,24],[290,-62],[210,-86,160,-46],[30,30],[-20,24]]);fs(grad(0,-150,0,40,pal.o3,pal.o1,pal.o2),7);
