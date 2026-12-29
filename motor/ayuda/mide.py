@@ -1,0 +1,38 @@
+"""python3 motor/ayuda/mide.py resultado_metricool.json
+Lee la respuesta de Metricool (getAnalyticsDataByMetrics con IGRE02,03,23,11,10,07,12,21,24,27,28,30,29), guarda resultados.json y dice qué repetir.
+Solo juzga videos con 24 horas o más y 300 personas o más. Nota 100 = lo normal de la cuenta."""
+import json,sys,glob,os,re,statistics as st
+from datetime import datetime,timedelta,timezone
+R='resultados.json';H=json.load(open(R)) if os.path.exists(R) else {}
+D=json.load(open(sys.argv[1]));C=D['headers'][0]['columns'];ahora=datetime.now(timezone.utc)
+lim=lambda s:re.sub(r'\W+',' ',(s or '').lower()).strip()[:32]
+V={}
+for g in glob.glob('videos/[0-9]*/guion.json'):
+    q=json.load(open(g));n=g.split('/')[1]
+    for k in('texto','texto_instagram','texto_tiktok'):
+        if q.get(k):V[lim(q[k])]=n
+V.setdefault(lim('¿Sabías que una excavadora levanta toneladas usando solo aceite?'),'001-excavadora')
+CAT=json.load(open('categorias.json'));N=lambda x:float(x) if x not in(None,'','None') else None
+for r in D['rows']:
+    q=dict(zip(C,r));t=datetime.strptime(q['IGRE02'],'%Y%m%d%H%M%S').replace(tzinfo=timezone.utc);n=V.get(lim(q['IGRE03'])) or lim(q['IGRE03'])
+    a=json.load(open(f'videos/{n}/tiempos.json'))['total'] if os.path.exists(f'videos/{n}/tiempos.json') else None
+    H[n]={'fecha':t.isoformat()[:16],'horas':round((ahora-t)/timedelta(hours=1)),'tipo':CAT.get(n,['?','?'])[0],'tema':CAT.get(n,['?','?'])[1],'vistas':N(q['IGRE23']),'personas':N(q['IGRE11']),'likes':N(q['IGRE10']),'coment':N(q['IGRE07']),'guard':N(q['IGRE12']),'comp':N(q['IGRE21']),'prom':N(q['IGRE24']),'dura':a,'salta':N(q.get('IGRE30'))}
+json.dump(H,open(R,'w'),ensure_ascii=False,indent=1)
+J={n:v for n,v in H.items() if v['horas']>=24 and (v['personas'] or 0)>=300}
+print(f'{len(H)} guardados, {len(J)} con datos para juzgar')
+if len(J)<5:print('Faltan datos (mínimo 5 videos de 24 h): no cambies de rumbo todavía, sigue variando temas.')
+F={'vistas':(lambda v:v['vistas'],3),'comp':(lambda v:v['comp']/v['personas'],3),'prom':(lambda v:v['prom'],2),'guard':(lambda v:v['guard']/v['personas'],1),'likes':(lambda v:v['likes']/v['personas'],1),'queda':(lambda v:100-v['salta'] if v['salta'] is not None else None,1)}
+M={k:st.median([x for x in(f(v) for v in J.values()) if x is not None] or [1]) or 1e-9 for k,(f,_) in F.items()}
+def nota(v):
+    s=w=0
+    for k,(f,p) in F.items():
+        x=f(v)
+        if x is not None:s+=p*min(3,x/max(M[k],1e-3 if k in('comp','guard') else 1e-9));w+=p
+    return 100*s/w
+L=sorted(((nota(v),n,v) for n,v in J.items()),key=lambda z:-z[0])
+for s,n,v in L:print(f"{s:4.0f} {n:26.26} {v['tipo']:9} {v['tema']:9} vistas {v['vistas']:.0f} comp {v['comp']:.0f} guard {v['guard']:.0f} coment {v['coment']:.0f} prom {v['prom']:.0f}s de {v['dura'] or 0:.0f} salta {v['salta']}")
+for c in('tipo','tema'):
+    g={}
+    for s,n,v in L:g.setdefault(v[c],[]).append(s)
+    print(c.upper(),' | '.join(f'{k}: {st.mean(x):.0f} ({len(x)})' for k,x in sorted(g.items(),key=lambda z:-st.mean(z[1]))))
+print('Con menos de 3 videos por grupo la nota es una pista, no una conclusión.')

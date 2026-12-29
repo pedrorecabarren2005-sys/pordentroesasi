@@ -171,3 +171,16 @@ Qué hacer en cada video nuevo:
 - Cada cosa que nombra la voz aparece a menos de 0,2 s de su palabra.
 - El mismo objeto acompaña todo el video y vuelve al final.
 - El sujeto ocupa del 35 al 60 % del ancho, centrado, y nada importante bajo y=1500.
+
+## Aprender solo: medir y repetir lo que pega (Pedro, 29 dic 2026)
+Pedro: "la idea es que tú mismo te des cuenta que pega y que no y con eso hacer más vídeos de lo mismo".
+1. Cada noche, pedir a Metricool (blogId 9379034) los campos IGRE02,03,23,11,10,07,12,21,24,27,28,30,29 de los últimos 30 días, con resultado a archivo, y correr `python3 motor/ayuda/mide.py archivo.json`. Guarda resultados.json y muestra el ranking. Los reels salen ahí aunque se publiquen por vidIQ.
+2. Cada video nuevo se anota en categorias.json: tipo (falla, mito, dato, invento, humor) y tema.
+3. **3 videos al día** (desde el 31 dic 2026): 1 "más de lo que pega", 1 chistoso en 3D y 1 experimento con un tema que no se haya probado.
+4. "Más de lo mismo" es repetir la fórmula del ganador (tipo de pregunta, tema, inicio, forma de compartir), nunca el mismo video.
+5. Con menos de 3 videos en un grupo, la nota es una pista. No se abandona un tipo por un solo video malo. Si un tipo queda bajo 70 con 4 o más videos, se deja descansar.
+6. Un video que pasa de 3 veces las vistas normales manda: al día siguiente se hacen 2 de su familia.
+7. Anotar aquí abajo, en una línea con fecha, qué se aprendió y qué se cambió.
+
+### Bitácora
+- 29 dic 2026: primera pista, con videos de 7 a 14 horas, todavía sin 24 h: van arriba check engine (12 compartidos), escáner (18 guardados) y excavadora. Son "¿qué le pasa a mi auto?" y "te mintieron". Abajo, diferencial, Maykol BM y frenos.
