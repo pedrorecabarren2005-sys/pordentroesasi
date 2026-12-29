@@ -67,3 +67,10 @@ Todo sin cortes: la misma máquina se va transformando.
 
 ## Las 8 piezas para que lleguen al final (video que mandó Pedro)
 Gancho, qué se llevan si se quedan, dato útil, bucle abierto ("pero eso no es lo más loco"), otro dato, otro bucle, último dato, qué hacer ahora. El bucle abierto siempre se cierra más adelante.
+
+## Videos para que lo compartan (dos que mandó Pedro, 28 dic)
+- @todoyaentendi, "6 problemas de dormirte tarde", 39 s: 441 mil me gusta y 143 mil compartidos, 1 de cada 3. A los 4 s ya dice "mándale este video a ese amigo que…". Lista numerada en pantalla, 4 a 5 s por punto, el mismo personaje cada vez peor.
+- @camiloclip_, aire acondicionado, 48 s: 28,5 mil me gusta y 1.319 compartidos. Pide enviarlo recién al final. Imagen simple: naranja es calor, azul es frío.
+- Regla nuestra: decir "mándaselo a…" en los primeros 6 s, con un tipo de persona que todos conocen (el que anda con el check prendido).
+- Segundo formato, corto (35 a 50 s): lista numerada con un personaje. Ej.: "El que anda con el check prendido tiene estos 5 problemas".
+- Para cifras: es una comparación de dos videos y de temas distintos, no una prueba.
