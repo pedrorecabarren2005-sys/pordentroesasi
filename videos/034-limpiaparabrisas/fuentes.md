@@ -1,0 +1,3 @@
+- Mary Anderson, patente 743.801 del 10 de noviembre de 1903, palanca desde adentro: lemelson.mit.edu/resources/mary-anderson , history.com, npr.org/transcripts/536835744
+- Hubo otros inventores casi al mismo tiempo (Robert Douglass, John Apjohn): por eso se dice "lo patentó", no "lo inventó".
+- Manivela y varillas (cuatro barras) y tornillo sin fin: simulado con las medidas del modelo en motor/piezas/limpia.js, barrido 101 grados.
