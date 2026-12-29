@@ -29,3 +29,14 @@ Canal en español latino (Chile) que explica cómo funcionan las cosas por dentr
 Hacer una portada por video en `marca/marca.js` (título grande de 2 a 4 palabras, un dibujo, etiqueta roja) y generarla con `python3 marca/hacer.py`. En Metricool va como `videoThumbnailUrl`; TikTok personal la ignora.
 - Gancho: los primeros 2 segundos deciden. Partir con algo raro o sorprendente y con texto grande y movimiento desde el cuadro 0. No repetir el mismo inicio entre videos.
 - Los temas que interesan se explican a fondo: primero el porqué (con un ejemplo cotidiano), después cada pieza. Puede durar más de un minuto.
+
+## Qué funciona (vidIQ, 28 dic 2026, Reels y TikTok en español)
+Referentes: @beltrix.ai (lavadora 5,9M; frenos 4,6M), @construyelowey (lubricación 6,1M), @aprende.ingenieria (llave dinamométrica 3,6M). Se estudian, no se copian: guion, dibujos y ejemplos propios.
+- Tema: algo que la persona tiene y le puede fallar (chilla, zumba, gotea, se prende una luz).
+- Gancho: una versión absurda y simple ("Si aprietas una rueda con dos tablas, ya tienes un freno").
+- Estructura: armar la máquina pieza por pieza. Cada pieza resuelve el problema que dejó la anterior ("Pero… entonces le pones…"), y al final se nombra.
+- Comparaciones de la casa (jeringas, sartén, sacapuntas).
+- Cierre útil: qué significa la falla y qué hacer. Final compartible ("mándaselo a…").
+- Duración vista: 65 a 175 s. Música de fondo suave en casi todos (a los nuestros les falta).
+- Portada con la pregunta de la falla ("¿Tus frenos chillan?").
+Límite: la búsqueda solo muestra los que despegaron, no los que fracasaron.
