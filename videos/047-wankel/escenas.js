@@ -1,0 +1,14 @@
+window.SIN_CORTE=1;
+const cor=(x,y,s,a)=>{c.save();c.globalAlpha=a;c.translate(x,y);c.scale(s,s);c.beginPath();c.moveTo(0,28);c.bezierCurveTo(-68,-24,-32,-68,0,-32);c.bezierCurveTo(32,-68,68,-24,0,28);c.closePath();c.fillStyle='#ff4d6e';c.fill();c.lineWidth=9;c.strokeStyle=INK;c.stroke();c.restore()};
+const D=t=>{c.drawImage(E3.draw(t,{}),0,0);const K=E3.K,Z=E3.Z,S=K.S,Y=1620;const v=(a,b)=>t>=a&&t<b?Math.min(1,(t-a)/.16,(b-t)/.12):0;
+ tag('PISTONES: 0',540,Y,100,v(1.0,S[1]-.1),INK,'#ffd21f');
+ for(const[n,a,b]of[['SUBE',K.su,K.fr-.05],['FRENA',K.fr,K.ba-.12],['BAJA',K.ba-.06,K.su2-.08],['SUBE',K.su2,K.fr2-.05],['FRENA',K.fr2,K.ba2-.12],['BAJA',K.ba2-.06,K.mi-.12]])tag(n,540,Y,110,v(a,b),n=='FRENA'?'#c4302b':INK,'#ffd21f');tag('MILES DE FRENADAS POR MINUTO',540,Y,56,v(K.mi,S[2]-.12),'#c4302b');
+ tag('¿Y SI GIRA?',540,Y,100,v(K.gi,S[3]-.12),INK,'#ffd21f');tag('GIRA LINDO',540,Y,84,v(S[3]+.9,K.pe-.05),'#2f8f4a');tag('NO APRIETA NADA',540,Y,80,v(K.pe,S[4]-.12),'#c4302b');
+ if(Z=='T'&&t>K.tr-.1){E3.c3.forEach(([x,y],i)=>{const k=v(K.tr-.1+i*.22,S[5]-.12);if(k>0){ci(x,y,54*k,'#ffffff',9);T(''+(i+1),x,y+4,66*k,INK,{sw:0})}});tag(t<K.ag?'TRES PIEZAS':'SE AGRANDAN Y SE ACHICAN',540,Y,t<K.ag?84:58,v(K.tr,S[5]-.12),INK,'#ffd21f')}
+ if(Z=='C'){const[x,y]=E3.c3[0];const L=[['CHUPA',K.ch,K.ap-.02,'#1f6fc4'],['APRIETA',K.ap,K.ex-.02,'#7a3fc4'],['¡EXPLOTA!',K.ex,K.bo-.05,'#e0561a'],['BOTA',K.bo,K.to-.2,'#5f5866']];for(const[n,a,b,q]of L)tag(n,540,Y,110,v(a,b),q);if(t<K.to-.2){ci(x,y,38+6*Math.sin(t*12),'rgba(255,255,255,0)',12)}gritazo(t,K.ex,'¡PUM!',1,{x:800,y:1120,d:.6,col:'#ffd21f'});
+  if(t>K.to-.1)E3.c3.forEach(([x,y,p])=>{const n=p<.27?'CHUPA':p<.49?'APRIETA':p<.74?'EMPUJA':'BOTA';tag(n,Math.max(190,Math.min(890,x)),y,44,Math.min(1,(t-K.to+.1)/.2),INK,'#ffd21f')});tag('LAS CUATRO COSAS A LA VEZ',540,Y,62,v(K.to,S[6]-.12),INK,'#ffd21f')}
+ if(Z=='V'){tag('NORMAL',330,1400,56,v(S[6]+.2,K.gr-.35));tag('ROTATIVO',790,1400,56,v(S[6]+.5,K.gr-.35),'#2f8f4a')}gritazo(t,K.gr,'¡BZZZZZ!',2,{y:1560,d:1.5,col:'#ffd21f'});
+ tag('LAS PUNTAS',540,Y,92,v(K.pu,K.ro-.1),'#c4302b');tag('ROZAN TODO EL RATO',540,Y,72,v(K.ro,K.ga-.15),'#c4302b');tag('SE GASTAN',540,Y,96,v(K.ga-.1,K.be-.45),'#c4302b');
+ if(Z=='B'){[['BENCINA',K.be-.35,'#ff9a1f',250],['ACEITE',K.ac-.3,'#3a2f28',620]].forEach(([n,a,q,x],i)=>{const k=v(a,S[8]-.12);if(k>0){const f=Math.max(.04,1-(t-a)/1.4);c.save();c.globalAlpha=k;rr(x-20,1330,250,330,34,'#ffffff',10);const h=290*f;rr(x,1350+290-h,210,h,20,q,0);T(n,x+105,1715,48,'#fff');c.restore()}})}
+ if(Z=='F'){for(let i=0;i<5;i++){const u=(t*.5+i*.2)%1;cor(330+i*95+30*Math.sin(t*3+i),1010-u*420,.55+.25*(i%2),Math.sin(u*3.14))}tag('MÁNDASELO AL DEL RX-7',540,Y,70,v(K.er+.5,99),INK,'#ffd21f')}};
+const SC=TL.scenes.map(()=>D);const KW={pistones:YEL,frena:'#ff7a5c',gira:YEL,puntas:'#ff7a5c',explota:'#ff9a2a',triangulo:YEL};const SIN_SUB=[];
