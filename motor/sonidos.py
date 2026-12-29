@@ -86,6 +86,7 @@ for q in G.get('sonidos',[]):
     k,s=q[0],q[1]
     if k=='motor':put(motor(S[s+1]-S[s]+(.1 if s else 0)),max(0,S[s]-.15),.09);continue
     t=D['scenes'][s]['b']-G['huecos'][str(s)] if q[2]=='@hueco' else at(s,q[2],q[3] if len(q)>3 else 0);d=q[4] if len(q)>4 else 1.5
+    t+=q[6] if len(q)>6 else 0
     if k=='pop':put(pop(),t,.28)
     elif k=='golpe':put(golpe(),t,.8)
     elif k=='metal':put(metal(),t,.3)

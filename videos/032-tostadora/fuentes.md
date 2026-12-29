@@ -1,0 +1,2 @@
+- Electroimán que sujeta la bandeja, temporizador y resorte: https://home.howstuffworks.com/toaster.htm , https://electronics.howstuffworks.com/toaster4.htm , https://www.ifixit.com/Guide/2+-+Toasters+-+How+do+they+work-/132261
+- Hay tostadoras más simples con traba mecánica y bimetal en vez de electroimán (hackaday.com/2019/03/27).

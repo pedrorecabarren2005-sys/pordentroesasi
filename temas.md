@@ -1,4 +1,23 @@
 # Temas
+## Prioridad (fórmulas que pasan el millón, estudio del 29 dic)
+Tuyo + síntoma + "no todavía":
+- [ ] Si tu refri hace ruido en la noche, no llames al técnico todavía
+- [ ] Si tu auto no parte y solo hace tic tic, no compres batería todavía
+- [ ] Si la ducha sale fría justo cuando abren la llave de la cocina (calefont)
+- [ ] Si tu lavadora camina sola
+- [ ] Si el volante te tiembla a 100
+- [ ] Si tu bomba de agua prende y apaga a cada rato (estanque sin aire)
+- [ ] Si se te corta la luz al prender el hervidor (automático)
+- [ ] Si el auto huele a huevo podrido
+Consejo con plan absurdo:
+- [ ] ¿Qué hacer si el vecino te tapa la salida con el auto? Tocarle el timbre... y no levantarlo con un electroimán de 14 toneladas
+- [ ] ¿Qué hacer si no te devuelven la herramienta que prestaste? Pedirla... y no mandar una excavadora anfibia
+- [ ] ¿Qué hacer si se te quedaron las llaves adentro del auto? Llamar al cerrajero... y no...
+- [ ] ¿Qué hacer si te despierta el gallo del vecino?
+Animal o cosa con cara + dato real:
+- [ ] El gato siempre cae parado (giro real en el aire) → gato helicóptero
+- [ ] El pájaro carpintero no se marea → carpintero demoledor
+- [ ] La gallina deja la cabeza quieta aunque la muevas → "estabilizallina" de cámara
 ## Chistosos exagerados con dato real primero (receta en GUIA.md)
 - [ ] La tostadora: un electroimán la aguanta abajo y un resorte la suelta. ¿Y si el resorte fuera más fuerte? Techo, nubes, la luna. (escena ya modelada: videos/_ejemplos/tostadora.js)
 - [ ] El camaleón cambia de color según cómo está. ¿Y si se equivocara de color?

@@ -148,7 +148,7 @@ Reglas: el objeto o animal tiene cara y reacciona (mucha risa está en la reacci
 **Herramientas:** poner `/*piezas*/` en escena3d.js y `X=Exagera(E)`: `X.carita(s).pon({ojos,mira,cejas,boca,parpado})` le pone cara a cualquier cosa, `X.anticipa`, `X.gelatina`, `X.estira`, `X.tiembla`, `X.pedazos`, `X.polvo` (atrás del personaje, no en la cara), `X.onda`. En escenas.js: `gritazo(t,t0,'¡MÁS!',nivel 0..3,{y})` y `rayasVel(t,1)`. El grito va arriba (y=470) si tapa la cara. Ejemplo completo en videos/_ejemplos/tostadora.js.
 
 ## Sonidos reales (29 dic 2026)
-25 sonidos CC0 en motor/efectos/reales, se usan igual que los otros en guion.json: `["portazo",escena,"palabra",corrimiento,duración,volumen]`. El golpe cae justo en la palabra. Efectos unos 6 dB bajo la voz, música 18 a 20 dB bajo la voz, un sonido principal a la vez, y uno que sube antes de cada revelación. Pedro todavía no los escucha: ajustar cuando opine.
+25 sonidos CC0 en motor/efectos/reales, se usan igual que los otros en guion.json: `["portazo",escena,"palabra",n (cuál vez que sale la palabra, 0),duración,volumen,atraso en segundos]`. El golpe cae justo en la palabra. Efectos unos 6 dB bajo la voz, música 18 a 20 dB bajo la voz, un sonido principal a la vez, y uno que sube antes de cada revelación. Pedro todavía no los escucha: ajustar cuando opine.
 
 ## Cámara viva, medidor y motor de 4 cilindros (29 dic 2026)
 - `window.VIVO2D=1` en escenas.js: la cámara 2D respira, se acerca, y se sacude en los golpes. Más estela en lo rápido. Usarlo en todos los 2D nuevos.
@@ -161,6 +161,27 @@ Reglas: el objeto o animal tiene cara y reacciona (mucha risa está en la reacci
 - `window.ESTELA3D=[[1,1.35],[5.6,7.1]]` en escenas.js: estela solo en esos tramos rápidos. Dibuja 7 veces, así que solo tramos cortos.
 - `L=Limpia(E); L.gira(ang)`: limpiaparabrisas completo (tornillo sin fin, corona, manivela, varillas), barrido de 101 grados.
 - Guiones listos para hacer en la carpeta guiones/.
+
+## Qué separa 5 mil de 5 millones en el mismo canal (4 cuentas, ~115 reels mirados, 29 dic 2026)
+**Inventos y "cómo funciona" (beltrix.ai).** Arriba: lavadora nueva 6,1 M, frenos que chillan 4,6 M, ventilador que zumba y no gira 834 mil, mudarse con el refri acostado 391 mil. Abajo (3 a 10 mil): Torre Eiffel, Titanic, basura de Nueva York, ventanas de avión.
+- La fórmula de arriba: **cosa que TÚ tienes + síntoma o momento exacto + "no hagas X todavía"**. "Si tu ventilador zumba pero no gira, no lo tires todavía".
+- La curiosidad "¿sabías que...?" de algo lejano no despega. La historia va adentro del video, nunca como título.
+- El canal tenía videos de 3 a 10 mil por semanas y se disparó al cambiar a cosas de la casa. Paciencia, y copiar la fórmula del que suba.
+- **Pieza nueva verde limón:** cada pieza aparece pintada verde limón y a los 1 a 2 s toma su color. Usar `X.nueva(malla,t,t0,'#color')`.
+- Una sola pieza de casa como escenario (pieza, taller) con mesa y objetos de verdad.
+
+**Chistoso con animal (fisicaescondida).** Vaca que traga imán 1,4 M, castor 576 mil, perro que se centrifuga 566 mil, excavadora con tacones 271 mil, gato 116 mil. Sus videos de máquinas serias: 3 a 8 mil. O sea: **animal o cosa con cara + dato real de su cuerpo + exageración + nombre tonto** ("vacaimán", "perronado"). En la descripción aclaran qué parte es cuento.
+
+**Consejo con plan absurdo (animadosiaco), 2,4 a 14,5 M:** "¿Qué hacer si [problema de todos los días]? Lo recomendable es [consejo normal]... y NO [máquina ridícula descrita con datos técnicos exactos: 95 toneladas, resorte de titanio, 7.500 HP, 420 km/h]. Ya que si no, te quedas sin [cosa]". 24 s. La cámara recorre la máquina pieza por pieza mientras dicen los datos. Nosotros lo hacemos con autos, vecinos y pega, **nunca contra la pareja ni con daño a una persona**: la víctima es un objeto.
+- Primeros 3 s: la situación. 3 a 6 s: el consejo sensato. 7 a 20 s: la máquina. Final de 2 s.
+- Es la fórmula con más alcance de todo lo estudiado y calza con lo que sabemos hacer: mecánica exacta.
+
+## Piezas y fondos nuevos (29 dic 2026), se cargan con /*piezas*/
+- `F=Freno(E); F.pon({ang,pisa,calor,gasto,fluye})` disco, mordaza cortada, pistón, pastillas que se gastan, lengüeta.
+- `D=Diferencial(E); D.pon({car,dif})` dif = cuánto se adelanta una rueda. El promedio siempre es la corona.
+- `B=BombaPozo(E); B.pon({ang,agua,sale,t})` pozo cortado con capas de tierra, 4 etapas, gotas que suben.
+- `MU=Mundo(E)`: `MU.cielo('dia'|'tarde'|'noche')` (llamarlo primero), `MU.nubes(7)`, `MU.pasto(1400,18,{calle:[z,ancho]})`, `MU.calle({z,an})`, `MU.barrio(7,-7)`, `MU.taller({y})`, y en cada cuadro `MU.t(t)`.
+- Sonidos propios de dibujo animado: pito_sube, pito_baja, boing, boing_chico, bocina, salpica, xilo_sube, xilo_baja, disco_raya, redoble, remate, golpazo, subida, grillos, aplauso, zas. `subida` y `redoble` terminan justo en la palabra.
 
 ## Publicar (desde el 29 dic 2026)
 Metricool gratis permite 20 publicaciones al mes contando cada red: se acabó en diciembre. Instagram se publica por vidIQ: subir el video con su enlace de GitHub, crear el borrador y programarlo (0 créditos), a una hora de distancia o más entre videos.

@@ -28,7 +28,7 @@ function pipe(pts,w,col,t,{flow=1,full=1,shell=pal.g2,speed=260,hl=RED2}={}){
 // ---------- fondos ----------
 let BG={};
 function initBG(){
- BG.noise=mk(W,H,()=>{const d=c.createImageData(W,H);for(let i=0;i<W*H;i++){const v=Math.random()*255;d.data[i*4]=d.data[i*4+1]=d.data[i*4+2]=v;d.data[i*4+3]=17}c.putImageData(d,0,0);
+ BG.noise=mk(W,H,()=>{const d=c.createImageData(W,H);for(let i=0;i<W*H;i++){const v=Math.random()*255;d.data[i*4]=d.data[i*4+1]=d.data[i*4+2]=v;d.data[i*4+3]=5}c.putImageData(d,0,0);
    const g=c.createRadialGradient(W/2,H*.48,700,W/2,H*.48,1250);g.addColorStop(0,'rgba(10,8,30,0)');g.addColorStop(1,'rgba(10,8,30,.38)');c.fillStyle=g;c.fillRect(0,0,W,H)});
  const valle=(sky,m1,m2,snow,f1,f2,f3,tree,sun)=>mk(2400,2500,()=>{ // suelo en y=1700
    c.fillStyle=grad(0,0,0,1500,...sky);c.fillRect(0,0,2400,2500);
