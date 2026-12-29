@@ -123,3 +123,9 @@ Animal o cosa con cara + dato real:
 - [ ] A tu mamá, que guarda la olla caliente en el refrigerador: ¿se echa a perder o no?
 - [ ] A tu amigo que dice que no ronca: qué suena ahí adentro
 - [ ] Al que infla los neumáticos "al ojo": cómo se gasta la goma
+
+## Tipos de persona, estilo documental exagerado (receta del reel del 29 dic; prioridad para el chistoso)
+1. El que te toca la bocina apenas da verde: reacción medida en milésimas, juez de largada olímpica, récord mundial... y llega al mismo rojo de la otra esquina.
+2. El que "te ayuda" a estacionar: dale, dale, dale... (¡PUM!) "ahí no más". Torre de control de aeropuerto, y cobra propina.
+3. El que dice "yo te lo arreglo" y le sobran tres tornillos: el auto cada vez con menos piezas y siempre "quedó mejor que de fábrica".
+4. El copiloto que frena con el pie sin tener pedal: hoyo en el piso, pedal imaginario con ficha técnica.

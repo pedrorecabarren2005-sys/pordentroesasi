@@ -273,3 +273,8 @@ Pedro: "la idea es que tú mismo te des cuenta que pega y que no y con eso hacer
 - Tobillo que sale por la suela, boca que sobresale de perfil, hueco bajo el gorro, hombro que no sube con el brazo, pies flotando: arreglados en `cuerpo.js` y `actores.js`.
 - Antes de publicar algo con personajes: mirar `videos/_aud` (16 movimientos por delante, lado y atrás) si se tocó el cuerpo, y revisar en el video cada momento en que una mano toca algo. `motor/ayuda/audita_cuerpo.py` mide choques de brazos con los movimientos originales (no mide los pies ya corregidos).
 - Brazos en 2D (`brazo` de kit2d): el hombro va DENTRO de la polera y centrado con el cuerpo que se mueve; si queda afuera parece una píldora suelta. Ninguna mano por delante de un disco de corte.
+
+## Reel que mandó Pedro el 29 dic (cariositylab, Dfj3UqNIUBS: 181 mil me gusta, 60,1 mil compartidos, 85 s)
+Tema: el que va lento a 70 y acelera justo cuando lo quieres adelantar. Por qué pega: a todos les pasó y todos conocen a uno, así que lo mandan.
+Receta: (1) "¿Sabías que hay conductores que...?" en tono serio de documental; (2) situación normal con números en pantalla (70 km/h, 30 minutos); (3) el detalle que lo ofende, con un medidor de ORGULLO; (4) la exageración sube por escalones: Mundial, alerón, ficha técnica falsa (90 -> 900 CV), Fórmula 1 en Mónaco, trofeo; (5) se le quiebra el orgullo; (6) vuelve a ir a 70, como si nada; (7) falsa explicación científica (cerebro con trofeo adentro); (8) ciclo infinito "vuelta 2... vuelta 17"; (9) podio y consejo final. Un solo chiste llevado hasta el fondo, no muchos chistes.
+Ojo: 1 cambio visual cada 2 a 3 s, mismo auto y misma ruta todo el video: lo que cambia es lo que se le agrega. Copiar la receta, nunca el tema ni el guion.
