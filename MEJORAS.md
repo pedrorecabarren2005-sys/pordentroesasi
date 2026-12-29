@@ -7,6 +7,9 @@ La tarea diaria de investigación (3 horas) lee esto primero, hace lo de "Pendie
 
 - 29 dic 2026: bocas que se mueven con la voz, estela en 3D, limpiaparabrisas modelado y funcionando, dos guiones en guiones/.
 
+- 29 dic 2026: freno, diferencial, bomba de pozo, grúa con electroimán, casas, vecino, autos de colores, cielo de día/tarde/noche, taller, teatro; 16 sonidos de dibujo animado propios; se sacó el grano; estudiadas 5 cuentas (unos 140 reels) y 9 reels cuadro a cuadro.
+- Videos de práctica terminados y programados: 032 tostadora (31 dic 13:20), 033 vecino (1 ene 13:20), 034 limpiaparabrisas (1 ene 19:00), 035 intermitente (2 ene 13:20). La tarea diaria debe descontarlos de los 3 del día.
+
 ## Probando (medir en la cuenta)
 - Dato real + escalera exagerada (primer video: tostadora).
 - Inventado con un palo con chiste que vuelve y medidor (primer video: limpiaparabrisas).
@@ -14,10 +17,10 @@ La tarea diaria de investigación (3 horas) lee esto primero, hace lo de "Pendie
 - Sonidos reales: falta que Pedro diga si están bien de volumen.
 
 ## Pendiente
-1. Mejor cielo y piso en 3D.
-2. Modelar: caliper y disco, diferencial, bomba de pozo, turbo cortado.
-3. Bajar explosiones y humo dibujados (cgheven.com dice que sus láminas gratis son CC0: confirmar la licencia antes de usarlas).
-4. Más sonidos de dibujo animado: "Cartoon Comic Sound Pack" de MorphonautAudio en itch.io (dice CC0, confirmar).
+1. Que el 3D se dibuje más rápido: 034 (62 s) tardó 40 minutos con otros en la fila. Probar SS 1.2 y menos lluvia.
+2. Modelar: turbo cortado, refrigerador cortado, calefont, lavadora por dentro.
+3. Bajar explosiones y humo dibujados (cgheven.com: 118 gratis CC0 sin cuenta, pero casi nada de humo ni explosión de dibujo).
+4. Pack de MorphonautAudio en itch.io: cuesta 2 dólares, descartado; ya hay propios.
 5. Seguir qué publican: fisicaescondida (chistoso con dato), beltrix.ai (inventos), todoyaentendi, animadosiaco, camiloclip_, explicado3d (portugués).
 
 ## Descartado
