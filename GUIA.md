@@ -353,3 +353,4 @@ Y de maurii_mon_: contador que baja con cada desgracia ("ALFOMBRA: -1", "GUANTER
 - Revisar que ningún grito o etiqueta dure más que su plano (el "¡CLAC!" de 043 se colaba al plano siguiente).
 - **Nombre correcto de la herramienta:** lo que se mete en la chicharra es un DADO, no una llave. En 046 decía "la llave del 10" y se veía un dado: los mecánicos lo corrigen en los comentarios. Antes de poner un nombre en pantalla, mirar qué se está dibujando.
 - **Rayas del piso con sentido:** la línea de "ceda" va solo en la pista que ENTRA a la rotonda. Revisar cada raya, flecha y letrero con la pregunta "¿a quién le habla?".
+- **Largo (medido el 29 dic, 11 videos de 17 a 22 h):** la gente mira en promedio de 30 a 46 s (002 presión: 17 s), dure 52 u 111 s el video. Lo que va después del segundo 45 casi nadie lo ve. Apuntar a 30–45 s (cuento hasta 55), el mejor chiste antes del segundo 30 y el "mándaselo" antes del 40. Volver a medir con 24 h.
