@@ -37,6 +37,9 @@ def acelera(d):
     for i in range(1,n):
         j=int(i*d/n*SR);b=brap()*1.5;x[j:j+len(b)]+=b[:len(x)-j]
     return x
+def silbido(d):
+    # turbo que carga: sube el tono y el soplido
+    t=T(d);u=t/d;f=1500+4200*np.minimum(1,u*1.5)**1.4+60*np.sin(2*np.pi*5*t);p=2*np.pi*np.cumsum(f)/SR;return(np.sin(p)*.5+np.sin(p*1.5)*.15+bp(R.normal(size=len(t)),1500,7000)*.5*u)*np.minimum(1,np.minimum(t/.25,(d-t)/.3))
 def pops(d):
     x=np.zeros(int((d+.3)*SR));t=.0
     while t<d:
@@ -54,6 +57,7 @@ for q in G.get('sonidos',[]):
     elif k=='conteo':
         for i in range(16):put(pop(320+i*28),t-.1+i*d/16,.1)
     elif k=='acelera':put(acelera(d),t-.05,.17)
+    elif k=='silbido':put(silbido(d),t-.05,.055)
     elif k=='brap':put(brap(),t,.55)
     elif k=='pops':put(pops(d),t,.42)
     elif k=='hidraulico':put(hid(d),t,.08)

@@ -8,6 +8,14 @@
 - [ ] Cómo se perfora un pozo y se saca el agua
 - [x] 004 Aire acondicionado del auto: hierve helado
 
+## Turbo (Pedro, 28 dic)
+- [ ] 007 Construye un turbo desde cero (animación lista, falta juntar la voz)
+- [ ] ¿Por qué el turbo hace "stu-tu-tu"?
+- [ ] El hoyo del turbo: pisas y no pasa nada
+- [ ] Turbo contra motor grande: 1.0 contra 2.0
+- [ ] 5 cosas que matan tu turbo (humor, lista que escala, 30 s)
+- [ ] Turbo diésel: por qué se pega la geometría variable
+
 ## Preguntas del auto (prioridad)
 - [x] 006 El Maykol y su BM: por qué suenan así los deportivos
 - [x] 005 ¿Por qué tu auto automático avanza solo al soltar el freno? (convertidor de par, 3D)

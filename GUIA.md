@@ -79,3 +79,15 @@ Gancho, qué se llevan si se quedan, dato útil, bucle abierto ("pero eso no es 
 - Todo brazo sale de un hombro con polera, tiene codo y mano con dedos. Nada flotando: ni manos, ni teléfonos, ni herramientas.
 - El que maneja va a la izquierda del auto. En la calle se refleja la imagen (ver D en 006).
 - Antes de entregar, mirar a cada personaje de cerca en todas sus escenas.
+
+## Lo aprendido de dos reels más que mandó Pedro (28 dic, noche)
+- Comedia de celos en 3D, 25 s: consejo serio con voz de documental y después una lista de "no hagas esto" cada vez más absurda. Cortes cada 1 o 2 s solo en la parte del chiste, carteles y contadores tipo videojuego, un sonido por acción, y al final muestra el mensaje mandándose ("¡ENVIADO!").
+- Tutorial de IA, 65 s: "Paso 1, 2, 3" con marcador de avance siempre a la vista, algo que cambia cada 2 o 3 s, y "lo más loco es esto" pasada la mitad. Su idea de fondo: mirar cuál rindió más y rehacerlo con otro ángulo.
+- Lo que tomamos: `avance(t)` ("PIEZA 2 DE 5") y `enviar(t,a)` (mensaje que pasa a ENVIADO), los dos en `videos/007-turbo/escenas.js`. Copiarlos en los próximos.
+- Para videos cortos de humor: voz seria, cosas ridículas, 3 a 5 pasos que escalan, 25 a 35 s. Sin armas ni violencia de pareja: el chiste va con el auto.
+- No tomamos "comenta la palabra y te mando algo": no hay nada que mandar.
+- No sabemos cuántas vistas o compartidos tienen estos dos: se aprende la técnica, no es prueba de que rindan.
+
+## Descargar la voz
+Si el enlace con `attachment` no baja, abrir en el navegador integrado el otro enlace (`media[0].url`). Puede quedar una ventana de "Guardar" que solo Pedro puede aceptar.
+
