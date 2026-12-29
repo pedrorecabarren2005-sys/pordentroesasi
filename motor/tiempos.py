@@ -18,7 +18,7 @@ def pausas(x,m):
             i=j
         else:i+=1
     return r
-MAXP=.42;out=[];cur=0
+MAXP=G.get('pausa',.42);out=[];cur=0
 for a,b in pausas(x,12):
     if a<=.02:cur=max(0,b-.10);continue
     if b-a>MAXP:out.append(x[int(cur*SR):int((a+MAXP*.6)*SR)]);cur=b-MAXP*.4

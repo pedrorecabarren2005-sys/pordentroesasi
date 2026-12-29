@@ -1,13 +1,14 @@
 {
  "titulo": "Tu refrigerador no fabrica frío",
  "frases": [
-  "Tu refrigerador no fabrica frío. Hace algo mucho más raro: ¡saca el calor!",
-  "Por estos tubos corre un gas especial, capaz de hervir a doce grados bajo cero.",
-  "Adentro, ese líquido hierve, y al hervir le roba el calor a tu comida.",
-  "Después el compresor, el motor que suena atrás, aprieta el gas, y lo calienta.",
-  "En la parrilla de atrás, bota ese calor a tu cocina. Por eso se siente tibia.",
-  "Luego pasa por un tubo muy finito, pierde presión, se enfría de golpe, y vuelve a empezar.",
-  "¿Y si dejas la puerta abierta para enfriar la cocina? ¡La calientas! ¿Lo sabías?"
+  "Tu refrigerador no fabrica frío. Lo que hace es sacar el calor que hay adentro, y botarlo afuera.",
+  "¿Cómo lo hace? Con un gas especial, que da vueltas por estos tubos, sin parar.",
+  "Ese gas tiene un truco. Cuando está líquido, puede hervir a doce grados bajo cero.",
+  "Paso uno: el líquido hierve dentro de estos tubos, y le roba el calor a tu comida.",
+  "Paso dos: el compresor, ese motor que suena atrás, aprieta el gas. Y al apretarlo, el gas se calienta mucho.",
+  "Paso tres: el gas caliente pasa por la parrilla de atrás, y bota el calor a tu cocina. Por eso se siente tibia.",
+  "Paso cuatro: el líquido pasa por un tubo muy finito. Al salir, pierde presión, se enfría de golpe, y todo vuelve a empezar.",
+  "Entonces, si dejas la puerta abierta, ¿se enfría la cocina? No. ¡Se calienta! ¿Lo sabías?"
  ],
  "sonidos": [
   [
@@ -23,103 +24,114 @@
   [
    "golpe",
    0,
-   "calor"
+   "botarlo"
   ],
   [
    "hidraulico",
    1,
-   "corre",
+   "vueltas",
    0,
-   2
+   1.8
   ],
   [
    "conteo",
-   1,
+   2,
    "doce",
    0,
    0.8
   ],
   [
    "golpe",
-   1,
+   2,
    "cero"
-  ],
-  [
-   "pop",
-   2,
-   "hierve"
-  ],
-  [
-   "pop",
-   2,
-   "roba"
-  ],
-  [
-   "pop",
-   2,
-   "comida"
-  ],
-  [
-   "motor",
-   3
-  ],
-  [
-   "pop",
-   3,
-   "compresor"
   ],
   [
    "golpe",
    3,
-   "aprieta"
+   "uno"
   ],
   [
    "pop",
    3,
+   "hierve"
+  ],
+  [
+   "pop",
+   3,
+   "roba"
+  ],
+  [
+   "golpe",
+   4,
+   "dos"
+  ],
+  [
+   "motor",
+   4
+  ],
+  [
+   "pop",
+   4,
+   "aprieta"
+  ],
+  [
+   "pop",
+   4,
    "calienta"
   ],
   [
-   "pop",
-   4,
-   "parrilla"
-  ],
-  [
-   "pop",
-   4,
-   "tibia"
+   "golpe",
+   5,
+   "tres"
   ],
   [
    "pop",
    5,
+   "bota"
+  ],
+  [
+   "pop",
+   5,
+   "tibia"
+  ],
+  [
+   "golpe",
+   6,
+   "cuatro"
+  ],
+  [
+   "pop",
+   6,
    "finito"
   ],
   [
    "chorro",
-   5,
+   6,
    "pierde",
    0,
    1.6
   ],
   [
    "metal",
-   5,
+   6,
    "enfria"
   ],
   [
    "pop",
-   6,
+   7,
    "abierta"
   ],
   [
    "error",
-   6,
-   "calientas"
+   7,
+   "calienta"
   ],
   [
    "golpe",
-   6,
-   "calientas"
+   7,
+   "calienta"
   ]
  ],
- "texto": "Tu refrigerador no fabrica frío: saca el calor 🧊🔥\n\nUn gas especial hierve dentro de los tubos y le roba el calor a tu comida. Después lo bota por atrás, a tu cocina. Por eso la parrilla se siente tibia.\n\n🚪 Y si dejas la puerta abierta, la cocina no se enfría: ¡se calienta!\n\n👇 ¿Lo sabías? ¿Qué quieres ver por dentro ahora?\n\n#refrigerador #comofunciona #sabiasque #ciencia #curiosidades"
+ "texto": "Tu refrigerador no fabrica frío: saca el calor 🧊🔥\n\nUn gas especial hierve dentro de los tubos y le roba el calor a tu comida. Después lo bota por atrás, a tu cocina. Por eso la parrilla se siente tibia.\n\n🚪 Y si dejas la puerta abierta, la cocina no se enfría: ¡se calienta!\n\n👇 ¿Lo sabías? ¿Qué quieres ver por dentro ahora?\n\n#refrigerador #comofunciona #sabiasque #ciencia #curiosidades",
+ "pausa": 0.5
 }
