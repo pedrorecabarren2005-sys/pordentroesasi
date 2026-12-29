@@ -278,3 +278,49 @@ Pedro: "la idea es que tú mismo te des cuenta que pega y que no y con eso hacer
 Tema: el que va lento a 70 y acelera justo cuando lo quieres adelantar. Por qué pega: a todos les pasó y todos conocen a uno, así que lo mandan.
 Receta: (1) "¿Sabías que hay conductores que...?" en tono serio de documental; (2) situación normal con números en pantalla (70 km/h, 30 minutos); (3) el detalle que lo ofende, con un medidor de ORGULLO; (4) la exageración sube por escalones: Mundial, alerón, ficha técnica falsa (90 -> 900 CV), Fórmula 1 en Mónaco, trofeo; (5) se le quiebra el orgullo; (6) vuelve a ir a 70, como si nada; (7) falsa explicación científica (cerebro con trofeo adentro); (8) ciclo infinito "vuelta 2... vuelta 17"; (9) podio y consejo final. Un solo chiste llevado hasta el fondo, no muchos chistes.
 Ojo: 1 cambio visual cada 2 a 3 s, mismo auto y misma ruta todo el video: lo que cambia es lo que se le agrega. Copiar la receta, nunca el tema ni el guion.
+
+## Por qué un reel se manda y otro no (cariositylab, 36 reels mirados, 29 dic 2026)
+| Reel | Vistas | Compartidos |
+|---|---|---|
+| El dueño del carril izquierdo | 4,4 M | 139 mil |
+| El lento que acelera si lo adelantas | 2,8 M | 60 mil |
+| El que no usa intermitente | 1,1 M | 33 mil |
+| El que anda pegado atrás | 656 mil | 26 mil |
+| El fanático del auto eléctrico | 416 mil | 21 mil |
+| Tu auto cuelga de un precipicio | 12 mil | 7 |
+| La historia de unos pilotos de Le Mans | 15 mil | casi nada |
+Mismo dibujo, misma voz, misma cuenta: **lo único que cambia es que el video habla de alguien que tú conoces.** Hay 1 compartido por cada 2 me gusta en el mejor.
+- Tono: documental que ADMIRA al culpable ("solo para seres superiores"). Nunca se enoja con él. La ironía hace el trabajo.
+- Escalera de disfraces del mismo personaje: corona -> trono en el techo -> foco del cielo -> cerebro en una máquina -> escritura de propiedad.
+- Científicos, ficha de especie, mapa y medidor son "pruebas" falsas de algo tonto. Un gráfico falso cada 8 a 10 s.
+- La norma real va metida en el medio o al final: así también sirve.
+- Cierre: "Mándaselo al que tiene el carril escriturado": una frase que ya es el insulto cariñoso.
+
+## "Te pasa a ti" (maurii_mon_, 36 reels mirados el 29 dic 2026: ninguno baja de 160 mil, el mejor 3,5 M)
+- Un solo personaje y un solo auto a medio arreglar en TODOS los videos. La gente vuelve por él. Nuestro Maykol puede ser eso.
+- Segunda persona y presente: "Pasas a buscar a...". Tú eres el que va en el auto.
+- Cada 6 a 8 s un detalle roto, exacto y verdadero: la manilla que sale, el asiento que es un balde, el auto que se parte juntando cables. Título grande con nombre elegante para la porquería ("BUTACA DEPORTIVA").
+- El personaje jamás se avergüenza: lo dice como si fuera una mejora.
+- 28 s casi sin voz: 81 mil compartidos. 85 s con relato: 66 mil. Sirven los dos largos.
+- Lo más flojo fue la publicidad de un taller (6.500 me gusta contra 157 mil). Nunca meter avisos.
+- Instagram (jefe de la app, oct 2026): los envíos por persona alcanzada pesan más que los comentarios para llegar a gente nueva.
+
+## Que se vea vivo (consejos de un animador de DreamWorks, aplicados el 29 dic 2026)
+- Ojos que saltan de a poquito cuando escucha, y párpado cerrado 3 cuadros: ya lo hace `cabeza.parpadea(t,{...})`. Usarlo siempre en vez de `gesto` cuando esté quieto.
+- La ceja se mueve primero, 2 cuadros después el resto. Nada de los dos lados iguales: usar `ladea`.
+- Peso sobre los pies; que se hunda un poco donde se sienta. Variar los golpes repetidos.
+- Caras probadas en `videos/_cara`. Sin lentes el gorro va más arriba para que se vean las cejas.
+
+## Cuenta nueva que despegó en 3 semanas (soyvatio, 36 reels, 29 dic 2026)
+- Primeros videos: 2 a 7 mil ("así se protege tu cerradura": información general, 48 s, 5 compartidos). Después: 294 mil ("El cierre de tu abrigo se abre solo. No botes el abrigo", 30 s, 1.466 compartidos).
+- Lo que cambió: **una sola cosa que se echó a perder, y se arregla en 30 s.** "Primero, gratis: ...". Después la opción pagada. Después "sirve también para la mochila".
+- Dibujo plano, un objeto grande al medio, 1 frase corta por pantalla. Le gana a lo recargado.
+- Lección para nosotros: los videos de servicio, de 30 a 40 s, con un solo problema y la solución gratis primero.
+
+## Dilema A o B (regulafacilmx, 1,9 M y 1.378 comentarios, 29 dic 2026)
+"Le echaste diésel a tu auto bencinero, la grúa demora 3 horas y te queda 5 % de batería. ¿A: lo enciendes y buscas el pueblo, o B: esperas?" y pide comentar A o B. Mucho comentario y poco compartido (800). Sirve cuando queramos que la gente opine, no para crecer.
+
+## Lo cortito también se manda (osmanada.cl, Chile, 29 dic 2026)
+Personas grabándose, no animación: 8,5 s con 1,6 M de vistas y 41 mil compartidos ("La caja de cambios ahora no cambia"); 10,7 s con 1,2 M y 40 mil. Una sola situación de pareja, frase arriba todo el rato, sin explicación. Sus videos de 60 s de la tienda: 1.700 vistas.
+Prueba para nosotros: micro de 8 a 12 s, una frase fija arriba ("Tu copiloto cuando frenas un poquito tarde"), sin voz, una sola exageración. Cuesta 0 créditos y 5 minutos de dibujo.
+Y de maurii_mon_: contador que baja con cada desgracia ("ALFOMBRA: -1", "GUANTERA: -1") o que suma parientes ("+ TÍA MARTA"). Hace que uno espere la siguiente.

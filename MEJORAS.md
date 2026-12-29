@@ -17,7 +17,7 @@ La tarea diaria de investigación (3 horas) lee esto primero, hace lo de "Pendie
 - Sonidos reales: falta que Pedro diga si están bien de volumen.
 
 ## Pendiente
-1. Que el 3D se dibuje más rápido: 034 (62 s) tardó 40 minutos con otros en la fila. Probar SS 1.2 y menos lluvia.
+1. (medido, no insistir) Velocidad del 3D: 0,9 a 1 s por cuadro. El acabado final se lleva dos tercios; las mallas casi nada. SS 1,1 en vez de 1,35 ahorra solo 13 % y empeora las líneas; sin sombra 8 %; sin desenfoque 12 %. La única forma de ir más rápido es dibujar menos segundos y no poner dos videos a la vez. `motor/ayuda/perfil3d.py` mide.
 2. Modelar: turbo cortado, refrigerador cortado, calefont, lavadora por dentro.
 3. Bajar explosiones y humo dibujados (cgheven.com: 118 gratis CC0 sin cuenta, pero casi nada de humo ni explosión de dibujo).
 4. Pack de MorphonautAudio en itch.io: cuesta 2 dólares, descartado; ya hay propios.

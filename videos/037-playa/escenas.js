@@ -1,0 +1,14 @@
+window.SIN_CORTE=1;
+const gotaS=(x,y,s)=>{c.beginPath();c.ellipse(x,y,9*s,14*s,0,0,7);fs("#8fdcff",4)};
+const D=t=>{c.drawImage(E3.draw(t,{}),0,0);const K=E3.K,Z=E3.Z;const v=(a,b)=>t>=a&&t<b?Math.min(1,(t-a)/.18,(b-t)/.12):0,Y=1620;
+ if(Z=='C'){const u=Math.min(1,Math.max(0,(t-K.oc-.25)/(K.so-K.oc-.3))),h=8+3*u,k=v(K.oc-.3,K.s1),hh=Math.floor(h+.001),mm=Math.floor((h-hh)*60);c.save();c.translate(540,620);c.scale(back(k),back(k));if(k>0){rr(-215,-92,430,184,40,'#14162b',12);T(String(hh).padStart(2,'0')+':'+String(mm).padStart(2,'0'),0,6,138,u>=1?'#ff5a4d':'#7be08a',{sw:0})}c.restore();tag('QUEDÓ A LAS 8',540,Y,74,v(K.oc-.05,K.so-.1),INK);tag('3 HORAS TARDE',540,Y,78,v(K.on-.1,K.s1),'#c4302b')}
+ gritazo(t,K.mn-.55,'¡CRAC!',2,{y:560,d:.8,col:'#ffd21f'});tag('SE ABRE POR ADENTRO',540,Y,68,v(K.tr+.5,K.s2),'#2f8f4a');
+ tag('BUTACA DE LUJO',540,Y,80,v(K.s2+.3,K.pa-.1),'#e0961a');tag('EDICIÓN VERANO',540,Y,80,v(K.pa-.05,K.s3),'#e0561a');
+ tag('CHECK ENGINE',540,Y,78,v(K.ch-.2,K.co-.1),'#e0961a');gritazo(t,K.co-.02,'¡PUM!',1,{x:330,y:1330,d:.4,col:'#ffd21f'});gritazo(t,K.ta-.02,'¡PUM!',3,{x:400,y:1330,d:.6,col:'#ff7a5c'});tag('REPARACIÓN: GRATIS',540,Y,72,v(K.ap+.1,K.s4),'#2f8f4a');
+ if(Z=='I2'){tag('38 GRADOS ADENTRO',540,Y,72,v(K.s4+.15,K.ob-.15),'#c4302b');for(let i=0;i<5;i++){const u=(t*1.1+i/5)%1;gotaS(300+i*28+Math.sin(i*4)*20,860+u*170,1.1)}}
+ tag('AIRE ACONDICIONADO',540,Y,70,v(K.ob-.05,K.al-.1),'#1f6fa8');tag('CONTROL MANUAL',540,Y,76,v(K.al-.05,K.s5),'#1f6fa8');
+ if(Z=='U'){tag('RADIO: APAGADA',540,Y-10,70,v(K.ra-.1,K.ma-.2),INK,'#ffd21f');tag('+0,5 CABALLOS',540,Y-10,76,v(K.ma-.15,K.s6),'#2f8f4a');tag('4 KM/H',820,640,64,v(K.s5+.2,K.s6),'#c4302b')}
+ tag('¡A LA PLAYA!',540,Y,84,v(K.ll-.1,K.ab-.05),'#1f8fa8');tag('LA PIEZA QUE SOBRÓ',540,Y,72,v(K.es-.05,K.s7),'#7a3fc4');gritazo(t,K.pi-.3,'¿¡QUÉ!?',2,{y:560,d:.8,col:'#ffd21f'});
+ tag('REGRESO INCLUIDO',540,Y,74,v(K.gr-.05,K.s8),'#e0961a');
+ if(Z=='D'){const e=(a,y,s,yo)=>{const k=Math.max(0,Math.min(1,(t-a)/.22));if(k<=0)return;c.font='900 50px Montserrat';const w=c.measureText(s).width+70,x=yo?960-w:120;c.save();c.translate(x+w/2,y);c.scale(back(k),back(k));rr(-w/2,-50,w,100,34,yo?'#b9f0a8':'#ffffff',8);T(s,0,3,50,INK,{sw:0});c.restore()};e(K.s8+.45,520,'¿A qué hora pasas?',1);e(K.pr+.35,650,'Voy llegando',0);for(let i=0;i<3;i++){const u=(t*.6+i/3)%1;c.save();c.globalAlpha=Math.sin(u*3.14);T('Z',330+u*110+i*8,1010-u*230,60+u*60,'#fff');c.restore()}tag('(DURMIENDO)',540,Y,72,v(K.pr+1.0,TL.total+1),INK,'#ffd21f')}};
+const SC=TL.scenes.map(()=>D);const KW={maykol:'#ff7a5c',playa:'#8fd0f0',ocho:'#7be08a',once:'#ff7a5c',manilla:'#ffd21f',silla:'#ffd21f',ambientado:'#7be08a',check:'#ffb21e',combo:'#ff7a5c',arreglado:'#7be08a',calor:'#ff7a5c',alicate:'#ffd21f',subida:'#ff7a5c',radio:'#ffd21f',fuerza:'#7be08a',pieza:'#ffd21f',sobro:'#ff7a5c',grua:'#ffd21f',hora:'#ffd21f'};const SIN_SUB=[];
