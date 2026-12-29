@@ -3,11 +3,11 @@
  "musica": 0.3,
  "pausa": 0.55,
  "frases": [
-  "Tres de la mañana. Toda la población durmiendo. Y pasa el Maykol en su BM... ¡pa, pa, pa! Despertó a medio mundo.",
+  "Tres de la mañana. Toda la población durmiendo. Y pasa el Maykol en su BM... ¡pa, pa, pa! Despertó a medio mundo. Quédate, que al final despierta la señora Rosa.",
   "¿Por qué suena así? El Maykol va a fondo, y la caja quiere pasar el cambio rapidito. Para eso, el motor tiene que aflojar una décima de segundo.",
   "Entonces, el computador corta la chispa. Pero la bencina sigue pasando, y sale sin quemarse. Llega al escape, que está ardiendo, ¡y explota! Ese es el ¡brap! de la caja.",
-  "¿Y los pops, cuando suelta el acelerador? Eso muchas veces va programado. El computador echa bencina de más, y tira la chispa tarde. La explosión termina en el tubo, y no en el motor.",
-  "¿Y por qué tan fuerte? El silenciador tiene cámaras por dentro, que se comen el ruido. Pero el Maykol se lo sacó. ¡Le dejó una trompeta!",
+  "¿Y los pops, cuando suelta el acelerador? Eso muchas veces va programado. El computador echa bencina de más, y tira la chispa tarde. La explosión termina en el tubo, y no en el motor. Pero eso no es lo más loco. ¡El Maykol le sacó algo al auto!",
+  "¿Y por qué tan fuerte? El silenciador tiene cámaras por dentro, que se comen el ruido. Pero el Maykol se lo sacó. ¡Le dejó una trompeta! Y falta lo mejor: ¿cómo lo escuchan a tres cuadras?",
   "Y de noche es peor. No hay bulla que lo tape. Y con el aire frío pegado al suelo, el sonido llega mucho más lejos.",
   "Por eso la señora Rosa, a tres cuadras, salta de la cama: ¡otra vez este cabro! Y arde el grupo de WhatsApp de la villa.",
   "¿Y por qué lo hace? ¡Porque suena rico, po! Pero ojo, Maykol: tanto pop recalienta el catalizador. Y cuando se funde, ahí el que despierta llorando eres tú.",
@@ -229,6 +229,31 @@
    "pop",
    8,
    "etiquetalo"
+  ],
+  [
+   "pop",
+   0,
+   "quedate"
+  ],
+  [
+   "golpe",
+   3,
+   "loco"
+  ],
+  [
+   "pop",
+   3,
+   "saco"
+  ],
+  [
+   "golpe",
+   4,
+   "mejor"
+  ],
+  [
+   "pop",
+   4,
+   "cuadras"
   ]
  ],
  "texto": "3 de la mañana y pasa el Maykol en su BM 💥🚗 ¿Por qué suena así?\n\nLa caja le corta la chispa al motor por una décima de segundo. La bencina sale sin quemarse y explota en el escape. Por eso el ¡brap! Los pops, muchas veces, van programados.\n\n😴 De noche se escucha más lejos, y ahí despierta la señora Rosa.\n⚠️ Ojo: tanto pop puede dañar el catalizador.\n\n👇 Etiqueta al Maykol de tu población\n\n(Personajes inventados, con cariño 😂)\n\n#autos #bmw #popsandbangs #humorchileno #mecanica"
