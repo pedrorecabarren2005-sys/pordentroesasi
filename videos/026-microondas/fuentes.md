@@ -1,0 +1,1 @@
+- HyperPhysics (2.450 MHz, unos 12 cm), Mental Floss, Tasting Table, The Takeout, Straight Dope (hoyitos de unos 2 mm), jaula de Faraday.

@@ -43,3 +43,10 @@
 - [x] 020 La RETRO-excavadora
 - [x] 021 Consejos automotrices
 - [x] 024 El gato hidráulico (gato de verdad)
+- [x] 023 La grúa horquilla de peluquería
+
+## Curiosidades y "cómo se inventó"
+- [x] 025 Ventanas redondas del avión
+- [x] 026 Los puntitos del microondas
+- [x] 027 El inodoro, inventado desde cero
+- [x] 028 El ascensor, inventado desde cero

@@ -1,0 +1,173 @@
+{
+ "titulo": "Por qué las ventanas de los aviones son redondas",
+ "musica": 0.33,
+ "pausa": 0.45,
+ "kit": 1,
+ "frases": [
+  "¿Por qué las ventanas de los aviones son redondas? Porque una simple esquina, ¡puede partir un avión!",
+  "Allá arriba casi no hay aire. Para que puedas respirar, inflan el avión por dentro, como un globo. ¡En cada vuelo se infla, y se desinfla!",
+  "En los años cincuenta salió el primer jet de pasajeros: el Comet. Volaba más alto que todos. Y tenía ventanas casi cuadradas.",
+  "¿El problema? La fuerza corre por la lata, como el agua de un río. Si hay una curva, la rodea suavecito. Pero en una esquina, ¡se amontona toda en un punto!",
+  "Vuelo tras vuelo, ahí nació una grieta. Chiquitita. Hasta que un día, el avión se abrió en el aire. Y murió gente.",
+  "¿Y cómo lo descubrieron? Metieron un avión completo en una piscina, y lo inflaron con agua, una y otra vez, ¡hasta que se rompió!",
+  "La solución: ventanas con curvas. Sin esquinas, la fuerza pasa de largo. ¡Por eso hoy son redonditas!",
+  "Y los mecánicos usan el mismo truco. ¿Se está rajando una lata? Le haces un hoyito, justo en la punta de la grieta. ¡Y se frena!",
+  "Mándaselo al que siempre pide ventana."
+ ],
+ "sonidos": [
+  [
+   "golpe",
+   0,
+   "esquina"
+  ],
+  [
+   "golpe",
+   0,
+   "partir"
+  ],
+  [
+   "metal",
+   0,
+   "partir"
+  ],
+  [
+   "chorro",
+   1,
+   "inflan",
+   0,
+   1.6
+  ],
+  [
+   "pop",
+   1,
+   "globo"
+  ],
+  [
+   "chorro",
+   1,
+   "infla",
+   0,
+   0.7
+  ],
+  [
+   "chorro",
+   1,
+   "desinfla",
+   0,
+   0.8
+  ],
+  [
+   "pop",
+   2,
+   "comet"
+  ],
+  [
+   "silbido",
+   2,
+   "volaba",
+   0,
+   1.8
+  ],
+  [
+   "golpe",
+   2,
+   "cuadradas"
+  ],
+  [
+   "chorro",
+   3,
+   "agua",
+   0,
+   1.4
+  ],
+  [
+   "pop",
+   3,
+   "curva"
+  ],
+  [
+   "error",
+   3,
+   "esquina"
+  ],
+  [
+   "conteo",
+   3,
+   "amontona",
+   0,
+   1.2
+  ],
+  [
+   "metal",
+   4,
+   "grieta"
+  ],
+  [
+   "metal",
+   4,
+   "chiquitita"
+  ],
+  [
+   "golpe",
+   4,
+   "abrio"
+  ],
+  [
+   "chorro",
+   5,
+   "piscina",
+   0,
+   1.4
+  ],
+  [
+   "hidraulico",
+   5,
+   "inflaron",
+   0,
+   2.2
+  ],
+  [
+   "golpe",
+   5,
+   "rompio"
+  ],
+  [
+   "metal",
+   5,
+   "rompio"
+  ],
+  [
+   "pop",
+   6,
+   "curvas"
+  ],
+  [
+   "pop",
+   6,
+   "redonditas"
+  ],
+  [
+   "metal",
+   7,
+   "rajando"
+  ],
+  [
+   "corta",
+   7,
+   "hoyito",
+   0,
+   1.0
+  ],
+  [
+   "golpe",
+   7,
+   "frena"
+  ],
+  [
+   "pop",
+   8,
+   "ventana"
+  ]
+ ],
+ "texto": "¿Por qué las ventanas de los aviones son redondas? ✈️\n\nPorque una esquina junta toda la fuerza en un punto... y ahí nace la grieta. Lo aprendieron a la mala con el Comet, en los años 50.\n\n¿Tú pides ventana o pasillo? 👇\n\n#aviones #curiosidades #sabiasque #ingenieria #comofunciona"
+}

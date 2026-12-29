@@ -1,0 +1,1 @@
+- Scientific American, ASME, PBS, Time, American Heritage: Otis, Crystal Palace de Nueva York, 1854, resorte de carreta y dientes en los rieles; regulador de Charles Otis.

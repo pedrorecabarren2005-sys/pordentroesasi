@@ -1,0 +1,2 @@
+- Business Today (FAA), HowStuffWorks, AFAR, Time: Comet, concentración de esfuerzos en las esquinas, fatiga, accidentes de 1953 y 1954.
+- Prueba en estanque de agua y perforar la punta de la grieta: conocimiento general de la investigación del Comet y de taller aeronáutico.
