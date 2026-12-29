@@ -132,7 +132,7 @@ Animal o cosa con cara + dato real:
 
 ## Cuentos con varias voces (la receta más fuerte, 29 dic). Nuestros, no copiados
 Hechos: 040 el amigo que arregla el auto en 10 minutos, 041 la revisión técnica, 042 el ruidito que se esconde del mecánico.
-- [ ] Le echas diez lucas de bencina y la aguja ni se despeina (la aguja con cara, mirándote)
+- [x] (043) Le echas diez lucas de bencina y la aguja ni se despeina (la aguja con cara, mirándote)
 - [ ] Te subes al auto en enero: el cinturón está a mil grados y el volante no se puede tocar (dato real: dejar una rendija y el parasol)
 - [ ] Tu papá enseñándole a manejar a tu hermano chico
 - [ ] El mall: 40 minutos buscando el auto y estaba en el piso de abajo
@@ -145,4 +145,9 @@ Fechas que sirven en Chile: patente terminada en 9 = enero, 0 = febrero; marzo p
 - [ ] Dichos chilenos al pie de la letra en el taller: "échale una mirá", "le falta una manito de gato", "quedó cototo", "anda como avión", "se le fue la mano", "me salió un ojo de la cara", "hagamos una vaca" para la bencina
 - [x] (045 rotonda; quedan incorporación, cruce sin señal, cambio de pista) ¿Quién tiene la culpa? Choque en rotonda / incorporación / cruce sin señal visto desde arriba, y la regla de la Ley de Tránsito al final (buscarla antes). Genera comentarios
 - [ ] El tarro de galletas con hilos y agujas, la cassata con porotos, el cajón de los cables: casa chilena
-- [ ] Este motor no tiene pistones (Wankel), 3D con corte
+- [x] (047) Este motor no tiene pistones (Wankel), 3D con corte
+
+## Formato videojuego (046 el dado del 10 es el primero; si se comparte, seguir)
+- [ ] MISIÓN: estacionar en el centro un sábado (vidas = vueltas a la manzana; ¡OBTIENES… UN PARTE!)
+- [ ] MISIÓN: sacar un perno oxidado (¡OBTIENES… MEDIO PERNO!)
+- [ ] MISIÓN: ir a comprar un tornillo a la ferretería (¡OBTIENES… 40 COSAS! y el tornillo no)
