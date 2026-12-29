@@ -1,0 +1,136 @@
+{
+ "titulo": "La grúa horquilla de peluquería",
+ "musica": 0,
+ "pausa": 1.2,
+ "kit": 1,
+ "frases": [
+  "¿Sabes por qué se llama grúa horquilla? Porque levanta la carga, con una horquilla de dos fierros. Pero, ¿qué pasaría, si fuera de peluquería?",
+  "¡Le sale un tocado! ¡Se pinta las uñas! ¡Y la carga, sale con permanente!",
+  "¡Grúa! ¡Horquilla! ¡Grúa horquillaaa!",
+  "¡Un moñito para la carga! ¡Una laquita para el bodeguero! Y el jefe, pidiendo hora, para el sábado."
+ ],
+ "sonidos": [
+  [
+   "motor",
+   0
+  ],
+  [
+   "pop",
+   0,
+   "horquilla"
+  ],
+  [
+   "hidraulico",
+   0,
+   "levanta",
+   0,
+   1.2
+  ],
+  [
+   "metal",
+   0,
+   "horquilla",
+   1
+  ],
+  [
+   "metal",
+   0,
+   "fierros"
+  ],
+  [
+   "error",
+   0,
+   "pero"
+  ],
+  [
+   "golpe",
+   0,
+   "peluqueria"
+  ],
+  [
+   "pop",
+   0,
+   "peluqueria"
+  ],
+  [
+   "golpe",
+   1,
+   "tocado"
+  ],
+  [
+   "pop",
+   1,
+   "tocado"
+  ],
+  [
+   "pop",
+   1,
+   "unas"
+  ],
+  [
+   "metal",
+   1,
+   "unas"
+  ],
+  [
+   "golpe",
+   1,
+   "permanente"
+  ],
+  [
+   "pop",
+   1,
+   "permanente"
+  ],
+  [
+   "disco",
+   2,
+   "grua",
+   0,
+   3.2
+  ],
+  [
+   "golpe",
+   2,
+   "horquilla"
+  ],
+  [
+   "golpe",
+   2,
+   "horquillaaa"
+  ],
+  [
+   "pop",
+   3,
+   "monito"
+  ],
+  [
+   "chorro",
+   3,
+   "laquita",
+   0,
+   1.2
+  ],
+  [
+   "golpe",
+   3,
+   "bodeguero"
+  ],
+  [
+   "error",
+   3,
+   "jefe"
+  ],
+  [
+   "pop",
+   3,
+   "hora"
+  ],
+  [
+   "pop",
+   3,
+   "sabado"
+  ]
+ ],
+ "texto": "¿Y si la grúa horquilla fuera... de peluquería? 💇‍♀️🚜💅\n\nLo real: se llama así por los dos fierros de adelante, que levantan la carga como una horquilla.\nLo otro... pidan hora con tiempo.\n\n¿Qué se hace tu jefe: visos o permanente? 👇 Etiquétalo\n\n#gruahorquilla #bodega #maquinaria #humorchileno #animacion3d"
+}
