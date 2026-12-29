@@ -13,15 +13,17 @@ La tarea diaria de investigación (3 horas) lee esto primero, hace lo de "Pendie
 - 29 dic 2026 (tarde, 3 h más): encontradas cuentas NUEVAS con 3D igual al nuestro que pasan de 25 mil a 3 millones por video (moraoepico, quepasaen3d, animado.y.decidido). La diferencia es la historia: cuento en segunda persona, personajes que hablan, vuelta de tuerca. Receta en GUIA.md.
 - Cuentos con varias voces: `motor/ayuda/voces.py`, subtítulo de color por personaje (`window.HABLA`). Decorados para reusar en `motor/piezas/decorados.js`: Cabina, Calle, Sala (taller o planta), Ruidito (bichito morado).
 - Calendario ya puesto (descontar de los 3 del día):
-  - 31 dic: mar o cielo 10:00, tostadora 13:20, 044 maleta 18:00
+  - 31 dic: 042 ruidito 10:00, tostadora 13:20, 044 maleta 18:00
   - 1 ene: 038 calentado 10:30, 033 vecino 13:20, 034 limpiaparabrisas 19:00
   - 2 ene: 037 playa 10:30, 035 intermitente 13:20, 036 bocina 19:00
-  - 3 ene: 042 ruidito 10:30, 039 copiloto 13:20, 041 revisión 19:00
+  - 3 ene: mar o cielo 10:30, 039 copiloto 13:20, 041 revisión 19:00
   - 4 ene: 043 diez lucas 10:30, estrellas 13:20, estrella de mar 19:00
+  - 5 ene: 045 rotonda 10:30, 046 misión 13:20, 047 wankel 19:00
+  (Los que no aparezcan en la lista quedaron sin dibujar o sin revisar: terminarlos y programarlos a esa hora.)
   (Mirar `vidiq_social_post_list` con estado scheduled: esa lista manda.)
 
 ## Presupuesto de voz
-Quedan unos 15.800 créditos de ElevenLabs hasta el 28 de enero: como máximo 500 por día. Un cuento gasta unos 400. Mezcla diaria: 1 cuento con voces + 1 corto SIN voz (8 a 11 s, frase fija arriba, solo ruidos: ejemplos 039 y 043) + 1 más si alcanza.
+Quedan unos 14.900 créditos de ElevenLabs hasta el 28 de enero: como máximo 500 por día. Un cuento gasta unos 400. Mezcla diaria: 1 cuento con voces + 1 corto SIN voz (8 a 11 s, frase fija arriba, solo ruidos: ejemplos 039 y 043) + 1 más si alcanza.
 
 ## Probando (medir en la cuenta)
 - Cuento con varias voces (040 a 044) contra explicación con un narrador. Mirar sobre todo ENVIADOS por cada 100 vistas.
