@@ -145,3 +145,29 @@ Usarlo en al menos 2 de los 6 videos del día, y no en todos, para que no canse.
 - KayKit (licencia CC0, se clona desde GitHub): `git clone --depth 1 https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0`. Cada personaje .glb trae 76 movimientos: caminar, correr, saltar, sentarse, celebrar, caerse, recoger. Pendiente de probar: pasar esos movimientos al Maykol (mismo dibujo de siempre, solo cambia cómo se mueve).
 - Quaternius y Kenney (CC0): animales, autos y casas. Bajan de su página, no de GitHub.
 - Mixamo: sirve para videos, pero sus archivos originales NO se pueden dejar en este repositorio, porque es público.
+
+## Maykol con movimientos reales y modelos (29 dic 2026)
+- **Cuerpo entero:** `const M=Cuerpo(E,{cabeza:mk.clone()}); M.pose('Walk_Loop',t,{x,z,giro,vel})`. Hay 32 movimientos en motor/mov/mov.json: caminar (0,95 m/s), correr (4,9 m/s), arreglar de rodillas, conducir, sentarse, hablar, bailar, empujar, caerse, recoger. `con:['Idle_Loop',t2,k]` mezcla dos. Pedro pidió que el pecho no se vea grande: no volver a agrandarlo. Ya no se usan personajes tiesos.
+- **Modelos:** `Modelo(E,'Cow',{alto:1.7}).pose('Run',t,{x,z,giro})`. Hay 325 en motor/modelos (todos CC0): 19 animales animados y herramientas, autos, comida, casas y personas quietas. Los quietos se ponen con `pose(null,0,{x,y,z,giro})`. Ejemplos en videos/_ejemplos.
+- El nombre va escrito tal cual en `Modelo(E,'nombre'`, porque render.py lo lee de ahí para cargarlo.
+
+## Qué dicen los números de la cuenta (Metricool, 11 reels, 29 dic 2026, cuenta de 1 día y 8 seguidores)
+- Salta en los primeros 3 s: 22 a 38 %. El promedio de cuentas chicas es 65 %. **Los inicios funcionan.**
+- Se ven 30 a 46 s en promedio (el promedio de Instagram es 8,5 s). Los videos largos pierden gente pasada la mitad.
+- Me gusta: 4 a 8 % de las personas. Un canal de 170 mil seguidores del mismo tema tiene 4 a 9 % de las vistas. **Los me gusta están bien.**
+- **Lo flojo: compartir (0 a 0,9 %) y comentar (casi 0).** El mejor fue el check engine (12 compartidos): sirve para mandarlo a alguien que lo necesita. El escáner fue el más guardado (18).
+- El inicio más débil: refrigerador, check y luz de aceite (37 a 38 % saltó). El mejor: termostato (22 %).
+Qué hacer en cada video nuevo:
+1. Una razón para mandarlo, dicha con la voz y dibujada: "mándaselo al que siempre...", con una persona reconocible (el cuñado, el que maneja con el pie en el embrague).
+2. Terminar con una pregunta de elegir entre dos, fácil de responder ("¿eres del equipo agua o refrigerante?"), no con una pregunta abierta.
+3. Una frase o cuadro que valga la pena guardar: lista corta en pantalla 2 s.
+4. Durar 45 a 65 s los explicativos. Más largo solo si hay un problema nuevo cada 5 a 8 s.
+5. Último cuadro que empalme con el primero, para que se repita.
+
+## Ritmo e inicio (estudiado en reels de 1 M o más y en mediciones de otro animador 3D)
+- El reel más visto que se estudió (turbina, 1,3 M) dice y **muestra** la versión absurda en el primer segundo: la turbina se desarma y en su lugar queda una persona amarrada echando fuego. No se describe: ocurre.
+- Algo nuevo cada 0,7 a 1,2 s. Nunca pasan 2 s sin que cambie algo. Uno a la vez.
+- La cámara nunca queda quieta: acercar, girar un cuarto de vuelta o seguir lo que se mueve. Entre el segundo 1 y el 2 se mete hacia adentro.
+- Cada cosa que nombra la voz aparece a menos de 0,2 s de su palabra.
+- El mismo objeto acompaña todo el video y vuelve al final.
+- El sujeto ocupa del 35 al 60 % del ancho, centrado, y nada importante bajo y=1500.

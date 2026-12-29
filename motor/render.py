@@ -8,8 +8,12 @@ def pagina(p):
     g.on('pageerror',lambda e:E.append(str(e)));g.set_content('<body></body>');g.evaluate('x=>{window.TL=x}',json.load(open(C+'/tiempos.json')))
     
     if D3:
-        g.add_script_tag(content=open(M+'/tres.js').read()+open(C+'/escena3d.js').read())
-        g.evaluate("async s=>{window.THREE=await import('data:text/javascript;base64,'+s);window.E3=Escena(THREE)}",base64.b64encode(open(M+'/vendor/three.module.min.js','rb').read()).decode())
+        cu='window.MOV='+open(M+'/mov/mov.json').read()+';'+open(M+'/cuerpo.js').read() if 'Cuerpo(' in open(C+'/escena3d.js').read() else ''
+        g.add_script_tag(content=open(M+'/tres.js').read()+cu+open(C+'/escena3d.js').read())
+        import re;md=sorted(set(re.findall(r"Modelo\(E,'(\w+)'",open(C+'/escena3d.js').read())))
+        if md:g.add_script_tag(content=open(M+'/vendor/gltf.js').read()+open(M+'/modelos.js').read())
+        g.evaluate('x=>{window._MD=x}',{n:base64.b64encode(open(f'{M}/modelos/{n}.glb','rb').read()).decode() for n in md})
+        g.evaluate("async s=>{window.THREE=await import('data:text/javascript;base64,'+s);window.MODELOS={};if(Object.keys(_MD).length){window.GL=GLTF3(THREE);for(const n in _MD)MODELOS[n]=await new GL.GLTFLoader().parseAsync(Uint8Array.from(atob(_MD[n]),x=>x.charCodeAt(0)).buffer,'')}window.E3=Escena(THREE)}",base64.b64encode(open(M+'/vendor/three.module.min.js','rb').read()).decode())
     g.add_script_tag(content=open(M+'/base.js').read()+(open(M+'/kit2d.js').read() if json.load(open(C+'/guion.json')).get('kit') else '')+open(C+'/escenas.js').read()+open(M+'/cierre.js').read())
     if E:sys.exit('ERROR en escenas.js: '+E[0])
     g.evaluate('init()');return g

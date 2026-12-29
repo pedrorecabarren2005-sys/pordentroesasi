@@ -10,8 +10,16 @@ window.Tres=(T,{W=1080,H=1920,SS=1.4,sombra='#3b3f8f',tinta='#1d1826',hq=1}={})=
  let id=1;const M=[];
  const mat=(color,o={})=>{const m=new T.MeshToonMaterial({color,gradientMap:ramp,...o});return m};
  // cada objeto lleva un id para que la tinta marque sus bordes; userData.sinTinta lo deja fuera
- const idm=new T.ShaderMaterial({clipping:true,side:T.DoubleSide,uniforms:{uid:{value:0}},vertexShader:`#include <clipping_planes_pars_vertex>
-varying vec3 n;void main(){n=normalMatrix*normal;vec4 mvPosition=modelViewMatrix*vec4(position,1.);gl_Position=projectionMatrix*mvPosition;
+ const idm=new T.ShaderMaterial({clipping:true,side:T.DoubleSide,uniforms:{uid:{value:0}},vertexShader:`#include <common>
+#include <skinning_pars_vertex>
+#include <clipping_planes_pars_vertex>
+varying vec3 n;void main(){
+#include <beginnormal_vertex>
+#include <skinbase_vertex>
+#include <skinnormal_vertex>
+#include <begin_vertex>
+#include <skinning_vertex>
+n=normalMatrix*objectNormal;vec4 mvPosition=modelViewMatrix*vec4(transformed,1.);gl_Position=projectionMatrix*mvPosition;
 #include <clipping_planes_vertex>
 }`,fragmentShader:`#include <clipping_planes_pars_fragment>
 uniform float uid;varying vec3 n;void main(){
