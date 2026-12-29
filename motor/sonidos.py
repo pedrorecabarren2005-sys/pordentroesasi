@@ -40,6 +40,23 @@ def acelera(d):
 def silbido(d):
     # turbo que carga: sube el tono y el soplido
     t=T(d);u=t/d;f=1500+4200*np.minimum(1,u*1.5)**1.4+60*np.sin(2*np.pi*5*t);p=2*np.pi*np.cumsum(f)/SR;return(np.sin(p)*.5+np.sin(p*1.5)*.15+bp(R.normal(size=len(t)),1500,7000)*.5*u)*np.minimum(1,np.minimum(t/.25,(d-t)/.3))
+def disco(d,bpm=124):
+    # base disco propia: bombo en cada tiempo, platillo a contratiempo, bajo en octavas y cuerdas
+    z=np.zeros(int((d+1)*SR));b=60/bpm;hz=lambda m:440*2**((m-69)/12);A=[57,57,62,64]
+    def p(x,t,g):
+        i=int(t*SR);x=x[:max(0,len(z)-i)];z[i:i+len(x)]+=x*g
+    for i in range(int(d/b)):
+        t=i*b;r=A[(i//4)%4];e=T(.3);p(np.sin(2*np.pi*(50*e+7*(1-np.exp(-e*45))))*np.exp(-e*12),t,1.)
+        if i%2:e=T(.2);p(bp(R.normal(size=len(e)),900,6000)*np.exp(-e*22),t,.5)
+        e=T(.12);p(bp(R.normal(size=len(e)),6000,14000)*np.exp(-e*28),t+b/2,.45)
+        for j in range(4):
+            e=T(b/4*.9);m=r-24+(12 if j%2 else 0);p(np.tanh(2*np.sin(2*np.pi*hz(m)*e))*np.exp(-e*9),t+j*b/4,.34)
+        if i%4 in(0,3):
+            e=T(.22)
+            for m in(r,r+3 if r==57 else r+4,r+7):p(np.sin(2*np.pi*hz(m+12)*e+1.2*np.sin(2*np.pi*hz(m+12)*2*e))*np.exp(-e*13),t+(b/2 if i%4==3 else 0),.16)
+    return z[:int(d*SR)]
+def rayon(d):
+    t=T(d);f=2300+700*np.sin(2*np.pi*3.1*t)+500*np.sin(2*np.pi*11*t);return(np.sin(2*np.pi*np.cumsum(f)/SR)*.4*(1+np.sin(2*np.pi*47*t))/2+bp(R.normal(size=len(t)),2500,8000)*.8)*np.minimum(1,np.minimum(t/.04,(d-t)/.1))
 def pops(d):
     x=np.zeros(int((d+.3)*SR));t=.0
     while t<d:
@@ -59,6 +76,8 @@ for q in G.get('sonidos',[]):
     elif k=='acelera':put(acelera(d),t-.05,.17)
     elif k=='silbido':put(silbido(d),t-.05,.055)
     elif k=='brap':put(brap(),t,.55)
+    elif k=='disco':put(disco(d),t,.34)
+    elif k=='rayon':put(rayon(d),t,.2)
     elif k=='pops':put(pops(d),t,.42)
     elif k=='hidraulico':put(hid(d),t,.08)
     elif k=='chorro':e=T(d);put(bp(R.normal(size=len(e)),3000,9000)*np.minimum(1,np.minimum(e/.05,(d-e)/.2)),t-.1,.075)
