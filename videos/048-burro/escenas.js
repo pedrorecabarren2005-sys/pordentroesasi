@@ -14,5 +14,5 @@ const D=t=>{c.drawImage(E3.draw(t,{}),0,0);const K=E3.K,Z=E3.Z,S=K.S;const v=(a,
  if(Z=='E3')gritazo(t,K.b[1]+.14,'¡IIIIAAAAH!',1,{y:1560,d:.8,col:'#ff9a3d'});
  if(Z=='E4')gritazo(t,K.b[2]+.15,'¡PERMISOOOO!',2,{y:1500,d:1.2,col:'#ffd21f'});
  if(Z=='F1'){gritazo(t,S[5]-.05,'¡ÑIIIIC!',1,{y:1240,d:.7,col:'#ffd21f'});nube(800,620,.82*back(Math.min(1,Math.max(0,(t-K.pe+.35)/.3))))}
- if(Z=='F2'){if(t<K.no+3.2)for(let i=0;i<4;i++)gritazo(t,K.no+.9+i*.62,['¡TUT!','¡TUUUT!','¡YA PO!','¡TUUUUT!'][i],i%2,{x:[300,240,330,260][i],y:[820,1240,760,1270][i],d:.55,col:'#ffffff'});const k=v(K.no+1.25,99);if(k>0){tag('MÁNDASELO AL MÁS PORFIADO',540,1600,64,k,INK,'#ffd21f')}}};
+ if(Z=='F2'){if(t<K.no+3.2)for(let i=0;i<4;i++)gritazo(t,K.no+.9+i*.62,['¡TUT!','¡TUUUT!','¡YA PO!','¡TUUUUT!'][i],i%2,{x:[330,400,330,430][i],y:[820,1240,760,1270][i],d:.55,col:'#ffffff'});const k=v(K.no+1.25,99);if(k>0){tag('MÁNDASELO AL MÁS PORFIADO',540,1600,64,k,INK,'#ffd21f')}}};
 const SC=TL.scenes.map(()=>D);const KW={petroleo:'#ffb84d',humo:'#c9b8ff',mentira:'#ff7a6a',pensar:'#8fe3ff',nadie:'#ffd21f'};const SIN_SUB=[[4,norm(TL.words.find(q=>q.s==4).w)]];
