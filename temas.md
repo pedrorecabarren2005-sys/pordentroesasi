@@ -1,4 +1,10 @@
 # Temas
+## Primeros en la fila (30 dic: parecidos a check, escáner, ruidos y RETRO, lo más compartido y guardado). Verificar cada dato
+- [ ] Las luces del tablero: 3 rojas que son "para ahora" y 3 amarillas que alcanzas a llevar al taller (lista para guardar)
+- [ ] ¿Qué gotea debajo de tu auto? El color te lo dice (lista para guardar)
+- [ ] El humo del escape: blanco, azul o negro (lista para guardar)
+- [ ] Al que borra el código del check y dice "quedó listo" (mándaselo)
+- [ ] Humor de oficio en 3D, 20 a 27 s: el RODILLO compactador, la PLUMA de la grúa, el CARGADOR frontal (etiqueta al operador)
 ## Prioridad (fórmulas que pasan el millón, estudio del 29 dic)
 Tuyo + síntoma + "no todavía":
 - [ ] Si tu refri hace ruido en la noche, no llames al técnico todavía

@@ -1,10 +1,14 @@
 """python3 motor/ayuda/mide.py resultado_metricool.json
-Lee la respuesta de Metricool (getAnalyticsDataByMetrics con IGRE02,03,23,11,10,07,12,21,24,27,28,30,29), guarda resultados.json y dice qué repetir.
+Lee la respuesta de Metricool (getAnalyticsDataByMetrics con IGRE02,03,23,11,10,07,12,21,24,27,28,30,29), o la de vidIQ (vidiq_instagram_my_post_analytics, limit 50), guarda resultados.json y dice qué repetir.
 Solo juzga videos con 24 horas o más y 300 personas o más. Nota 100 = lo normal de la cuenta."""
 import json,sys,glob,os,re,statistics as st
 from datetime import datetime,timedelta,timezone
 R='resultados.json';H=json.load(open(R)) if os.path.exists(R) else {}
-D=json.load(open(sys.argv[1]));C=D['headers'][0]['columns'];ahora=datetime.now(timezone.utc)
+D=json.load(open(sys.argv[1]))
+if 'reels' in D: # respuesta de vidIQ (vidiq_instagram_my_post_analytics): no trae personas, se usan las vistas
+    K=['IGRE02','IGRE03','IGRE23','IGRE11','IGRE10','IGRE07','IGRE12','IGRE21','IGRE24','IGRE30']
+    D={'headers':[{'columns':K}],'rows':[[re.sub(r'\D','',r['postedAt'][:19]),r['captionPreview'],r['views'],r.get('reach') or r['views'],r['likes'],r['comments'],r['saves'],r['shares'],(r['avgWatchTimeMs'] or 0)/1000,r['skipRate']] for r in D['reels']]}
+C=D['headers'][0]['columns'];ahora=datetime.now(timezone.utc)
 lim=lambda s:re.sub(r'\W+',' ',(s or '').lower()).strip()[:32]
 V={}
 for g in glob.glob('videos/[0-9]*/guion.json'):
@@ -35,4 +39,7 @@ for c in('tipo','tema'):
     g={}
     for s,n,v in L:g.setdefault(v[c],[]).append(s)
     print(c.upper(),' | '.join(f'{k}: {st.mean(x):.0f} ({len(x)})' for k,x in sorted(g.items(),key=lambda z:-st.mean(z[1]))))
+T=sorted(((nota(v),n,v) for n,v in H.items() if v['horas']<24 and (v['personas'] or 0)>=300),key=lambda z:-z[0])
+if T:print('--- Pista, con menos de 24 h:')
+for s,n,v in T:print(f"{s:4.0f} {n:26.26} {v['tipo']:9} {v['horas']} h vistas {v['vistas']:.0f} comp {v['comp']:.0f} guard {v['guard']:.0f} prom {v['prom']:.0f}s de {v['dura'] or 0:.0f} salta {v['salta']}")
 print('Con menos de 3 videos por grupo la nota es una pista, no una conclusión.')
