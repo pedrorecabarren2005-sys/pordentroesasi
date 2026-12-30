@@ -1,7 +1,7 @@
 {
  "014-agua": {
   "fecha": "2026-12-29T12:22",
-  "horas": 16,
+  "horas": 19,
   "tipo": "mito",
   "tema": "mecanica",
   "vistas": 1829.0,
@@ -16,7 +16,7 @@
  },
  "007-turbo": {
   "fecha": "2026-12-29T12:09",
-  "horas": 16,
+  "horas": 19,
   "tipo": "invento",
   "tema": "mecanica",
   "vistas": 1431.0,
@@ -31,7 +31,7 @@
  },
  "013-martillo": {
   "fecha": "2026-12-29T12:08",
-  "horas": 16,
+  "horas": 19,
   "tipo": "invento",
   "tema": "maquinaria",
   "vistas": 1462.0,
@@ -46,7 +46,7 @@
  },
  "020-retro": {
   "fecha": "2026-12-29T12:07",
-  "horas": 16,
+  "horas": 19,
   "tipo": "humor",
   "tema": "maquinaria",
   "vistas": 1807.0,
@@ -61,7 +61,7 @@
  },
  "012-diferencial": {
   "fecha": "2026-12-29T04:53",
-  "horas": 24,
+  "horas": 26,
   "tipo": "invento",
   "tema": "mecanica",
   "vistas": 1477.0,
@@ -76,7 +76,7 @@
  },
  "011-escaner": {
   "fecha": "2026-12-29T04:52",
-  "horas": 24,
+  "horas": 26,
   "tipo": "mito",
   "tema": "mecanica",
   "vistas": 1681.0,
@@ -91,7 +91,7 @@
  },
  "010-check": {
   "fecha": "2026-12-29T04:43",
-  "horas": 24,
+  "horas": 27,
   "tipo": "falla",
   "tema": "mecanica",
   "vistas": 1648.0,
@@ -106,7 +106,7 @@
  },
  "009-frenos": {
   "fecha": "2026-12-29T04:37",
-  "horas": 24,
+  "horas": 27,
   "tipo": "invento",
   "tema": "mecanica",
   "vistas": 1385.0,
@@ -121,7 +121,7 @@
  },
  "008-termostato": {
   "fecha": "2026-12-29T04:20",
-  "horas": 24,
+  "horas": 27,
   "tipo": "invento",
   "tema": "mecanica",
   "vistas": 1591.0,
@@ -136,7 +136,7 @@
  },
  "006-maykol-bm": {
   "fecha": "2026-12-29T02:44",
-  "horas": 26,
+  "horas": 29,
   "tipo": "humor",
   "tema": "mecanica",
   "vistas": 1538.0,
@@ -151,7 +151,7 @@
  },
  "005-caja-automatica": {
   "fecha": "2026-12-29T02:27",
-  "horas": 26,
+  "horas": 29,
   "tipo": "dato",
   "tema": "mecanica",
   "vistas": 2376.0,
@@ -166,7 +166,7 @@
  },
  "004-aire-acondicionado-auto": {
   "fecha": "2026-12-29T01:05",
-  "horas": 27,
+  "horas": 30,
   "tipo": "dato",
   "tema": "mecanica",
   "vistas": 1388.0,
@@ -181,7 +181,7 @@
  },
  "003-refrigerador": {
   "fecha": "2026-12-29T00:49",
-  "horas": 28,
+  "horas": 30,
   "tipo": "dato",
   "tema": "casa",
   "vistas": 971.0,
@@ -196,7 +196,7 @@
  },
  "002-presion-de-aceite": {
   "fecha": "2026-12-29T00:14",
-  "horas": 28,
+  "horas": 31,
   "tipo": "falla",
   "tema": "mecanica",
   "vistas": 1341.0,
@@ -211,7 +211,7 @@
  },
  "001-excavadora": {
   "fecha": "2026-12-29T00:07",
-  "horas": 28,
+  "horas": 31,
   "tipo": "dato",
   "tema": "maquinaria",
   "vistas": 1640.0,

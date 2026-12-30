@@ -17,11 +17,16 @@ for g in glob.glob('videos/[0-9]*/guion.json'):
         if q.get(k):V[lim(q[k])]=n
 V.setdefault(lim('¿Sabías que una excavadora levanta toneladas usando solo aceite?'),'001-excavadora')
 CAT=json.load(open('categorias.json'));N=lambda x:float(x) if x not in(None,'','None') else None
+VIEJOS=[]
 for r in D['rows']:
     q=dict(zip(C,r));t=datetime.strptime(q['IGRE02'],'%Y%m%d%H%M%S').replace(tzinfo=timezone.utc);n=V.get(lim(q['IGRE03'])) or lim(q['IGRE03'])
     a=json.load(open(f'videos/{n}/tiempos.json'))['total'] if os.path.exists(f'videos/{n}/tiempos.json') else None
+    v0=H.get(n)
+    if v0 and (v0['vistas'] or 0)>(N(q['IGRE23']) or 0): # números viejos: las vistas nunca bajan, se queda lo ya guardado
+        v0['horas']=round((ahora-t)/timedelta(hours=1));VIEJOS.append(n);continue
     H[n]={'fecha':t.isoformat()[:16],'horas':round((ahora-t)/timedelta(hours=1)),'tipo':CAT.get(n,['?','?'])[0],'tema':CAT.get(n,['?','?'])[1],'vistas':N(q['IGRE23']),'personas':N(q['IGRE11']),'likes':N(q['IGRE10']),'coment':N(q['IGRE07']),'guard':N(q['IGRE12']),'comp':N(q['IGRE21']),'prom':N(q['IGRE24']),'dura':a,'salta':N(q.get('IGRE30'))}
 json.dump(H,open(R,'w'),ensure_ascii=False,indent=1)
+if VIEJOS:print(f'Ojo: {len(VIEJOS)} reels llegaron con números viejos (Metricool congelado); se guardó lo anterior.')
 J={n:v for n,v in H.items() if v['horas']>=24 and (v['personas'] or 0)>=300}
 print(f'{len(H)} guardados, {len(J)} con datos para juzgar')
 if len(J)<5:print('Faltan datos (mínimo 5 videos de 24 h): no cambies de rumbo todavía, sigue variando temas.')

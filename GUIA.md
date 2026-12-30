@@ -150,16 +150,14 @@ Reglas: el objeto o animal tiene cara y reacciona (mucha risa está en la reacci
 ## Sonidos reales (29 dic 2026)
 25 sonidos CC0 en motor/efectos/reales, se usan igual que los otros en guion.json: `["portazo",escena,"palabra",n (cuál vez que sale la palabra, 0),duración,volumen,atraso en segundos]`. El golpe cae justo en la palabra. Efectos unos 6 dB bajo la voz, música 18 a 20 dB bajo la voz, un sonido principal a la vez, y uno que sube antes de cada revelación. Pedro todavía no los escucha: ajustar cuando opine.
 
-## Cámara viva, medidor y motor de 4 cilindros (29 dic 2026)
+## Cámara viva y medidor (29 dic 2026)
 - `window.VIVO2D=1` en escenas.js: la cámara 2D respira, se acerca, y se sacude en los golpes. Más estela en lo rápido. Usarlo en todos los 2D nuevos.
 - `medidor(t,'AGARRE',[[0,10],[2.4,45]],{mal:'bajo'})`: reloj que muestra qué tan bien funciona cada solución. Muy bueno para la receta del palo.
 - `tag()` se achica solo para no salirse.
-- `M4=Motor4(E); M4.gira(ang)`: motor de 4 cilindros armado desde cero, orden 1-3-4-2, árbol de levas a mitad de vueltas. Usar para sincronización, válvulas, compresión y bujías.
 
 ## Bocas que hablan y estela en 3D (29 dic 2026)
 - `habla(t)` devuelve de 0 a 1 el volumen de la voz en ese momento (lo saca solo de voz.wav). Ej.: `ca.pon({boca:.7*habla(t),ojos:1+.15*habla(t)})`.
 - `window.ESTELA3D=[[1,1.35],[5.6,7.1]]` en escenas.js: estela solo en esos tramos rápidos. Dibuja 7 veces, así que solo tramos cortos.
-- `L=Limpia(E); L.gira(ang)`: limpiaparabrisas completo (tornillo sin fin, corona, manivela, varillas), barrido de 101 grados.
 - Guiones listos para hacer en la carpeta guiones/.
 
 ## Qué separa 5 mil de 5 millones en el mismo canal (4 cuentas, ~115 reels mirados, 29 dic 2026)
@@ -176,7 +174,12 @@ Reglas: el objeto o animal tiene cara y reacciona (mucha risa está en la reacci
 - Primeros 3 s: la situación. 3 a 6 s: el consejo sensato. 7 a 20 s: la máquina. Final de 2 s.
 - Es la fórmula con más alcance de todo lo estudiado y calza con lo que sabemos hacer: mecánica exacta.
 
-## Piezas y fondos nuevos (29 dic 2026), se cargan con /*piezas*/
+## Piezas 3D y fondos: lista completa. Se cargan con /*piezas*/
+- **`RX=RayosX(E,grupo,{eje:'y'}); RX.pon(k)`** (k de 0 a 1): un barrido de luz deja la carcasa de vidrio y se ve la máquina trabajando adentro. Sirve para cualquier máquina o auto. En `grupo` va solo la carcasa, nunca lo de adentro. Moverlo antes de `pon`. Durar 0,8 a 1 s, con sonido `subida`.
+- **`LV=Lavadora(E)`** carga frontal entera: `LV.pon({t,ang,centri,desb,agua,calor,puerta,giroC,patas})`, `LV.rx.pon(k)`, `LV.corte(true)` (mirarla desde +X). La ropa sube y cae al lavar, y se pega a la pared al centrifugar; con `desb:1` se junta a un lado y la cuba baila con sus resortes, amortiguadores y mangueras. Al pasar de lavar a centrifugar, dar `giroC` para que la ropa no salte. Lista para "si tu lavadora camina sola". Ejemplo: videos/_ejemplos/lavadora.js.
+- `M4=Motor4(E); M4.gira(ang)`: motor de 4 cilindros armado desde cero, orden 1-3-4-2, árbol de levas a mitad de vueltas. Usar para sincronización, válvulas, compresión y bujías.
+- `L=Limpia(E); L.gira(ang)`: limpiaparabrisas completo (tornillo sin fin, corona, manivela, varillas), barrido de 101 grados.
+- Pieza nueva `Wankel(E)` (motor/piezas/wankel.js): rotor, caja y cámaras con la fórmula real (epitrocoide); `W.fase(i)` dice en qué tiempo va cada cámara. Ejemplo: 047.
 - `F=Freno(E); F.pon({ang,pisa,calor,gasto,fluye})` disco, mordaza cortada, pistón, pastillas que se gastan, lengüeta.
 - `D=Diferencial(E); D.pon({car,dif})` dif = cuánto se adelanta una rueda. El promedio siempre es la corona.
 - `B=BombaPozo(E); B.pon({ang,agua,sale,t})` pozo cortado con capas de tierra, 4 etapas, gotas que suben.
@@ -250,6 +253,15 @@ Qué hacer en cada video nuevo:
 - El mismo objeto acompaña todo el video y vuelve al final.
 - El sujeto ocupa del 35 al 60 % del ancho, centrado, y nada importante bajo y=1500.
 
+## Método de los que explican máquinas en 3D (leído el 30 dic 2026, no visto cuadro a cuadro)
+- Zack D Films, "How Stitches Work" (253 M en 31 s, cifra que da el análisis): la aguja ya está en la piel en el primer cuadro y el video termina apenas responde la pregunta. Nada de despedida larga. Es la lectura de un analista, no una medición.
+- Jared Owen: primero anima y después calza la voz; muestra la animación gris a la familia antes de dibujar en serio.
+- Lucas Beissel (arma por dentro, estilo Matt Rittman): cada pieza tiene un número que la pasa de normal a resaltada o transparente. De ahí salió `RayosX`.
+- scroll.engineer: empieza con una pregunta concreta y el dibujo responde justo esa pregunta, no adorna.
+- Vista desarmada: mover por grupos, en una sola dirección, 4 a 10 s. Gareth Fowler: pocos cuadros clave, solo gira el cigüeñal y lo demás se calcula.
+- El largo por sí solo casi no cambia las vistas (176 mil TikToks de más de mil me gusta, datos de Revid, que vende una herramienta).
+Fuentes: danielrusnok.substack.com/p/how-a-faceless-channel-engineered, blendernation.com/2018/11/19/meet-the-artist-jared-owen, 80.lv (KelTec PLR-16 y Mechanical Animation), alici.ai/formulas/creators/scroll-engineer, xo3d.co.uk, revid.ai/blog/the-anatomy-of-a-viral-short-2026.
+
 ## Aprender solo: medir y repetir lo que pega (Pedro, 29 dic 2026)
 Pedro: "la idea es que tú mismo te des cuenta que pega y que no y con eso hacer más vídeos de lo mismo".
 1. Cada noche, pedir a Metricool (blogId 9379034) los campos IGRE02,03,23,11,10,07,12,21,24,27,28,30,29 de los últimos 30 días, con resultado a archivo, y correr `python3 motor/ayuda/mide.py archivo.json`. Guarda resultados.json y muestra el ranking. Los reels salen ahí aunque se publiquen por vidIQ.
@@ -261,6 +273,7 @@ Pedro: "la idea es que tú mismo te des cuenta que pega y que no y con eso hacer
 7. Anotar aquí abajo, en una línea con fecha, qué se aprendió y qué se cambió.
 
 ### Bitácora
+- 30 dic 2026 (investigación): Metricool volvió a mandar números viejos (14-agua con 4 vistas en vez de 1.829) y pisaba los buenos. `mide.py` ahora se queda con lo guardado y avisa. El punto débil sigue siendo compartir y comentar, no el inicio.
 - 29 dic 2026: primera pista, con videos de 7 a 14 horas, todavía sin 24 h: van arriba check engine (12 compartidos), escáner (18 guardados) y excavadora. Son "¿qué le pasa a mi auto?" y "te mintieron". Abajo, diferencial, Maykol BM y frenos.
 - 29 dic 2026 (tarde): la amplitud del tema manda (algo que todos usan). Empezar con una persona o cosa haciendo mal el trabajo de la pieza. Los chistosos parten con dato real y escalan cada 2 s.
 - 30 dic 2026 (madrugada, 24 reels, 11 con 24 h, números de vidIQ): **casi todos caen entre 1.300 y 1.800 vistas, así que todavía no hay ninguno despegado y las vistas no distinguen**; lo que separa es compartir y guardar. Arriba: check (12 compartidos), la RETRO (13 compartidos con 16 h y solo 27 s: nombra a un oficio y dice "etiqueta al operador") y escáner (18 guardados); los 6 ruidos lleva 16 guardados. Abajo: inventos largos (diferencial, frenos, embrague) y Consejos (0 compartidos). Cambio: el "más de lo que pega" será falla del auto en lista guardable de 35 a 45 s, y el chistoso irá dedicado a un oficio o persona con nombre. Descansan los inventos de más de 70 s.
@@ -351,7 +364,6 @@ Y de maurii_mon_: contador que baja con cada desgracia ("ALFOMBRA: -1", "GUANTER
 - Para nosotros: dichos chilenos de autos al pie de la letra, objetos de casa chilena, y "¿quién tiene la culpa?" con la regla real de tránsito al final.
 - controlmalo (60 mil me gusta, 1.700 enviados): la vida contada como **videojuego**: "MISIÓN: HELADO", "¡OBTIENES… CALDO!", menú de pausa donde alguien apagó el sonido y por eso no suena la fanfarria (chiste que vuelve en el último segundo, sobre negro). Formato para usar con autos: "MISIÓN: encontrar la llave del 10", "¡OBTIENES… UNA DEL 11!".
 - Ojo con "¿quién tiene la culpa?": en autosaldescubierto casi todos hacen 2 a 5 mil vistas y uno solo explotó (52 mil me gusta, 2.300 comentarios). Piso bajo, techo alto. Los cuentos de moraoepico y quepasaen3d nunca bajan de 12 mil. **Prioridad: 2 cuentos por cada quiz de tránsito.**
-- Pieza nueva `Wankel(E)` (motor/piezas/wankel.js): rotor, caja y cámaras con la fórmula real (epitrocoide); `W.fase(i)` dice en qué tiempo va cada cámara. Ejemplo: 047.
 - Revisar que ningún grito o etiqueta dure más que su plano (el "¡CLAC!" de 043 se colaba al plano siguiente).
 - **Nombre correcto de la herramienta:** lo que se mete en la chicharra es un DADO, no una llave. En 046 decía "la llave del 10" y se veía un dado: los mecánicos lo corrigen en los comentarios. Antes de poner un nombre en pantalla, mirar qué se está dibujando.
 - **Rayas del piso con sentido:** la línea de "ceda" va solo en la pista que ENTRA a la rotonda. Revisar cada raya, flecha y letrero con la pregunta "¿a quién le habla?".

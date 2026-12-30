@@ -8,6 +8,7 @@ La tarea diaria de investigación (3 horas) lee esto primero, hace lo de "Pendie
 - 29 dic 2026: bocas que se mueven con la voz, estela en 3D, limpiaparabrisas modelado y funcionando, dos guiones en guiones/.
 
 - 29 dic 2026: freno, diferencial, bomba de pozo, grúa con electroimán, casas, vecino, autos de colores, cielo de día/tarde/noche, taller, teatro; 16 sonidos de dibujo animado propios; se sacó el grano; estudiadas 5 cuentas (unos 140 reels) y 9 reels cuadro a cuadro.
+- 30 dic 2026 (3D, pieza de la semana): `Lavadora(E)` modelada desde cero con todo conectado, y `RayosX` para cualquier carcasa (motor/piezas). `mide.py` ya no pierde datos cuando Metricool manda números viejos. Mecánica confirmada en ifixit.com (guía 207464), searspartsdirect.com y un estudio en link.springer.com (s42417-024-01288-1): 3 contrapesos, 2 resortes, 2 a 4 amortiguadores según modelo, polea y correa atrás. Lo que NO encontré confirmado y es criterio mío: polea 1:10, 3 paletas y resistencia abajo. No decirlo en un video sin verificar. Tornillos de transporte: 4 atrás, dejarlos puestos hace que salte.
 - Videos de práctica terminados y programados: 032 tostadora (31 dic 13:20), 033 vecino (1 ene 13:20), 034 limpiaparabrisas (1 ene 19:00), 035 intermitente (2 ene 13:20). La tarea diaria debe descontarlos de los 3 del día.
 
 - 29 dic 2026 (tarde, 3 h más): encontradas cuentas NUEVAS con 3D igual al nuestro que pasan de 25 mil a 3 millones por video (moraoepico, quepasaen3d, animado.y.decidido). La diferencia es la historia: cuento en segunda persona, personajes que hablan, vuelta de tuerca. Receta en GUIA.md.
@@ -41,10 +42,13 @@ Quedan unos 14.900 créditos de ElevenLabs hasta el 28 de enero: como máximo 50
 
 ## Pendiente
 1. (medido, no insistir) Velocidad del 3D: 0,9 a 1 s por cuadro. El acabado final se lleva dos tercios; las mallas casi nada. SS 1,1 en vez de 1,35 ahorra solo 13 % y empeora las líneas; sin sombra 8 %; sin desenfoque 12 %. La única forma de ir más rápido es dibujar menos segundos y no poner dos videos a la vez. `motor/ayuda/perfil3d.py` mide.
-2. Modelar: turbo cortado, refrigerador cortado, calefont, lavadora por dentro.
-3. Bajar explosiones y humo dibujados (cgheven.com: 118 gratis CC0 sin cuenta, pero casi nada de humo ni explosión de dibujo).
-4. Pack de MorphonautAudio en itch.io: cuesta 2 dólares, descartado; ya hay propios.
-5. Seguir qué publican: fisicaescondida (chistoso con dato), beltrix.ai (inventos), todoyaentendi, animadosiaco, camiloclip_, explicado3d (portugués).
+2. **Mañana (2D):** personajes 2D que actúen: ojos grandes, anticipación, aplastar y estirar, y arrastre de pelo y ropa, para que los cuentos se compartan más.
+3. (3D siguiente) RayosX sobre el auto entero, para mostrar dónde va cada pieza.
+4. Sombra y brillo de contacto donde la ropa toca el agua de la Lavadora; hoy el agua es una placa simple.
+5. Modelar: calefont, refrigerador cortado, turbo cortado.
+6. Bajar explosiones y humo dibujados (cgheven.com: 118 gratis CC0 sin cuenta, pero casi nada de humo ni explosión de dibujo).
+7. Pack de MorphonautAudio en itch.io: cuesta 2 dólares, descartado; ya hay propios.
+8. Seguir qué publican: fisicaescondida (chistoso con dato), beltrix.ai (inventos), todoyaentendi, animadosiaco, camiloclip_, explicado3d (portugués).
 
 ## Descartado
 - Descargar modelos con cuenta o pago. vidIQ para mirar videos: sin créditos hasta el 29 ene 2027.
