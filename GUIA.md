@@ -1,3 +1,9 @@
+# ALTO: chistosos en pausa (30 dic 14:26, orden de prioridad máxima)
+Pedro encontró FOMES horquilla, amigo y burrodózer: "más que nada la idea". Hasta que él elija una idea nueva:
+- NO crear ni programar chistosos (ni juegos de palabras animal+máquina, ni monos parados conversando). No usar 049 ni 050 ni volver a programar 036, 037, 041, 042, 044, 048.
+- Si faltan videos en un día, hacer solo explicativos cortos de mecánica (son los más guardados: escáner, check, ruidos), o dejar el hueco.
+- Un chistoso nuevo tiene que dar risa sin sonido: una situación que todos conocen, llevada al extremo, con algo físico que empeora y un remate que no se ve venir.
+
 # Cómo se hace un video de @pordentroesasi
 
 Canal en español latino (Chile) que explica cómo funcionan las cosas por dentro. Videos verticales 1080x1920, 45 a 60 segundos, animación 2D original.

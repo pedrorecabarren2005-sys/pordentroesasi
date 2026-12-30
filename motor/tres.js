@@ -45,7 +45,7 @@ float borde(vec2 p,float gg){vec4 a=texture2D(i,p);float za=z(p),e=0.;
  return clamp(e/2.6,0.,1.);}
 void main(){vec2 h=px*.5;float zc=z(u),le=campo*smoothstep(foco*1.25,foco*2.6,zc);
  vec3 col=(texture2D(c,u+h*vec2(-1,-1)).rgb+texture2D(c,u+h*vec2(1,-1)).rgb+texture2D(c,u+h*vec2(-1,1)).rgb+texture2D(c,u+h*vec2(1,1)).rgb)*.25;
- float gg=g*mix(1.,.62,le);float e=(borde(u+h*vec2(-1,-1),gg)+borde(u+h*vec2(1,1),gg)+borde(u+h*vec2(1,-1),gg)+borde(u+h*vec2(-1,1),gg))*.25;
+ float gg=g*mix(1.,.62,le)*clamp(foco*.95/zc,.85,1.55);float e=(borde(u+h*vec2(-1,-1),gg)+borde(u+h*vec2(1,1),gg)+borde(u+h*vec2(1,-1),gg)+borde(u+h*vec2(-1,1),gg))*.25;
  if(HQ>.5){
   if(le>.02){vec3 q=col;float s=1.;for(int k=0;k<18;k++){float a=float(k)*2.39996;vec2 o=u+vec2(cos(a),sin(a))*px*sqrt((float(k)+.5)/18.)*13.*le;if(z(o)>foco*1.3){q+=texture2D(c,o).rgb;s+=1.;}}col=q/s;e*=1.-.72*le;}
   float o=0.;for(int x=0;x<4;x++)for(int y=0;y<4;y++)o+=texture2D(oc,u+(vec2(x,y)-1.5)*p2).r;o/=16.;
@@ -53,7 +53,7 @@ void main(){vec2 h=px*.5;float zc=z(u),le=campo*smoothstep(foco*1.25,foco*2.6,zc
    if(fract(a.w)>.15){vec3 hv=normalize(luz+vec3(0.,0.,1.));float s=dot(n,hv);col=mix(col,vec3(1.),smoothstep(.965,.975,s)*.8);col+=.14*smoothstep(.86,.88,s);}}
  }
  col=mix(col,ink,e);
- if(HQ>.5){col+=texture2D(bm,u).rgb*res;float l=dot(col,vec3(.3,.59,.11));col=mix(vec3(l),col,1.1);vec2 v=u-.5;col*=1.-dot(v,v)*.42;}
+ if(HQ>.5){col+=texture2D(bm,u).rgb*res;float l=dot(col,vec3(.3,.59,.11));col=mix(vec3(l),col,1.16);float so=1.-smoothstep(.0,.42,l),lu=smoothstep(.35,1.,l);col+=so*vec3(-.004,-.006,.028);col*=mix(vec3(1.),vec3(1.035,1.005,.955),lu);col=mix(col,vec3(.62,.80,.95),.16*smoothstep(foco*2.2,foco*7.,zc)*step(.5,texture2D(i,u).w)*step(.35,l));vec2 v=u-.5;col*=1.-dot(v,v)*.26;}
  gl_FragColor=vec4(col,1.);
  #include <colorspace_fragment>
 }`,depthTest:false,depthWrite:false});

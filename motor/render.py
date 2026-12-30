@@ -23,12 +23,29 @@ def pagina(p):
     g.add_script_tag(content=open(M+'/base.js').read()+(open(M+'/kit2d.js').read() if json.load(open(C+'/guion.json')).get('kit') else '')+open(C+'/escenas.js').read()+open(M+'/cierre.js').read())
     if E:sys.exit('ERROR en escenas.js: '+E[0])
     g.evaluate('init()');return g
-def tramo(a,b,o):
+G0=json.load(open(C+'/guion.json')).get('gancho')
+def tramo(a,b,o,G=None):
     with sync_playwright() as p:
         g=pagina(p);f=subprocess.Popen(['ffmpeg','-v','error','-y','-f','image2pipe','-framerate','30','-c:v','mjpeg','-i','-','-vf','scale=out_range=tv:out_color_matrix=bt709,format=yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-c:v','libx264','-crf','20','-preset','medium',o],stdin=subprocess.PIPE)
-        for n in range(a,b):f.stdin.write(base64.b64decode(g.evaluate('t=>shot(t)',n/30)))
+        for n in range(a,b):f.stdin.write(base64.b64decode(g.evaluate('([u,G])=>shotG(u,G)',[n/30,G]) if G else g.evaluate('t=>shot(t)',n/30)))
         f.stdin.close();assert f.wait()==0
-if len(sys.argv)>2 and sys.argv[2]=='cuadros':
+def sonido_gancho():
+    # silencio+efectos del gancho pegados antes de la mezcla: son=[[archivo,segundo,volumen],...]
+    import soundfile as sf,numpy as np
+    m,sr=sf.read(C+'/mezcla.wav');m=m if m.ndim==1 else m.mean(1);n=int(round(G0['d']*30))*sr//30;x=np.zeros(n+len(m))
+    for a,t,v in G0.get('son',[]):
+        f=[q for q in sorted(os.listdir(M+'/efectos/reales')) if q.split('.')[0]==a][0];e,r=sf.read(M+'/efectos/reales/'+f);e=e if e.ndim==1 else e.mean(1)
+        if r!=sr:
+            from scipy.signal import resample_poly;e=resample_poly(e,sr,r)
+        e=e/(np.abs(e).max()+1e-9)*v;i=int(t*sr);e=e[:n-i+int(.35*sr)];e[-2000:]*=np.linspace(1,0,2000);x[i:i+len(e)]+=e
+    x[n:]+=m;sf.write(C+'/mezcla_g.wav',np.clip(x,-1,1),sr)
+if len(sys.argv)>2 and sys.argv[2]=='gancho':
+    with sync_playwright() as p:
+        g=pagina(p);os.makedirs('/tmp/gan',exist_ok=True);n=os.path.basename(C)[:3]
+        for i,u in enumerate([0,.35,.75,G0['d']-.18]):open(f'/tmp/gan/{n}_{i}.jpg','wb').write(base64.b64decode(g.evaluate('([u,G])=>shotG(u,G)',[u,G0])))
+    subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-i',f'/tmp/gan/{n}_%d.jpg','-vf','scale=300:-1,tile=4x1','-frames:v','1',f'/tmp/gan/h_{n}.jpg'],check=True)
+elif len(sys.argv)>2 and sys.argv[2]=='tramog':tramo(0,int(round(G0['d']*30)),sys.argv[3],G0)
+elif len(sys.argv)>2 and sys.argv[2]=='cuadros':
     shutil.rmtree('/tmp/cuadros',ignore_errors=True);os.makedirs('/tmp/cuadros')
     with sync_playwright() as p:
         g=pagina(p)
@@ -39,9 +56,11 @@ else:
     N=int(json.load(open(C+'/tiempos.json'))['total']*30);k=max(2,os.cpu_count() or 2);k=min(k,4);T='/tmp/tramos-'+os.path.basename(C);shutil.rmtree(T,ignore_errors=True);os.makedirs(T);L=[N*i//k for i in range(k+1)]
     P=[subprocess.Popen([sys.executable,__file__,C,'tramo',str(L[i]),str(L[i+1]),f'{T}/{i}.mp4']) for i in range(k)]
     if any([q.wait() for q in P]):sys.exit('falló un tramo')
-    open(T+'/l.txt','w').write(''.join(f'file {i}.mp4\n' for i in range(k)))
+    AU=C+'/mezcla.wav'
+    if G0:subprocess.run([sys.executable,__file__,C,'tramog',T+'/g.mp4'],check=True);sonido_gancho();AU=C+'/mezcla_g.wav';N+=int(round(G0['d']*30))
+    open(T+'/l.txt','w').write(('file g.mp4\n' if G0 else '')+''.join(f'file {i}.mp4\n' for i in range(k)))
     subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-f','concat','-i',T+'/l.txt','-c','copy',T+'/v.mp4'],check=True)
     # GitHub no acepta más de 100 MB
     TAM=['-c:v','copy'] if os.path.getsize(T+'/v.mp4')<88e6 else ['-c:v','libx264','-preset','veryfast','-b:v',f'{min(8000,int(78e6*8/(N/30)/1000))}k','-maxrate','12M','-bufsize','16M','-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709']
-    subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-i',T+'/v.mp4','-i',C+'/mezcla.wav','-map','0:v','-map','1:a',*TAM,'-af','loudnorm=I=-14:TP=-1.5:LRA=9','-ar','48000','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',C+'/video.mp4'],check=True)
+    subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-i',T+'/v.mp4','-i',AU,'-map','0:v','-map','1:a',*TAM,'-af','loudnorm=I=-14:TP=-1.5:LRA=9','-ar','48000','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',C+'/video.mp4'],check=True)
     print(C+'/video.mp4',os.path.getsize(C+'/video.mp4')//1000000,'MB')
