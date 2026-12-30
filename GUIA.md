@@ -356,3 +356,11 @@ Y de maurii_mon_: contador que baja con cada desgracia ("ALFOMBRA: -1", "GUANTER
 - **Nombre correcto de la herramienta:** lo que se mete en la chicharra es un DADO, no una llave. En 046 decía "la llave del 10" y se veía un dado: los mecánicos lo corrigen en los comentarios. Antes de poner un nombre en pantalla, mirar qué se está dibujando.
 - **Rayas del piso con sentido:** la línea de "ceda" va solo en la pista que ENTRA a la rotonda. Revisar cada raya, flecha y letrero con la pregunta "¿a quién le habla?".
 - **Largo (medido el 29 dic, 11 videos de 17 a 22 h):** la gente mira en promedio de 30 a 46 s (002 presión: 17 s), dure 52 u 111 s el video. Lo que va después del segundo 45 casi nadie lo ve. Apuntar a 30–45 s (cuento hasta 55), el mejor chiste antes del segundo 30 y el "mándaselo" antes del 40. Volver a medir con 24 h.
+
+## Receta "animal que se traga una máquina" (30 dic, reel que mandó Pedro: animales.averiados)
+- Cuenta con SOLO 5 videos y 1.441 seguidores: perro salchicha que se vuelve tren = 583 mil vistas, 67 mil me gusta y **43 mil enviados (7 de cada 100)**. Es lo más compartido que hemos visto. Los otros: ballena 213 mil, tortuga 83 mil, jirafa 58 mil, vaca 19 mil (en horas).
+- Dura 20 a 22 s: (1) pregunta absurda, 3 s; (2) remate con un chiste de una frase; (3) un dato REAL con otro chiste; (4) "pero si se traga cinco X… se convierte en un…"; (5) grito con el juego de palabras (PERROCARRIL); (6) la segunda mitad casi SIN VOZ: solo ruidos escritos gigantes, la boca encima de la cámara, choque; (7) en el choque vuelve algo del principio (la aspiradora que le daba miedo).
+- Un solo personaje muy querible: ojos grandes, lengua, cejas; un plano cada 1 a 2 s; colores planos y fondo simple.
+- Lo que lo hace compartir es la PALABRA inventada. Primero la palabra, después el video.
+- Nosotros: 048 BURRODÓZER. El dato real (el burro no es porfiado, se para a pensar) es también el remate. Antes de elegir animal, mirar que ellos no lo hayan hecho (la vaca de ellos ya es moto).
+- Piezas nuevas en motor/piezas/burro.js: Burro (actúa entero: orejas, lengua, dientes, espirales), Burrodozer, Pollito y Humo. Sonidos nuevos: rebuzno, pio.

@@ -1,0 +1,3 @@
+- El burro no es porfiado: cuando algo lo asusta se queda quieto y evalúa. The Donkey Sanctuary: https://thedonkeysanctuary.org.uk/all-about-donkeys/behaviour/characteristics/not-stubborn y https://thedonkeysanctuary.org.uk/all-about-donkeys/behaviour/characteristics
+- Lo demás es cuento (nunca darle combustible a un animal).
+- Método aprendido de animales.averiados (perro salchicha). Idea, dibujo, guion y remate propios.

@@ -60,6 +60,17 @@ def rayon(d):
 def cabra(d=.9):
     t=T(d);f=np.cumsum(430+40*np.sin(np.pi*t/d)-90*(t/d)**2+22*np.sign(np.sin(2*np.pi*13*t)))/SR;x=sum(np.sin(2*np.pi*f*h)*a for h,a in((1,.6),(2,1),(3,.8),(4,.5),(5,.35),(7,.2)))
     return bp(np.tanh(x),350,3600)*(.55+.45*np.sin(2*np.pi*13*t))*np.minimum(1,np.minimum(t/.05,(d-t)/.18))
+def rebuzno(d=1.4):
+    # burro: aspira agudo (iii) y bota grave (aaa), con raspado de garganta
+    z=[]
+    n=max(1,round(d/.7))
+    for i in range(n):
+        for f0,f1,L,g,a,b in((620,760,.24,.6,700,4200),(330,240,.42,1.,250,2600)):
+            t=T(L);u=t/L;f=f0+(f1-f0)*u;p=2*np.pi*np.cumsum(f)/SR;x=np.tanh(1.8*sum(np.sin(p*h)/h**.6 for h in range(1,8)))*(.62+.38*np.sign(np.sin(2*np.pi*(34 if g<1 else 46)*t)))+.35*bp(R.normal(size=len(t)),900,5000)
+            z.append(bp(x,a,b)*g*np.minimum(1,np.minimum(t/.03,(L-t)/.05)))
+    return np.concatenate(z)
+def pio():
+    t=T(.13);return np.sin(2*np.pi*np.cumsum(3100+1500*np.sin(np.pi*t/.13))/SR)*np.sin(np.pi*t/.13)
 def chirrido(d):
     # correa: chillido agudo que va y viene con las vueltas
     t=T(d);f=2700+160*np.sin(2*np.pi*1.7*t)+60*np.sin(2*np.pi*23*t);p=2*np.pi*np.cumsum(f)/SR;return(np.sin(p)+.5*np.sin(2*p)+.25*np.sin(3*p)+bp(R.normal(size=len(t)),2000,6000)*.4)*(.45+.55*np.clip(np.sin(2*np.pi*7*t)*2,0,1))*np.minimum(1,np.minimum(t/.05,(d-t)/.12))
@@ -100,6 +111,8 @@ for q in G.get('sonidos',[]):
     elif k=='rayon':put(rayon(d),t,.2)
     elif k=='pops':put(pops(d),t,.42)
     elif k=='cabra':put(cabra(d if len(q)>4 else .9),t,.4)
+    elif k=='rebuzno':put(rebuzno(d),t,(q[5] if len(q)>5 else 1)*.42)
+    elif k=='pio':put(pio(),t,.4);put(pio(),t+.17,.32)
     elif k=='chirrido':put(chirrido(d),t,.16)
     elif k=='taques':put(repite(d,11,3100,95),t,.62)
     elif k=='biela':put(repite(d,6,170,30,.7),t,.75)

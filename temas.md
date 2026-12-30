@@ -157,3 +157,10 @@ Fechas que sirven en Chile: patente terminada en 9 = enero, 0 = febrero; marzo p
 - [ ] MISIÓN: estacionar en el centro un sábado (vidas = vueltas a la manzana; ¡OBTIENES… UN PARTE!)
 - [ ] MISIÓN: sacar un perno oxidado (¡OBTIENES… MEDIO PERNO!)
 - [ ] MISIÓN: ir a comprar un tornillo a la ferretería (¡OBTIENES… 40 COSAS! y el tornillo no)
+
+## Animal + máquina (receta del 30 dic; primero la palabra)
+- [x] (048) BURRODÓZER
+- [ ] GALLINETA: gallina + camioneta (dato: la gallina deja la cabeza quieta en el aire; remate: el cuerpo salta en los hoyos y la cabeza no)
+- [ ] CARACOLECTIVO: caracol + colectivo (dato: el caracol lleva miles de dientes; remate: "¿me deja en la esquina?" y llega al otro día)
+- [ ] PATOPERADORA / PATOPALA: pato + pala (dato: sus plumas no se mojan)
+- [ ] ZORRORUGA, GALLOTERA (gallo + galletera: despierta a la población a las 5)
