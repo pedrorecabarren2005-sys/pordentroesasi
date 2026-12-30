@@ -376,3 +376,11 @@ Y de maurii_mon_: contador que baja con cada desgracia ("ALFOMBRA: -1", "GUANTER
 - Lo que lo hace compartir es la PALABRA inventada. Primero la palabra, después el video.
 - Nosotros: 048 BURRODÓZER. El dato real (el burro no es porfiado, se para a pensar) es también el remate. Antes de elegir animal, mirar que ellos no lo hayan hecho (la vaca de ellos ya es moto).
 - Piezas nuevas en motor/piezas/burro.js: Burro (actúa entero: orejas, lengua, dientes, espirales), Burrodozer, Pollito y Humo. Sonidos nuevos: rebuzno, pio.
+
+## Trucos de los skills que mandó Pedro (30 dic; video-shotcraft, Vincent Wei, Apache-2.0, y animate, Emil Kowalski, MIT)
+- **Cuadro de impacto (ya en el motor):** `window.IMPACTOS=[[t,x,y]]` en escenas.js. 3 cuadros en negativo congelados con líneas al punto del golpe, y al soltar tiembla. Exactamente 3: con 4 se nota el negativo. Máximo UNO por video, en el golpe más fuerte, y con su ruido en el mismo instante.
+- **Acercar a saltos:** mismo centro, sin transición, 1 → 1,6 → 2,6 veces, con un tic en cada salto. Menos de 1,5 por salto parece error. En 3D se hace con cam.fov, no agrandando la imagen.
+- **Gancho de tráiler:** los 3 momentos más locos del video, 9 cuadros cada uno y bien distintos, 6 cuadros en negro sin sonido, y recién ahí empieza. Probar en un experimento y comparar cuánta gente se queda los primeros 3 segundos.
+- **De a tirones a suave:** mover algo cada 3 cuadros (con pasos grandes, sobre 30 px) y de golpe pasar a fluido: sirve para "motor que no parte… ¡y partió!".
+- **Un solo truco de tiempo por toma** (congelar, saltos o tirones, nunca dos), y después de algo muy rápido dejar el cuadro quieto cerca de 1 segundo.
+- Nada aparece desde tamaño cero: partir de 0,9 con transparencia, salvo los gritos de historieta.

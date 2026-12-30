@@ -22,3 +22,9 @@ window.draw=t=>{c=main;c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;
  c.drawImage(BG.noise,0,0);subs(t)};
 window.shot=(t,q=.93)=>{draw(t);return cv.toDataURL('image/jpeg',q).slice(23)};
 window.init=async()=>{await document.fonts.load('900 60px Montserrat');initBG();BG.luz=mk(W,H,()=>{c.fillStyle=grad(0,0,W,H,'rgba(255,240,200,.75)','rgba(255,255,255,.08)','rgba(20,20,90,.6)');c.fillRect(0,0,W,H)});return true};
+
+// IMPACTOS=[[t,x,y],...] en escenas.js (máximo 1 por video, en el golpe más fuerte): congela 3 cuadros en negativo con líneas al punto (x,y), y al soltar tiembla y alcanza el tiempo real. No corre el audio.
+if(window.IMPACTOS){const _d=window.draw,az=n=>{const x=Math.sin(n*127.1+3)*43758.5;return x-Math.floor(x)};let ic=null;window.draw=t=>{const q=IMPACTOS.find(([a])=>t>=a-.001&&t<a+.5);if(!q)return _d(t);const[a,x=540,y=960]=q,u=t-a,F=Math.round(u*30);
+ if(F>=3){const k=Math.min(1,(u-.1)/.2);_d(a+(t-a)*k*k*(3-2*k));const m=26*Math.exp(-(F-3)/3.2);if(m<.8)return;ic=ic||document.createElement('canvas');ic.width=W;ic.height=H;ic.getContext('2d').drawImage(cv,0,0);main.setTransform(1.03,0,0,1.03,-16+m*(az(F)-.5)*2,-29+m*(az(F+50)-.5)*2);main.drawImage(ic,0,0);main.setTransform(1,0,0,1,0,0);return}
+ _d(a);ic=ic||document.createElement('canvas');ic.width=W;ic.height=H;ic.getContext('2d').drawImage(cv,0,0);const g=main;g.setTransform(1,0,0,1,0,0);g.filter='invert(1) grayscale(1) contrast(1.6)';g.drawImage(ic,0,0);g.filter='none';
+ for(let i=0;i<54;i++){const h=az(i+F*71)*6.283,r=330+170*az(i*3+F*13),w=(i%3?.009:.03)*(.6+az(i+9)),R=2300;g.beginPath();g.moveTo(x+Math.cos(h)*r,y+Math.sin(h)*r);g.lineTo(x+Math.cos(h-w)*R,y+Math.sin(h-w)*R);g.lineTo(x+Math.cos(h+w)*R,y+Math.sin(h+w)*R);g.closePath();g.fillStyle=i%2?'#ffffff':'#0b0c1a';g.fill()}}}
