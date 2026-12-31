@@ -5,9 +5,9 @@ def cabeza(p,piel='#d9a07a',pelo='#3a2418',canas=False,bigote=False,gorro=None,t
     P=mat(piel,.5,sss=.35);O=mat('#fbfaf6',.25,coat=.6);N=mat('#2a1a14',.15,coat=1);H=mat(pelo,.6);h=grupo(p)
     bm=bmesh.new();bmesh.ops.create_uvsphere(bm,u_segments=40,v_segments=24,radius=.3,matrix=Matrix.Diagonal((.97,1,.98,1)));bmesh.ops.create_uvsphere(bm,u_segments=40,v_segments=24,radius=.235,matrix=Matrix.Translation((.03,0,-.09))@Matrix.Diagonal((1,1.06,.86,1)));q=_fin(_obj(bm),P,h,(0,0,0),(0,0,0));rm=q.modifiers.new('r','REMESH');rm.mode='VOXEL';rm.voxel_size=.02;rm.use_smooth_shade=True;sm=q.modifiers.new('s','SMOOTH');sm.iterations=14;sm.factor=.5;su=q.modifiers.new('u','SUBSURF');su.levels=su.render_levels=1
     for s in(-1,1):
-        esfera(.065,P,h,(-.01,s*.292,-.02),s=(.7,.5,1.1));e=grupo(h,(.243,s*.108,.02),(0,0,s*.36));esfera(.062,O,e,s=(.5,.98,1.22));esfera(.043,N,e,(.016,mira[0]*.016,mira[1]*.02),s=(.52,.95,1.12));esfera(.0125,mat('#ffffff',.2,emi=1.2),e,(.041,.014,.022))
+        esfera(.065,P,h,(-.01,s*.292,-.02),s=(.7,.5,1.1));e=grupo(h,(.243,s*.108,.02),(0,0,s*.36));esfera(.062,O,e,s=(.5,.98,1.22));abre=parp<.9;(esfera(.043,N,e,(.016,mira[0]*.016,mira[1]*.02),s=(.52,.95,1.12)),esfera(.0125,mat('#ffffff',.2,emi=1.2),e,(.041,.014,.022))) if abre else tubo([(.036,-.052,-.02 if triste<0 else -.03),(.05,0,.022 if triste<0 else -.042),(.036,.052,-.02 if triste<0 else -.03)],[.006,.0095,.006] if triste<0 else [.004,.006,.004],N,e)
         # parpado y ceja
-        l=esfera(.0665,P,e,(-.001,0,0),(0,.0,0),s=(.56,1.0,1.24));bm=bmesh.new();bm.from_mesh(l.data);bmesh.ops.bisect_plane(bm,geom=bm.verts[:]+bm.edges[:]+bm.faces[:],plane_co=(0,0,.0665*(1-2*parp)),plane_no=(0,0,1),clear_inner=True);bm.to_mesh(l.data);bm.free()
+        l=esfera(.0665 if parp<.9 else .068,P,e,(-.001,0,0),(0,.0,0),s=(.56,1.0,1.24));bm=bmesh.new();bm.from_mesh(l.data);bmesh.ops.bisect_plane(bm,geom=bm.verts[:]+bm.edges[:]+bm.faces[:],plane_co=(0,0,.0665*(1-2*parp)),plane_no=(0,0,1),clear_inner=True);bm.to_mesh(l.data);bm.free()
         tubo([(.022,-.058*1,.104+max(0,triste)*.022*s),(.034,0,.118+.014*max(0,-triste)),(.022,.058,.104-max(0,triste)*.022*s)],[.009,.0135,.009],H,e)
     esfera(.034,P,h,(.305,0,-.045),s=(.9,1,.85))
     B=mat('#7a3a30',.6);w=.045
