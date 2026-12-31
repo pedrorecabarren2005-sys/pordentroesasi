@@ -415,3 +415,9 @@ Y de maurii_mon_: contador que baja con cada desgracia ("ALFOMBRA: -1", "GUANTER
 - **De a tirones a suave:** mover algo cada 3 cuadros (con pasos grandes, sobre 30 px) y de golpe pasar a fluido: sirve para "motor que no parte… ¡y partió!".
 - **Un solo truco de tiempo por toma** (congelar, saltos o tirones, nunca dos), y después de algo muy rápido dejar el cuadro quieto cerca de 1 segundo.
 - Nada aparece desde tamaño cero: partir de 0,9 con transparencia, salvo los gritos de historieta.
+
+## Historias en Blender (motor/blender, 051 "Se vende")
+- 640 cuadros a 648x1152, 8 muestras: cerca de 2 h 15 min. 12 dibujos por segundo; el montaje (monta.py) agrega zoom, luz de recuerdo, subtítulos y música a 30 fps.
+- `use_persistent_data` SIEMPRE en False: con True Blender mezcla piezas entre cuadros (brazos que faltan, cabezas gigantes).
+- Revisar todos los cuadros con una comparación contra el anterior y el siguiente antes de montar.
+- Receta de la referencia: algo que se repite, vuelta que cambia todo, recuerdo cálido, final con una sola frase.

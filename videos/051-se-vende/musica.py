@@ -52,7 +52,7 @@ v,sr=sf.read(A+'/voz.wav');v=resample_poly(v,SR,sr)[:len(M)];v=np.r_[v,np.zeros(
 i8,i9,i10,i11=[int(s*SR) for s in(s8,s9,s10,s11)]
 w=v.copy();w[i8:i9]=v[i8:i9]+.35*fftconvolve(v[i8:i9],ir)[:i9-i8];w[i10:i10+int(3.4*SR)]+=.3*fftconvolve(v[i10:i10+int(3.4*SR)],ir)[:int(3.4*SR)]
 e=np.convolve(np.abs(v),np.ones(int(.25*SR))/int(.25*SR),'same');duck=1-.5*np.clip(e/.06,0,1)
-X=w*.95+M*duck*np.where(np.arange(len(M))<i8,.62,.8)
+X=w*.95+M*duck*np.where(np.arange(len(M))<i8,.98,.82)
 E2='/home/claude/pordentroesasi/motor/efectos/reales/'
 def fx(n,t,vol,d=None):
     x,r=sf.read(E2+n+'.ogg');x=x if x.ndim==1 else x.mean(1);x=resample_poly(x,SR,r);x=x[:int(d*SR)] if d else x;x=x/np.abs(x).max()*vol;k=min(len(x),2000);x[-k:]*=np.linspace(1,0,k);i=int(t*SR);x=x[:len(X)-i];X[i:i+len(x)]+=x

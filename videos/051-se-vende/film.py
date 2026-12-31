@@ -22,8 +22,8 @@ G={'A':dict(polera='#4f6b4a',pant='#4a4238',zap='#2c2320',piel='#c98f66',cab=dic
 'V':dict(polera='#8f7a58',pant='#55504a',zap='#3a2a20',piel='#dba583',panza=.03,cab=dict(pelo='#e6e2da',bigote=True,gorro='#6a5a48'))}
 def otro(t,q,pos,giro,mira=(0,0),gcab=(0,0,0),manos=None,triste=-.6,alto=1.0,**k):
     g=dict(G[q]);c=dict(g.pop('cab'));b=habla(t,q);c.update(triste=triste,parp=parp(t,2,.1),mira=mira,boca=b);return persona(pos,giro,cab=c,gcab=(gcab[0]+.03*math.sin(t*3),gcab[1]+.07*b,gcab[2]),manos=manos,alto=alto,incl=.02*math.sin(t*2.6+1),**g,**k)
-def papa(t,pos,giro,mira=(0,0),gcab=(0,0,0),manos=None,triste=-1,alto=1.08,boca=None,**k):
-    b=habla(t,'P') if boca is None else boca;return persona(pos,giro,polera='#a8412f',pant='#3a4458',zap='#3a2a20',piel='#c9906a',panza=.035,chaleco='#4a5a3f',cab=dict(pelo='#2a1c14',bigote=True,gorro='#c8a24a',triste=triste,parp=parp(t,3,.16),mira=mira,boca=b),gcab=(gcab[0],gcab[1]+.06*b,gcab[2]),manos=manos,alto=alto,incl=.015*math.sin(t*2),**k)
+def papa(t,pos,giro,mira=(0,0),pa=None,gcab=(0,0,0),manos=None,triste=-1,alto=1.08,boca=None,**k):
+    b=habla(t,'P') if boca is None else boca;return persona(pos,giro,polera='#a8412f',pant='#3a4458',zap='#3a2a20',piel='#c9906a',panza=.035,chaleco='#4a5a3f',cab=dict(pelo='#2a1c14',bigote=True,gorro='#c8a24a',triste=triste,parp=parp(t,3,.06) if pa is None else pa,mira=mira,boca=b),gcab=(gcab[0],gcab[1]+.06*b,gcab[2]),manos=manos,alto=alto,incl=.015*math.sin(t*2),**k)
 # ---- mundos
 LUZ={'manana':(('#7fb0e0','#cfe4ee','#ffe9c8',1.0),(58,0,140),4.6,'#ffe6c0'),'dia':(('#5f9ee0','#bfdcf0','#e8eedc',1.1),(38,0,118),4.8,'#fff3dc'),'tarde':(('#6f9ad0','#e8d2b0','#ffdba0',1.0),(62,0,128),5.0,'#ffd9a0'),'sol':(('#6f8fc4','#f2b98a','#ffd9a0',.85),(74,0,128),5.2,'#ffc27a'),'noche':(('#16264f','#34559a','#5a6aa0',.6),(50,0,60),1.3,'#a9c4ff')}
 def luces(n,relleno=170):
@@ -67,7 +67,7 @@ def nino(t,pos,giro,alto=.72,**k):
     return persona(pos,giro,polera='#e3b23c',pant='#3f5573',zap='#5a3a26',alto=alto,piel='#dba583',**k)
 def manejando(t,am=0):return [(.42,.15+am,1.02),(.42,-.15+am,1.02)]
 def f_radio(t):
-    b=math.sin(t*2*PI*1.6);h=habla(t,'P');papa(t,(-.13,.36,.44),0,mira=(-.35,0),gcab=(.09*b,.02,-.12),manos=[(.4,.14,1.02),(.4,-.2,1.05+.05*abs(b))],alto=.84,boca=max(h,.25+.35*abs(math.sin(t*9))),piernas=False)
+    b=math.sin(t*2*PI*1.6);h=habla(t,'P');papa(t,(-.13,.36,.44),0,mira=(-.5,.05),pa=1 if b<.35 else .02,gcab=(.09*b,.02,-.12),manos=[(.4,.14,1.02),(.4,-.2,1.05+.05*abs(b))],alto=.84,boca=max(h,.25+.35*abs(math.sin(t*9))),piernas=False)
     nino(t,(-.1,-.36,.62),0,alto=.72,manos=[(.12,.36,1.62+.12*abs(b)),(.12,-.36,1.62+.12*abs(math.cos(t*PI*1.6)))],cab=dict(pelo='#3b2519',triste=-1,parp=.95 if b>.2 else .12,boca=.35+.4*abs(math.sin(t*8)),mira=(.4,.1)),gcab=(-.12*b,0,.14),piernas=False)
 def f_freno(t):
     a=SH['k'][0];fr=pr(t,a+.15,.12)*(1-pr(t,a+.45,.5));persona((-.12+.05*fr,.36,.47),0,polera='#e3b23c',piel='#dba583',alto=.8,manos=[(.4,.17,1.05),(.4,-.17,1.05)],incl=.22*fr,cab=dict(pelo='#3b2519',triste=.4,parp=.02,mira=(0,-.1),boca=.45*fr),gcab=(0,-.05,.04*math.sin(t*5)),piernas=False)
