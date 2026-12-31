@@ -1,12 +1,12 @@
 # Perro salchicha propio (mira a +x). perro(largo, ...) -> grupo. camion=True le pone ejes, escapes, bocinas y parachoque
 from kit import *
 from kit import _obj,_fin
-def piel(oscuro='#8a3c17',claro='#dc8c42',corte=.62,suave=.22,escala=1):
+def piel(oscuro='#8a3c17',claro='#dc8c42',corte=.62,suave=.22,escala=1,local=False):
     m=D.materials.new('piel');m.use_nodes=True;n=m.node_tree.nodes;l=m.node_tree.links;b=next((q for q in n if q.type=='BSDF_PRINCIPLED'),None)
     if b is None:b=n.new('ShaderNodeBsdfPrincipled');o=next((q for q in n if q.type=='OUTPUT_MATERIAL'),None) or n.new('ShaderNodeOutputMaterial');l.new(b.outputs[0],o.inputs[0])
-    g=n.new('ShaderNodeNewGeometry');s=n.new('ShaderNodeSeparateXYZ');l.new(g.outputs['Position'],s.inputs[0]);nz=n.new('ShaderNodeTexNoise');nz.inputs['Scale'].default_value=5;l.new(g.outputs['Position'],nz.inputs['Vector']);a=n.new('ShaderNodeMath');a.operation='MULTIPLY_ADD';l.new(nz.outputs[0],a.inputs[0]);a.inputs[1].default_value=.16;l.new(s.outputs[2],a.inputs[2]);r=n.new('ShaderNodeMapRange');l.new(a.outputs[0],r.inputs[0]);r.inputs[1].default_value=corte;r.inputs[2].default_value=corte+suave;x=n.new('ShaderNodeMix');x.data_type='RGBA';x.inputs[6].default_value=hexa(claro);x.inputs[7].default_value=hexa(oscuro);l.new(r.outputs[0],x.inputs[0]);l.new(x.outputs[2],b.inputs['Base Color'])
+    g=n.new('ShaderNodeTexCoord' if local else 'ShaderNodeNewGeometry');P='Object' if local else 'Position';s=n.new('ShaderNodeSeparateXYZ');l.new(g.outputs[P],s.inputs[0]);nz=n.new('ShaderNodeTexNoise');nz.inputs['Scale'].default_value=5;l.new(g.outputs[P],nz.inputs['Vector']);a=n.new('ShaderNodeMath');a.operation='MULTIPLY_ADD';l.new(nz.outputs[0],a.inputs[0]);a.inputs[1].default_value=.16;l.new(s.outputs[2],a.inputs[2]);r=n.new('ShaderNodeMapRange');l.new(a.outputs[0],r.inputs[0]);r.inputs[1].default_value=corte;r.inputs[2].default_value=corte+suave;x=n.new('ShaderNodeMix');x.data_type='RGBA';x.inputs[6].default_value=hexa(claro);x.inputs[7].default_value=hexa(oscuro);l.new(r.outputs[0],x.inputs[0]);l.new(x.outputs[2],b.inputs['Base Color'])
     b.inputs['Roughness'].default_value=.42;b.inputs['Subsurface Weight'].default_value=.12;b.inputs['Subsurface Radius'].default_value=(.1,.04,.02);b.inputs['Subsurface Scale'].default_value=.15;b.inputs['Sheen Weight'].default_value=.06
-    f=n.new('ShaderNodeTexNoise');f.inputs['Scale'].default_value=120;f.inputs['Detail'].default_value=4;mp=n.new('ShaderNodeMapping');mp.inputs['Scale'].default_value=(.18,1,1);l.new(g.outputs['Position'],mp.inputs['Vector']);l.new(mp.outputs[0],f.inputs['Vector']);u=n.new('ShaderNodeBump');u.inputs['Strength'].default_value=.35;u.inputs['Distance'].default_value=.012;l.new(f.outputs[0],u.inputs['Height']);l.new(u.outputs[0],b.inputs['Normal']);return m
+    f=n.new('ShaderNodeTexNoise');f.inputs['Scale'].default_value=120;f.inputs['Detail'].default_value=4;mp=n.new('ShaderNodeMapping');mp.inputs['Scale'].default_value=(.18,1,1);l.new(g.outputs[P],mp.inputs['Vector']);l.new(mp.outputs[0],f.inputs['Vector']);u=n.new('ShaderNodeBump');u.inputs['Strength'].default_value=.35;u.inputs['Distance'].default_value=.012;l.new(f.outputs[0],u.inputs['Height']);l.new(u.outputs[0],b.inputs['Normal']);return m
 def masa(L,m,p=None,vox=.022,it=16):
     """funde bolas [(x,y,z,r,sx,sy,sz)] en una sola forma suave"""
     bm=bmesh.new()
@@ -23,6 +23,7 @@ def ruedita(p,pos,r=.24,an=.15,aro='#e9e6df'):
         for i in range(6):a=i*PI/3+.3;cil(r*.085,.004,mat('#141416',.9),g,(math.cos(a)*r*.52,math.sin(a)*r*.52,s*(an/2+.0075)),bev=0,seg=16)
     for i in range(22):a=i*PI/11;caja((.03,.022,an*.96),N,g,(math.cos(a)*r*.985,math.sin(a)*r*.985,0),(0,0,a),r=.005,seg=1)
     return g
+OREJAS={}
 def cara(p,M,boca=.5,mira=(0,0),parp=.1,ceja=0,oreja=0,gorra=None):
     h=grupo(p);masa([(0,0,.03,.29,1.05,.95,1),(.12,0,-.02,.25),*cadena((.2,0,-.06),(.62,0,-.1),.185,.125,8,(1,.95,.82)),(.0,.17,-.05,.17),(.0,-.17,-.05,.17),(.15,.12,.16,.1),(.15,-.12,.16,.1)],M,h)
     masa([*cadena((.12,0,-.2-.02*boca),(.5,0,-.215-.17*boca),.125,.075,8,(1,1,.5))],M,h)
@@ -35,7 +36,7 @@ def cara(p,M,boca=.5,mira=(0,0),parp=.1,ceja=0,oreja=0,gorra=None):
         l2=esfera(.1175,M,e,s=(.78,.98,1.14));bm=bmesh.new();bm.from_mesh(l2.data);bmesh.ops.bisect_plane(bm,geom=bm.verts[:]+bm.edges[:]+bm.faces[:],plane_co=(0,0,-.07+.03*max(0,boca-.5)),plane_no=(0,0,1),clear_outer=True);bm.to_mesh(l2.data);bm.free()
         tubo([(.045,-.085,.135+ceja*.03*s),(.075,0,.16),(.035,.085,.135-ceja*.03*s)],[.012,.02,.012],mat('#4a1f0e',.7),e)
         # oreja larga
-        o=masa([*cadena((-.05,s*.27,.13),(-.02,s*(.37+oreja*.35),-.36+oreja*.42),.105,.165,10,(1,.34,1))],piel('#5a2812','#6b3317',-5),h,vox=.018)
+        ej=grupo(h,(-.05,s*.27,.13));OREJAS.setdefault(h.name,[]).append((ej,s));o=masa([*cadena((0,0,0),(.03,s*(.10+oreja*.35),-.49+oreja*.42),.105,.165,10,(1,.34,1))],piel('#5a2812','#6b3317',-5),ej,vox=.018)
     if gorra:
         G=mat(gorra,.75,tela=170);g=esfera(.27,G,h,(-.03,0,.13),(0,-.2,0),s=(1,.95,.95));bm=bmesh.new();bm.from_mesh(g.data);bmesh.ops.bisect_plane(bm,geom=bm.verts[:]+bm.edges[:]+bm.faces[:],plane_co=(0,0,.09),plane_no=(0,0,1),clear_inner=True);bm.to_mesh(g.data);bm.free();g.modifiers.new('s','SOLIDIFY').thickness=.014
     return h

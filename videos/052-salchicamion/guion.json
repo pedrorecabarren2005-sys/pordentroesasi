@@ -1,0 +1,55 @@
+{
+ "titulo": "SALCHICAMIÓN",
+ "kit": 3,
+ "musica": 0,
+ "frases": [
+  "A mi salchicha no le andan las patas.",
+  "Así que le puse ruedas.",
+  "¡Y corre!",
+  "Pero raspa...",
+  "Le puse otro eje.",
+  "¡Otro! ¡¡Otro!! ¡¡OTROOOO!!",
+  "¡¡UUUY, QUÉ PESADOOO!!",
+  "¡¡MOTOR DIÉSEEEL!!",
+  "¡¡CUATRO TURBOOOS!!",
+  "¡¡SALCHICAMIÓÓÓÓÓÓN!!",
+  "¡¡LE DIO LA VUELTA AL MUNDOOO!!",
+  "¡¡SE MORDIÓ LA COLAAAA!!",
+  "Ahora el gato."
+ ],
+ "habla": [
+  "A",
+  "A",
+  "A",
+  "A",
+  "A",
+  "G",
+  "G",
+  "G",
+  "G",
+  "G",
+  "G",
+  "G",
+  "A"
+ ],
+ "pausas": [
+  0.1,
+  0.2,
+  0.9,
+  1.6,
+  0.2,
+  0.7,
+  0.35,
+  0.75,
+  1.1,
+  4.4,
+  0.9,
+  1.9,
+  1.0
+ ],
+ "voces": {
+  "A": "[calm, serious] A mi salchicha",
+  "G": "x"
+ },
+ "sonidos": []
+}
