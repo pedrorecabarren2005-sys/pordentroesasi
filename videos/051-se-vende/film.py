@@ -113,7 +113,7 @@ TOMA={'a':(m_ext('manana'),CAM1,f_ext('A'),E1),'b':(m_ext('manana'),CAM2,f_cerca
 'n':(m_cab('manana'),CAB,f_hija,None),'o':(m_final,((8.2,-.7,2.0),(-6,.25,1.75),50,(0,0,1.2),3.2),f_final,None)}
 KK=['a']
 def arma(k):
-    KK[0]=k;limpio();import kit;kit._M.clear();RODAR.clear();ajusta(W,H,int(os.environ.get('M','14')),.1);m,c,f,r=TOMA[k];m();camara(c[0],c[1],c[2],c[3],c[4]);return f,r
+    KK[0]=k;limpio();import kit;kit._M.clear();RODAR.clear();ajusta(W,H,int(os.environ.get('M','8')),.1);m,c,f,r=TOMA[k];y=C.scene.cycles;y.max_bounces=3;y.diffuse_bounces=2;y.glossy_bounces=2;m();camara(c[0],c[1],c[2],c[3],c[4]);return f,r
 def mueve(k,t):
     if k in 'jkn':
         for bx,L in RODAR:
@@ -147,5 +147,5 @@ if __name__=='__main__':
                 if full:os.replace(o+'/_t.png',p)
                 else:
                     from PIL import Image,ImageFilter
-                    A=Image.open(o+'/0000.png').convert('RGB');B=Image.open(o+'/_t.png').convert('RGB');x0,x1,y0,y1=rec;M=Image.new('L',(W,H),0);M.paste(255,(int(x0*W)+(6 if x0>0 else 0),int((1-y1)*H)+6,int(x1*W)-(6 if x1<1 else 0),int((1-y0)*H)-(6 if y0>0 else 0)));M=M.filter(ImageFilter.GaussianBlur(3)) if 1 else M;A.paste(B,(0,0),M);A.save(p+'.tmp','PNG');os.replace(p+'.tmp',p)
+                    A=Image.open(o+'/0000.png').convert('RGB');B=Image.open(o+'/_t.png').convert('RGB');x0,x1,y0,y1=rec;q=16;M=Image.new('L',(W,H),0);M.paste(255,(int(x0*W)+(q if x0>0 else 0),int((1-y1)*H)+(q if y1<1 else 0),int(x1*W)-(q if x1<1 else 0),int((1-y0)*H)-(q if y0>0 else 0)));M=M.filter(ImageFilter.GaussianBlur(4));A.paste(B,(0,0),M);A.save(p+'.tmp','PNG');os.replace(p+'.tmp',p)
                 print('CUADRO',k,i,N,round(time.time()-t0,1),flush=True)
