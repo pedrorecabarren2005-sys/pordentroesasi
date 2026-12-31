@@ -1,0 +1,4 @@
+# 053 "Excavadora en 40 segundos" (Blender, sin voz). ESPERA EL SÍ DE PEDRO. No tocar desde las tareas de la noche.
+Referencia: reel Dhi4wdhhxFC (machifluxx, 29 dic): portaaviones armado en 42 s, 1.836 piezas al ritmo de la música, sin voz. 148 mil me gusta, 656 comentarios, 15,5 mil compartidos (10 por cada 100 me gusta; la tortuga tuvo 42).
+Receta: plano azul -> estructura -> tripas que nadie ve -> piezas repetidas en lluvia -> tapas -> cabina -> la máquina hace su trabajo -> vuelve al plano (se repite solo). Fondo gris limpio, cámara siempre girando, un golpe de música por pieza, pregunta "¿qué armamos ahora?".
+Nuestra: tren de orugas, corona de giro, chasis, motor diésel, bombas hidráulicas, bloque de válvulas, mangueras, contrapeso, cabina, pluma, brazo, balde, cilindros; cierra sacando la primera palada. Sin marca.
