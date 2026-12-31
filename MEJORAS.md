@@ -9,6 +9,8 @@ La tarea diaria de investigación (3 horas) lee esto primero, hace lo de "Pendie
 
 - 29 dic 2026: freno, diferencial, bomba de pozo, grúa con electroimán, casas, vecino, autos de colores, cielo de día/tarde/noche, taller, teatro; 16 sonidos de dibujo animado propios; se sacó el grano; estudiadas 5 cuentas (unos 140 reels) y 9 reels cuadro a cuadro.
 - 30 dic 2026 (3D, pieza de la semana): `Lavadora(E)` modelada desde cero con todo conectado, y `RayosX` para cualquier carcasa (motor/piezas). `mide.py` ya no pierde datos cuando Metricool manda números viejos. Mecánica confirmada en ifixit.com (guía 207464), searspartsdirect.com y un estudio en link.springer.com (s42417-024-01288-1): 3 contrapesos, 2 resortes, 2 a 4 amortiguadores según modelo, polea y correa atrás. Lo que NO encontré confirmado y es criterio mío: polea 1:10, 3 paletas y resistencia abajo. No decirlo en un video sin verificar. Tornillos de transporte: 4 atrás, dejarlos puestos hace que salte.
+- 31 dic 2026 (2D): `Actor2D` en motor/actor2d.js, personaje de cuerpo entero con 14 gestos, preparación, aplastar y estirar, pelo y ropa que se arrastran, parpadeo y mirada propios. Revisado en los 240 cuadros de la prueba, y por cálculo en los 182 cambios posibles entre gestos (sin posiciones imposibles); 010, 029 y 031 se dibujan igual que antes. Fuentes en GUIA.md.
+- 31 dic 2026: la GUIA decía dos largos distintos (45 a 65 s y 30 a 45 s); quedó 30 a 45 s, que es lo medido.
 - Videos de práctica terminados y programados: 032 tostadora (31 dic 13:20), 033 vecino (1 ene 13:20), 034 limpiaparabrisas (1 ene 19:00), 035 intermitente (2 ene 13:20). La tarea diaria debe descontarlos de los 3 del día.
 
 - 29 dic 2026 (tarde, 3 h más): encontradas cuentas NUEVAS con 3D igual al nuestro que pasan de 25 mil a 3 millones por video (moraoepico, quepasaen3d, animado.y.decidido). La diferencia es la historia: cuento en segunda persona, personajes que hablan, vuelta de tuerca. Receta en GUIA.md.
@@ -41,9 +43,10 @@ Quedan unos 14.900 créditos de ElevenLabs hasta el 28 de enero: como máximo 50
 - Sonidos reales: falta que Pedro diga si están bien de volumen.
 
 ## Pendiente
+(Alternar: 30 dic fue 3D, 31 dic fue 2D, 1 ene toca 3D.)
 1. (medido, no insistir) Velocidad del 3D: 0,9 a 1 s por cuadro. El acabado final se lleva dos tercios; las mallas casi nada. SS 1,1 en vez de 1,35 ahorra solo 13 % y empeora las líneas; sin sombra 8 %; sin desenfoque 12 %. La única forma de ir más rápido es dibujar menos segundos y no poner dos videos a la vez. `motor/ayuda/perfil3d.py` mide.
-2. **Mañana (2D):** personajes 2D que actúen: ojos grandes, anticipación, aplastar y estirar, y arrastre de pelo y ropa, para que los cuentos se compartan más.
-3. (3D siguiente) RayosX sobre el auto entero, para mostrar dónde va cada pieza.
+2. **(3D siguiente, 1 ene)** RayosX sobre el auto entero, para mostrar dónde va cada pieza.
+3. (2D siguiente) Actor2D: que camine y corra con peso, vista de perfil o tres cuartos, y objetos en la mano (celular, llave). Después, sentado en el auto.
 4. Sombra y brillo de contacto donde la ropa toca el agua de la Lavadora; hoy el agua es una placa simple.
 5. Modelar: calefont, refrigerador cortado, turbo cortado.
 6. Bajar explosiones y humo dibujados (cgheven.com: 118 gratis CC0 sin cuenta, pero casi nada de humo ni explosión de dibujo).
@@ -51,6 +54,8 @@ Quedan unos 14.900 créditos de ElevenLabs hasta el 28 de enero: como máximo 50
 8. Seguir qué publican: fisicaescondida (chistoso con dato), beltrix.ai (inventos), todoyaentendi, animadosiaco, camiloclip_, explicado3d (portugués).
 
 ## Descartado
+- 31 dic 2026: "Pop sounds" de OpenGameArt (es CC-BY 3.0, obliga a nombrar al autor en cada video). No se bajó ningún sonido nuevo: el pack "100 CC0 SFX" ya está en el motor.
+- saturaai.com y brainrotshorts.com como fuentes: venden su herramienta y no traen mediciones.
 - Descargar modelos con cuenta o pago. vidIQ para mirar videos: sin créditos hasta el 29 ene 2027.
 - kenney.nl directo: bloqueado, se baja desde OpenGameArt.
 

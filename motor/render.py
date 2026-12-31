@@ -20,7 +20,7 @@ def pagina(p):
         if md:g.add_script_tag(content=open(M+'/vendor/gltf.js').read()+open(M+'/modelos.js').read())
         g.evaluate('x=>{window._MD=x}',{n:base64.b64encode(open(f'{M}/modelos/{n}.glb','rb').read()).decode() for n in md})
         g.evaluate("async s=>{window.THREE=await import('data:text/javascript;base64,'+s);window.MODELOS={};if(Object.keys(_MD).length){window.GL=GLTF3(THREE);for(const n in _MD)MODELOS[n]=await new GL.GLTFLoader().parseAsync(Uint8Array.from(atob(_MD[n]),x=>x.charCodeAt(0)).buffer,'')}window.E3=Escena(THREE)}",base64.b64encode(open(M+'/vendor/three.module.min.js','rb').read()).decode())
-    g.add_script_tag(content=open(M+'/base.js').read()+(open(M+'/kit2d.js').read() if json.load(open(C+'/guion.json')).get('kit') else '')+open(C+'/escenas.js').read()+open(M+'/cierre.js').read())
+    g.add_script_tag(content=open(M+'/base.js').read()+(open(M+'/kit2d.js').read()+open(M+'/actor2d.js').read() if json.load(open(C+'/guion.json')).get('kit') else '')+open(C+'/escenas.js').read()+open(M+'/cierre.js').read())
     if E:sys.exit('ERROR en escenas.js: '+E[0])
     g.evaluate('init()');return g
 G0=json.load(open(C+'/guion.json')).get('gancho')

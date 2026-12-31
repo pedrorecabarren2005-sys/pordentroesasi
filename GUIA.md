@@ -10,7 +10,7 @@ Pedro encontró FOMES horquilla, amigo y burrodózer: "más que nada la idea". H
 
 # Cómo se hace un video de @pordentroesasi
 
-Canal en español latino (Chile) que explica cómo funcionan las cosas por dentro. Videos verticales 1080x1920, 45 a 60 segundos, animación 2D original.
+Canal en español latino (Chile) que explica cómo funcionan las cosas por dentro. Videos verticales 1080x1920, 30 a 45 segundos (cuento hasta 55), animación 2D o 3D original.
 
 ## Pasos
 1. **Preparar:** `bash motor/instalar.sh`
@@ -165,6 +165,24 @@ Reglas: el objeto o animal tiene cara y reacciona (mucha risa está en la reacci
 - `medidor(t,'AGARRE',[[0,10],[2.4,45]],{mal:'bajo'})`: reloj que muestra qué tan bien funciona cada solución. Muy bueno para la receta del palo.
 - `tag()` se achica solo para no salirse.
 
+## Actor 2D: personajes que actúan (31 dic 2026, motor/actor2d.js, se carga solo con "kit":1)
+Reemplaza a `cara` + `torso` + `brazo` en los videos nuevos; los viejos siguen igual. Ejemplo: videos/_ejemplos/actor2d.js.
+- `const ana=Actor2D({peinado:'cola',polera:'#ff7a45'})` y en la escena `ana.dibuja(t,[[0,'calma'],[1.2,'susto'],[2.6,'risa']],{x:540,y:1500,s:1})`. `y` es el suelo; mide unos 800 px con s=1 y necesita unos 150 px libres arriba para el salto y el pelo.
+- **El golpe del gesto cae justo en su segundo**: poner ahí `at(...)` y el sonido. La preparación (se agacha y cierra los ojos) parte 0,3 s antes. Dejar 1 s o más entre gestos fuertes.
+- 14 gestos: calma, susto, miedo, risa, enojo, pena, orgullo, duda, piensa, apunta, celebra, cansado, plancha (mano en la cara), pillo. Se retocan con un tercer valor: `[4,'apunta',{gx:.6,px:.8}]` (gx gira la cara, px mueve la mirada, e:0..1 fuerza del salto).
+- Peinados: corto, cola, melena, pelado, gorro. `lentes:1`: en los sustos se le caen y se ven los ojos, así el Maykol 2D puede actuar.
+- `habla:habla(t)` mueve la boca, `mira:[-1..1,-1..1]` dirige ojos y cara. Devuelve `manos` y `cabeza` en pantalla, para poner un objeto en la mano.
+- Dos personajes: `semilla` distinta en cada uno, y la reacción 0,1 a 0,2 s después de lo que la provoca.
+- Todavía no camina ni se ve de perfil: si se cambia `x`, se desliza.
+
+## Cómo reacciona un personaje (31 dic 2026)
+- Orden del susto: quieto → preparación al revés (cabeza abajo, hombros arriba, ojos cerrados) → golpe (todo estirado, ojos abiertos) → asentarse en una versión más suave. A 24 cuadros: 4 + 7 + 7; versión de dibujo animado clásico: 6 de preparación y 1 de golpe. El golpe va recto, sin suavizar; lo otro sí (schoolofmotion.com/blog/how-to-animate-character-takes).
+- Aplastar abajo, estirar arriba y siempre el mismo volumen. Pelo y ropa siguen moviéndose cuando el cuerpo ya paró. Nunca los dos lados iguales (learn.toonboom.com, adobe.com principios de animación).
+- El atraso de 1 a 2 cuadros entre ojos, cabeza, brazos y manos es criterio mío: ninguna fuente da el número.
+- Inicio, medido en 46 Shorts animados de más de 60 millones: 43 ya se mueven en el primer segundo; 16 de 18 explicativos no cortan en los primeros 6 s; los de personaje muestran una cara en el primer cuadro (22 de 28) y los explicativos casi nunca (5 de 18). Son solo ganadores, y 12 de los 18 son de Zack D. Films (cleancapture.co.uk/animated-shorts-hook-study).
+- Alan Becker ("Animation vs. Math", 26 millones en un mes): monito de palo sin diálogo; lo sostienen la cámara, el ritmo y que el problema va creciendo (cartoonbrew.com).
+- Canales de cuentos dibujados (TheOdd1sOut, Domics, JaidenAnimations): mismo personaje siempre, cara redonda, se distingue por el pelo; poca animación y mucha historia con comienzo, medio y final (oldjournal.animationstudies.org/?p=1617).
+
 ## Bocas que hablan y estela en 3D (29 dic 2026)
 - `habla(t)` devuelve de 0 a 1 el volumen de la voz en ese momento (lo saca solo de voz.wav). Ej.: `ca.pon({boca:.7*habla(t),ojos:1+.15*habla(t)})`.
 - `window.ESTELA3D=[[1,1.35],[5.6,7.1]]` en escenas.js: estela solo en esos tramos rápidos. Dibuja 7 veces, así que solo tramos cortos.
@@ -252,7 +270,7 @@ Qué hacer en cada video nuevo:
 1. Una razón para mandarlo, dicha con la voz y dibujada: "mándaselo al que siempre...", con una persona reconocible (el cuñado, el que maneja con el pie en el embrague).
 2. Terminar con una pregunta de elegir entre dos, fácil de responder ("¿eres del equipo agua o refrigerante?"), no con una pregunta abierta.
 3. Una frase o cuadro que valga la pena guardar: lista corta en pantalla 2 s.
-4. Durar 45 a 65 s los explicativos. Más largo solo si hay un problema nuevo cada 5 a 8 s.
+4. Durar 30 a 45 s (medido: lo que va después del segundo 45 casi nadie lo ve). Más largo solo si hay un problema nuevo cada 5 a 8 s.
 5. Último cuadro que empalme con el primero, para que se repita.
 
 ## Ritmo e inicio (estudiado en reels de 1 M o más y en mediciones de otro animador 3D)
@@ -283,6 +301,7 @@ Pedro: "la idea es que tú mismo te des cuenta que pega y que no y con eso hacer
 7. Anotar aquí abajo, en una línea con fecha, qué se aprendió y qué se cambió.
 
 ### Bitácora
+- 31 dic 2026 (investigación, 04:00): Metricool sigue congelado (23 reels con números viejos), así que vale la medición de la 01:30. Punto débil: compartir (0 a 0,9 %) y comentar. Por eso hoy se trabajó en personajes que reaccionan, que es lo que piden los cuentos y los "te pasa a ti". Todavía no está probado que eso suba los compartidos: medirlo cuando se use.
 - 30 dic 2026 (investigación): Metricool volvió a mandar números viejos (14-agua con 4 vistas en vez de 1.829) y pisaba los buenos. `mide.py` ahora se queda con lo guardado y avisa. El punto débil sigue siendo compartir y comentar, no el inicio.
 - 29 dic 2026: primera pista, con videos de 7 a 14 horas, todavía sin 24 h: van arriba check engine (12 compartidos), escáner (18 guardados) y excavadora. Son "¿qué le pasa a mi auto?" y "te mintieron". Abajo, diferencial, Maykol BM y frenos.
 - 29 dic 2026 (tarde): la amplitud del tema manda (algo que todos usan). Empezar con una persona o cosa haciendo mal el trabajo de la pieza. Los chistosos parten con dato real y escalan cada 2 s.
@@ -379,7 +398,7 @@ Y de maurii_mon_: contador que baja con cada desgracia ("ALFOMBRA: -1", "GUANTER
 - Revisar que ningún grito o etiqueta dure más que su plano (el "¡CLAC!" de 043 se colaba al plano siguiente).
 - **Nombre correcto de la herramienta:** lo que se mete en la chicharra es un DADO, no una llave. En 046 decía "la llave del 10" y se veía un dado: los mecánicos lo corrigen en los comentarios. Antes de poner un nombre en pantalla, mirar qué se está dibujando.
 - **Rayas del piso con sentido:** la línea de "ceda" va solo en la pista que ENTRA a la rotonda. Revisar cada raya, flecha y letrero con la pregunta "¿a quién le habla?".
-- **Largo (medido el 29 dic, 11 videos de 17 a 22 h):** la gente mira en promedio de 30 a 46 s (002 presión: 17 s), dure 52 u 111 s el video. Lo que va después del segundo 45 casi nadie lo ve. Apuntar a 30–45 s (cuento hasta 55), el mejor chiste antes del segundo 30 y el "mándaselo" antes del 40. Volver a medir con 24 h.
+- **Largo (medido el 29 dic, 11 videos de 17 a 22 h):** la gente mira en promedio de 30 a 46 s (002 presión: 17 s), dure 52 u 111 s el video. El mejor chiste antes del segundo 30 y el "mándaselo" antes del 40. Volver a medir con 24 h.
 
 ## Receta "animal que se traga una máquina" (30 dic, reel que mandó Pedro: animales.averiados)
 - Cuenta con SOLO 5 videos y 1.441 seguidores: perro salchicha que se vuelve tren = 583 mil vistas, 67 mil me gusta y **43 mil enviados (7 de cada 100)**. Es lo más compartido que hemos visto. Los otros: ballena 213 mil, tortuga 83 mil, jirafa 58 mil, vaca 19 mil (en horas).
