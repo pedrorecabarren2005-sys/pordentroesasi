@@ -12,6 +12,16 @@ Pedro encontró FOMES horquilla, amigo y burrodózer: "más que nada la idea". H
 
 Canal en español latino (Chile) que explica cómo funcionan las cosas por dentro. Videos verticales 1080x1920, 30 a 45 segundos (cuento hasta 55), animación 2D o 3D original.
 
+## Receta "de película" en Blender (31 dic, SALCHICAMIÓN, videos/052-salchicamion). USAR DESDE AHORA PARA LO 3D
+Viene de los reels que mandó Pedro (cambio de marcha F1 DhnCCpHz1Sj y las seis capas DhdoOXjlHgw):
+- `motor/blender/real.py`: `sol(alto,giro)` cielo físico con nubes, `asfalto()` con grietas y charcos, `muro`, `teja`, `madera`, `tierra`, `cerros`. Bajar el sol (36 -> 9 grados) a medida que la historia se pone épica.
+- Humo y fuego suaves con `nube`/`llama` (film.py). transparent_max_bounces 90: con pocos sale negro con bordes de pétalo.
+- Barrido de movimiento: `dibuja` mide un pelo antes y uno después. Con mucho temblor de cámara se borra la cara.
+- 12 dibujos por segundo y después `motor/ayuda/suaviza.py` (RIFE) a 48: queda fluido. Tamaño múltiplo de 32 o sale rayado.
+- Unos 27 s por cuadro: 40 s de video son 4 horas. 7 muestras con el limpiador de ruido normal (el rápido empasta).
+- Voz: Antonio parte tranquilo contando y Loko Pepe entra gritando cuando se descontrola. Parte normal y se exagera DESPUÉS. Pocas palabras. No usar loudnorm en estos: aplana la subida.
+- Siguiente idea esperando el sí de Pedro: videos/053-arma-excavadora.
+
 ## Pasos
 1. **Preparar:** `bash motor/instalar.sh`
 2. **Tema:** toma el primero sin marcar de `temas.md`. Crea `videos/NNN-nombre/`.
