@@ -16,6 +16,21 @@ for g in glob.glob('videos/[0-9]*/guion.json'):
     for k in('texto','texto_instagram','texto_tiktok'):
         if q.get(k):V[lim(q[k])]=n
 V.setdefault(lim('¿Sabías que una excavadora levanta toneladas usando solo aceite?'),'001-excavadora')
+# estos no guardaron el texto de Instagram en guion.json: se reconocen por el inicio del texto
+for a,n in {"Existe un conductor que ve la luz verde antes": "036-bocina",
+ "Quedó de pasar a las 8. Son las 11.": "037-playa",
+ "Se te calienta el auto en plena subida.": "038-calentado",
+ "Freno del copiloto: activado Mándaselo": "039-copiloto",
+ "\"Te lo arreglo en 10 minutos\" Van 9 horas": "040-amigo",
+ "Revisión técnica: más nervios que en una": "041-revision",
+ "El ruidito del auto se esconde cuando": "042-ruidito",
+ "Cuando le echas diez lucas de bencina": "043-lucas",
+ "Dicen que si das la vuelta a la manzana": "044-maleta",
+ "Rojo o azul: ¿quién tiene la culpa? Escribe": "045-rotonda",
+ "MISIÓN: encontrar el dado del 10 Aparecen": "046-mision",
+ "Este motor no tiene ni un pistón En vez": "047-wankel",
+ "Se tragó tres motores y una pala… ¡BURRODÓZER!": "048-burro",
+ "Si las luces de tu tablero fueran personas": "049-tablero"}.items():V.setdefault(lim(a),n)
 CAT=json.load(open('categorias.json'));N=lambda x:float(x) if x not in(None,'','None') else None
 VIEJOS=[]
 for r in D['rows']:
