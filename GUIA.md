@@ -1,3 +1,7 @@
+# PRUEBA EN CURSO (30 dic 23:50 al 2 ene): NO crear ni programar videos para Instagram
+Pedro mandó subir TODO a Instagram de una vez (19 videos la noche del 30) para comparar a los 3 días y hacer más de lo que pegue. Hasta esa comparación (2 ene en la noche) no hacer videos nuevos. TikTok sigue con lo ya programado. La historia 051 "Se vende" la termina la conversación principal: no tocarla.
+Formato nuevo a estudiar (reel Dhk9vzys0QT, ven.miraesto, 30 dic: 103 mil me gusta y 5.111 comentarios en el día): serie con contador. "Prometí bajar la luna y no baja": cada me gusta la baja 1 m, comentario 5, compartido 10, seguidor 100, y el comentario con más votos decide con qué tira mañana.
+
 # ALTO: chistosos en pausa (30 dic 14:26, orden de prioridad máxima)
 Pedro encontró FOMES horquilla, amigo y burrodózer: "más que nada la idea". Hasta que él elija una idea nueva:
 - NO crear ni programar chistosos (ni juegos de palabras animal+máquina, ni monos parados conversando). No usar 049 ni 050 ni volver a programar 036, 037, 041, 042, 044, 048.

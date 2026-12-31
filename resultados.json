@@ -1,7 +1,7 @@
 {
  "014-agua": {
   "fecha": "2026-12-29T12:22",
-  "horas": 29,
+  "horas": 38,
   "tipo": "mito",
   "tema": "mecanica",
   "vistas": 1843.0,
@@ -16,7 +16,7 @@
  },
  "007-turbo": {
   "fecha": "2026-12-29T12:09",
-  "horas": 29,
+  "horas": 39,
   "tipo": "invento",
   "tema": "mecanica",
   "vistas": 1431.0,
@@ -31,7 +31,7 @@
  },
  "013-martillo": {
   "fecha": "2026-12-29T12:08",
-  "horas": 29,
+  "horas": 39,
   "tipo": "invento",
   "tema": "maquinaria",
   "vistas": 1466.0,
@@ -46,7 +46,7 @@
  },
  "020-retro": {
   "fecha": "2026-12-29T12:07",
-  "horas": 29,
+  "horas": 39,
   "tipo": "humor",
   "tema": "maquinaria",
   "vistas": 1822.0,
@@ -61,7 +61,7 @@
  },
  "012-diferencial": {
   "fecha": "2026-12-29T04:53",
-  "horas": 36,
+  "horas": 46,
   "tipo": "invento",
   "tema": "mecanica",
   "vistas": 1478.0,
@@ -76,7 +76,7 @@
  },
  "011-escaner": {
   "fecha": "2026-12-29T04:52",
-  "horas": 36,
+  "horas": 46,
   "tipo": "mito",
   "tema": "mecanica",
   "vistas": 1681.0,
@@ -91,7 +91,7 @@
  },
  "010-check": {
   "fecha": "2026-12-29T04:43",
-  "horas": 36,
+  "horas": 46,
   "tipo": "falla",
   "tema": "mecanica",
   "vistas": 1651.0,
@@ -106,7 +106,7 @@
  },
  "009-frenos": {
   "fecha": "2026-12-29T04:37",
-  "horas": 36,
+  "horas": 46,
   "tipo": "invento",
   "tema": "mecanica",
   "vistas": 1386.0,
@@ -121,7 +121,7 @@
  },
  "008-termostato": {
   "fecha": "2026-12-29T04:20",
-  "horas": 37,
+  "horas": 46,
   "tipo": "invento",
   "tema": "mecanica",
   "vistas": 1594.0,
@@ -136,7 +136,7 @@
  },
  "006-maykol-bm": {
   "fecha": "2026-12-29T02:44",
-  "horas": 38,
+  "horas": 48,
   "tipo": "humor",
   "tema": "mecanica",
   "vistas": 1538.0,
@@ -151,7 +151,7 @@
  },
  "005-caja-automatica": {
   "fecha": "2026-12-29T02:27",
-  "horas": 39,
+  "horas": 48,
   "tipo": "dato",
   "tema": "mecanica",
   "vistas": 2377.0,
@@ -166,7 +166,7 @@
  },
  "004-aire-acondicionado-auto": {
   "fecha": "2026-12-29T01:05",
-  "horas": 40,
+  "horas": 50,
   "tipo": "dato",
   "tema": "mecanica",
   "vistas": 1388.0,
@@ -181,7 +181,7 @@
  },
  "003-refrigerador": {
   "fecha": "2026-12-29T00:49",
-  "horas": 40,
+  "horas": 50,
   "tipo": "dato",
   "tema": "casa",
   "vistas": 971.0,
@@ -196,7 +196,7 @@
  },
  "002-presion-de-aceite": {
   "fecha": "2026-12-29T00:14",
-  "horas": 41,
+  "horas": 51,
   "tipo": "falla",
   "tema": "mecanica",
   "vistas": 1343.0,
@@ -211,7 +211,7 @@
  },
  "001-excavadora": {
   "fecha": "2026-12-29T00:07",
-  "horas": 41,
+  "horas": 51,
   "tipo": "dato",
   "tema": "maquinaria",
   "vistas": 1642.0,
@@ -226,7 +226,7 @@
  },
  "033-vecino": {
   "fecha": "2026-12-29T22:38",
-  "horas": 18,
+  "horas": 28,
   "tipo": "humor",
   "tema": "autos",
   "vistas": 1424.0,
@@ -241,7 +241,7 @@
  },
  "018-pcv": {
   "fecha": "2026-12-29T22:04",
-  "horas": 19,
+  "horas": 29,
   "tipo": "falla",
   "tema": "mecanica",
   "vistas": 1427.0,
@@ -256,7 +256,7 @@
  },
  "017-embrague": {
   "fecha": "2026-12-29T21:04",
-  "horas": 20,
+  "horas": 30,
   "tipo": "invento",
   "tema": "mecanica",
   "vistas": 1315.0,
@@ -271,7 +271,7 @@
  },
  "019-resortes": {
   "fecha": "2026-12-29T20:07",
-  "horas": 21,
+  "horas": 31,
   "tipo": "mito",
   "tema": "mecanica",
   "vistas": 1495.0,
@@ -286,7 +286,7 @@
  },
  "016-aceite-negro": {
   "fecha": "2026-12-29T17:33",
-  "horas": 24,
+  "horas": 33,
   "tipo": "mito",
   "tema": "mecanica",
   "vistas": 1536.0,
@@ -301,7 +301,7 @@
  },
  "022-ruidos": {
   "fecha": "2026-12-29T16:20",
-  "horas": 25,
+  "horas": 34,
   "tipo": "falla",
   "tema": "mecanica",
   "vistas": 1581.0,
@@ -316,7 +316,7 @@
  },
  "021-consejos": {
   "fecha": "2026-12-29T15:17",
-  "horas": 26,
+  "horas": 35,
   "tipo": "humor",
   "tema": "mecanica",
   "vistas": 1333.0,
@@ -331,7 +331,7 @@
  },
  "015-bencina97": {
   "fecha": "2026-12-29T14:10",
-  "horas": 27,
+  "horas": 37,
   "tipo": "mito",
   "tema": "mecanica",
   "vistas": 1586.0,
@@ -346,7 +346,7 @@
  },
  "024-gato": {
   "fecha": "2026-12-29T13:09",
-  "horas": 28,
+  "horas": 38,
   "tipo": "humor",
   "tema": "mecanica",
   "vistas": 1577.0,
@@ -361,7 +361,7 @@
  },
  "025-ventanas": {
   "fecha": "2026-12-30T14:02",
-  "horas": 3,
+  "horas": 13,
   "tipo": "dato",
   "tema": "aviones",
   "vistas": 1.0,
@@ -376,7 +376,7 @@
  },
  "027-inodoro": {
   "fecha": "2026-12-30T13:01",
-  "horas": 4,
+  "horas": 14,
   "tipo": "invento",
   "tema": "casa",
   "vistas": 1234.0,

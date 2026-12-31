@@ -1,0 +1,5 @@
+{"titulo":"SE VENDE","kit":3,"musica":0,
+"frases":["Buenas. ¿Cuánto pide por la camioneta?","No... es que... le falla el freno.","¡Ay, qué linda! ¿Me la vende?","Se le abre la puerta sola.","¡Buena! ¿Y la radio funciona?","La radio agarra una pura emisora.","Oiga... si está impecable.","¿La quiere vender... o no?","Acá te espero, hijo.","¡Súbale, que esta es la nuestra!","Suave con el freno, hijo. Suave.","Suave con el freno, mi amor."],
+"habla":["A","H","B","H","C","H","V","V","P","P","P","H"],
+"pausas":[0.35,0.75,0.3,0.7,0.3,0.8,0.5,2.8,1.6,2.0,8.6,6.6],
+"voces":{"H":"es que... le falla","A":"Cuánto pide","B":"Me la vende","C":"la radio funciona","V":"si está impecable","P":"esta es la nuestra"},"sonidos":[]}

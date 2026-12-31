@@ -68,6 +68,7 @@ def pasto(n,ancho,largo,centro=(0,0),evita=None,col='#7d9a45',alto=.14,sem=1):
     me=D.meshes.new('pasto');me.from_pydata(v,[],f);o=D.objects.new('pasto',me);C.scene.collection.objects.link(o);me.materials.append(mat(col,.7,ruido=('#c2a552',1.2,.5)));return o
 def luz(tipo,pos,rot,e,col='#ffffff',tam=1,ang=.02):
     l=D.lights.new('l',tipo);l.energy=e;l.color=hexa(col)[:3];o=D.objects.new('l',l);C.scene.collection.objects.link(o);o.location=pos;o.rotation_euler=rot
+    o.visible_camera=False
     if tipo=='SUN':l.angle=ang
     if tipo=='AREA':l.size=tam
     if tipo in('POINT','SPOT'):l.shadow_soft_size=tam
@@ -86,7 +87,7 @@ def ajusta(x=720,y=1280,m=24,luzexp=0):
 def arbol(x,y,h,cols=('#7c8a35','#a08a34','#5f7430'),sem=1,hojas=5200,ancho=1.0):
     """tronco con ramas y copa de hojas sueltas"""
     r=random.Random(sem);TR=mat('#5a3b26',.95,ruido=('#3d281b',6,.5));tubo([(x,y,-.1),(x+.08,y,h*.3),(x-.05,y+.05,h*.62)],[.2,.13,.07],TR)
-    bl=[(x+r.gauss(0,.62)*ancho,y+r.gauss(0,.62)*ancho,h*.68+r.gauss(0,.15)*h,.5+.4*r.random()) for _ in range(11)]
+    bl=[(x+max(-.95,min(.95,r.gauss(0,.62)))*ancho,y+max(-.95,min(.95,r.gauss(0,.62)))*ancho,h*.68+max(-.17,min(.17,r.gauss(0,.13)))*h,.5+.4*r.random()) for _ in range(11)]
     for b in bl[:5]:tubo([(x,y,h*.38),((x+b[0])/2,(y+b[1])/2,h*.52),b[:3]],[.07,.045,.02],TR)
     v=[];f=[];mi=[]
     for i in range(hojas):
