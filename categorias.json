@@ -194,5 +194,13 @@
  "049-tablero": [
   "falla",
   "autos"
+ ],
+ "051-se-vende": [
+  "historia-emotiva",
+  "autos"
+ ],
+ "052-salchicamion": [
+  "chistoso",
+  "animales"
  ]
 }

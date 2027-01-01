@@ -30,7 +30,9 @@ for a,n in {"Existe un conductor que ve la luz verde antes": "036-bocina",
  "MISIÓN: encontrar el dado del 10 Aparecen": "046-mision",
  "Este motor no tiene ni un pistón En vez": "047-wankel",
  "Se tragó tres motores y una pala… ¡BURRODÓZER!": "048-burro",
- "Si las luces de tu tablero fueran personas": "049-tablero"}.items():V.setdefault(lim(a),n)
+ "Si las luces de tu tablero fueran personas": "049-tablero",
+ "A todos les inventaba una falla. Hasta que": "051-se-vende",
+ "SALCHICAMIÓN 🌭🚛 Todo partió porque no le andaban": "052-salchicamion"}.items():V.setdefault(lim(a),n)
 CAT=json.load(open('categorias.json'));N=lambda x:float(x) if x not in(None,'','None') else None
 VIEJOS=[]
 for r in D['rows']:
