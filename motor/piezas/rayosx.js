@@ -4,7 +4,7 @@
 window.RayosX=(E,g,{color='#7fe0ff',eje='y',fondo=.07,grosor=.011}={})=>{const{T,S}=E,U={rxp:{value:new T.Vector4(0,1,0,-1e5)},rxc:{value:new T.Color(color)},rxf:{value:fondo}},plT=new T.Plane(),plA=new T.Plane(),n=new T.Vector3(eje.endsWith('x')?1:0,eje.endsWith('y')?1:0,eje.endsWith('z')?1:0).multiplyScalar(eje[0]==='-'?-1:1);
  const L=[],ya=new Map(),ar=new T.MeshBasicMaterial({color,transparent:true,opacity:.85,depthWrite:false,clippingPlanes:[plA]}),geo=new T.CylinderGeometry(1,1,1,5,1,true),A=[];
  const O=[];// letreros y vidrios: no se vuelven rayos X, se apagan cuando pasa el barrido
- g.traverse(o=>{if(!o.isMesh||o.isInstancedMesh)return;(o.userData.sinTinta||o.material.transparent?O:L).push(o)});
+ g.traverse(o=>{if(!o.isMesh||o.isInstancedMesh)return;(o.userData.sinTinta||o.material.transparent||o.material.isMeshBasicMaterial?O:L).push(o)});
  for(const o of L){if(!ya.has(o.material)){const k=o.material.clone();k.userData={...o.material.userData};k.onBeforeCompile=s=>{Object.assign(s.uniforms,U);s.vertexShader='varying vec3 rxw;\n'+s.vertexShader.replace('#include <project_vertex>','#include <project_vertex>\nrxw=(modelMatrix*vec4(transformed,1.)).xyz;');
    s.fragmentShader='varying vec3 rxw;uniform vec4 rxp;uniform vec3 rxc;uniform float rxf;\n'+s.fragmentShader.replace('#include <dithering_fragment>',`#include <dithering_fragment>
 {float q=dot(rxp.xyz,rxw)+rxp.w;float fr=pow(1.-abs(dot(normalize(normal),normalize(vViewPosition))),2.6);if(q>0.)gl_FragColor=vec4(mix(rxc,vec3(1.),fr*.5),rxf+.5*fr);float ln=smoothstep(.07,0.,abs(q));gl_FragColor=mix(gl_FragColor,vec4(rxc*1.2+1.1,1.),ln);}`)};k.customProgramCacheKey=()=>'rayosx';ya.set(o.material,k)}

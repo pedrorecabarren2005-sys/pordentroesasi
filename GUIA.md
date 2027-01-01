@@ -48,7 +48,7 @@ Viene de los reels que mandó Pedro (cambio de marcha F1 DhnCCpHz1Sj y las seis 
 ## Portadas
 Hacer una portada por video en `marca/marca.js` (título grande de 2 a 4 palabras, un dibujo, etiqueta roja) y generarla con `python3 marca/hacer.py`. En Metricool va como `videoThumbnailUrl`; TikTok personal la ignora.
 - Gancho: los primeros 2 segundos deciden. Partir con algo raro o sorprendente y con texto grande y movimiento desde el cuadro 0. No repetir el mismo inicio entre videos.
-- Los temas que interesan se explican a fondo: primero el porqué (con un ejemplo cotidiano), después cada pieza. Puede durar más de un minuto.
+- Los temas que interesan se explican a fondo: primero el porqué (con un ejemplo cotidiano), después cada pieza.
 
 ## Qué funciona (vidIQ, 28 dic 2026, Reels y TikTok en español)
 Referentes: @beltrix.ai (lavadora 5,9M; frenos 4,6M), @construyelowey (lubricación 6,1M), @aprende.ingenieria (llave dinamométrica 3,6M). Se estudian, no se copian: guion, dibujos y ejemplos propios.
@@ -214,6 +214,14 @@ Reemplaza a `cara` + `torso` + `brazo` en los videos nuevos; los viejos siguen i
 
 ## Piezas 3D y fondos: lista completa. Se cargan con /*piezas*/
 - **`RX=RayosX(E,grupo,{eje:'y'}); RX.pon(k)`** (k de 0 a 1): un barrido de luz deja la carcasa de vidrio y se ve la máquina trabajando adentro. Sirve para cualquier máquina o auto. En `grupo` va solo la carcasa, nunca lo de adentro. Moverlo antes de `pon`. Durar 0,8 a 1 s, con sonido `subida`.
+- **`A=AutoEntero(E,{color})`** el auto por dentro, entero y conectado: motor atravesado, caja de 5 marchas con dientes que calzan, diferencial, palieres, escape, estanque, radiador, frenos, dirección y suspensión. Para mostrar **dónde va** cada pieza en cualquier video de fallas. Ejemplo: videos/_ejemplos/auto_entero.js (y su .escenas.js con etiquetas que siguen a la pieza).
+  - `A.pon({t,rueda,marcha:1..5,dir,pisa,flujo})`: todo se calcula desde el giro de la rueda. `flujo:1` hace correr gotas por los tubos.
+  - `A.rx.pon(k)` carrocería, `A.rxRuedas.pon(k)` ruedas, `A.rxCaja.pon(k)` caja de cambios.
+  - **`A.sistema('frenos',k)`**: ese sistema con su color y el resto gris. Uno a la vez; es lo que hace que se entienda en el teléfono. Nombres: motor caja traccion escape combustible frio aire frenos direccion suspension electrico chasis.
+  - `A.enPantalla('motor')` da el punto para la etiqueta. De cerca, esconder lo que tapa (`A.auto.carro.visible=false`, `A.G.electrico.visible=false`) y usar `E.post.uniforms.g.value` más bajo de lejos, para que la tinta no ensucie.
+  - La pared de `MU.taller()` está en z=-4: la cámara no puede pasar de z=-3,4.
+  - Es un auto tipo: no decir "en tu auto el catalizador va aquí", cambia según el modelo.
+- `python3 motor/ayuda/choques3d.py carpeta t1 t2`: dice qué piezas de AutoEntero se atraviesan (la escena debe dejar `window.AE=A`). Salen también las uniones normales; mirar las que no corresponden.
 - **`LV=Lavadora(E)`** carga frontal entera: `LV.pon({t,ang,centri,desb,agua,calor,puerta,giroC,patas})`, `LV.rx.pon(k)`, `LV.corte(true)` (mirarla desde +X). La ropa sube y cae al lavar, y se pega a la pared al centrifugar; con `desb:1` se junta a un lado y la cuba baila con sus resortes, amortiguadores y mangueras. Al pasar de lavar a centrifugar, dar `giroC` para que la ropa no salte. Lista para "si tu lavadora camina sola". Ejemplo: videos/_ejemplos/lavadora.js.
 - `M4=Motor4(E); M4.gira(ang)`: motor de 4 cilindros armado desde cero, orden 1-3-4-2, árbol de levas a mitad de vueltas. Usar para sincronización, válvulas, compresión y bujías.
 - `L=Limpia(E); L.gira(ang)`: limpiaparabrisas completo (tornillo sin fin, corona, manivela, varillas), barrido de 101 grados.
@@ -291,7 +299,11 @@ Qué hacer en cada video nuevo:
 - El mismo objeto acompaña todo el video y vuelve al final.
 - El sujeto ocupa del 35 al 60 % del ancho, centrado, y nada importante bajo y=1500.
 
-## Método de los que explican máquinas en 3D (leído el 30 dic 2026, no visto cuadro a cuadro)
+## Método de los que explican máquinas en 3D (leído el 30 dic 2026 y el 1 ene 2027, no visto cuadro a cuadro)
+- **Muchas capas transparentes confunden** (Li y otros, 2007, "Interactive Cutaway Illustrations"): mejor una sola capa de vidrio, sacar lo que tapa, color fuerte en lo que importa y lo demás apagado. De ahí salió `A.sistema`. El vidrio gusta más al público que el despiece, aunque muestra menos (khulsey.com).
+- Jared Owen (podcast TubeTalk, jun 2026): unas 200 horas por video y temas que no pasan de moda ("cómo funciona por dentro"), no modas.
+- Inside Machines (blenderartists.org, dic 2026): corte de una máquina cotidiana y cierre con vista desarmada, con etiquetas.
+- Enviar: Mosseri dice que los envíos por persona alcanzada son lo que más se relaciona con el alcance, "en mi experiencia" (socialmediatoday.com, 2024): es opinión, no dato. Pedirlo por situación ("mándaselo al que...") y no por cantidad (influencermarketinghub.com, también opinión). No se encontró una cifra confiable de cuánto es normal.
 - Zack D Films, "How Stitches Work" (253 M en 31 s, cifra que da el análisis): la aguja ya está en la piel en el primer cuadro y el video termina apenas responde la pregunta. Nada de despedida larga. Es la lectura de un analista, no una medición.
 - Jared Owen: primero anima y después calza la voz; muestra la animación gris a la familia antes de dibujar en serio.
 - Lucas Beissel (arma por dentro, estilo Matt Rittman): cada pieza tiene un número que la pasa de normal a resaltada o transparente. De ahí salió `RayosX`.
@@ -311,6 +323,7 @@ Pedro: "la idea es que tú mismo te des cuenta que pega y que no y con eso hacer
 7. Anotar aquí abajo, en una línea con fecha, qué se aprendió y qué se cambió.
 
 ### Bitácora
+- 1 ene 2027 (investigación, 03:46, 49 reels por Metricool): igual que la medición de la 01:30. Inicio sano (salta 16 a 40 %), comentarios casi 0 y compartir flojo. Fallas y mitos siguen siendo lo más guardado, así que hoy se hizo el auto entero por dentro, que sirve para todos ellos. Que eso suba compartidos no está probado.
 - 1 ene 2027 (01:30, 49 reels por Metricool, que volvió a andar, más 051 por vidIQ; la tanda del 30 en la noche ya cumplió 24 h): sigue la prueba, no se hizo ni programó nada. **Lo nuevo: 037 playa saltó a 17 compartidos con 1.271 personas (13 por mil), el más compartido del canal; le siguen RETRO 13 y check 12.** Los tres hablan de alguien que uno conoce o de algo que le pasa al auto de uno. Lo más guardado no cambió: escáner 18, ruidos 16, excavadora 14, check 13. Notas: mitos 146 (5), fallas 131 (5), datos 124 (7), inventos 106 (9), humor 101 (9), cuentos con varias voces 89 (4). Las vistas siguen sin distinguir (mediana 1.521). Más flojos: tablero 47, tostadora 50, misión 52, consejos 52. 051 "Se vende" con 6 h: 1.459 vistas, 72 me gusta, 4 guardados y 1 compartido; es pista. Propuesta para la comparación del 2 en la noche (no aplicada): repetir "te pasa a ti" con amigo reconocible (037) y fallas o mitos guardables. Ojo: 037 es uno solo, y Pedro tiene los chistosos en pausa.
 - 1 ene 2027, TikTok (20 videos): 8 siguen en 0 vistas exactas (excavadora, presión, aire, RETRO, turbo, caja, vecino, amigo) y check tiene 1. Los 3 del 31 sí salieron (118 a 186). Arriba: ventanas 821, Maykol BM 733 (7 compartidos), bencina 97 546. Causa desconocida; no se volvió a subir ninguno.
 - 31 dic 2026 (investigación, 04:00): Metricool sigue congelado (23 reels con números viejos), así que vale la medición de la 01:30. Punto débil: compartir (0 a 0,9 %) y comentar. Por eso hoy se trabajó en personajes que reaccionan, que es lo que piden los cuentos y los "te pasa a ti". Todavía no está probado que eso suba los compartidos: medirlo cuando se use.

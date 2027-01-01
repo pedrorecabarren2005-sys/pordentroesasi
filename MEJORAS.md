@@ -25,6 +25,10 @@ La tarea diaria de investigación (3 horas) lee esto primero, hace lo de "Pendie
   (Los que no aparezcan en la lista quedaron sin dibujar o sin revisar: terminarlos y programarlos a esa hora.)
   (Mirar `vidiq_social_post_list` con estado scheduled: esa lista manda.)
 
+- 1 ene 2027 (3D): `AutoEntero` (motor/piezas/autoentero.js), el auto completo por dentro, con rayos X y un sistema resaltado a la vez. Ayuda nueva `choques3d.py`; encontró 5 choques que no se veían y quedaron corregidos. De paso, `AutoMK` tenía focos, parchoques y patente escondidos dentro del cuerpo: ahora se ven (los videos ya publicados no cambian). `RayosX` ahora apaga luces y letreros al pasar. 029, 031 y la lavadora se dibujan igual que antes.
+  - Confirmado: caja a un lado, en línea con el cigüeñal (whichcar.com.au); motor delante del eje (club.autodoc.co.uk); junta exterior de bolas e interior trípode que se alarga (aa1car.com); catalizador muy cerca del motor en tracción delantera, silenciador atrás (engineerfix.com, au.haynes.com); estanque bajo el asiento trasero y delante del eje (engineerfix.com).
+  - NO confirmado, criterio mío: palieres de largo distinto, caja al lado del conductor, relaciones de marcha, escape saliendo hacia la cabina, lugar de batería y filtro. No decirlo en un video sin verificar.
+
 ## TikTok (Pedro aceptó el 29 dic 2026: público, con comentarios, reglas de música)
 - Cada video nuevo va a los DOS: Instagram y TikTok, a la misma hora, en la misma publicación de vidIQ. Destino TikTok: platformAccountId `_000J8_n0chxJPiHRYesZ1oN1GTvzGGhbo-Q`, privacyLevel PUBLIC_TO_EVERYONE, allowComment true, musicUsageConfirmed true, isAiGenerated true.
 - Si más adelante él cambia algo de esto, manda lo último que diga.
@@ -43,10 +47,10 @@ Quedan unos 14.900 créditos de ElevenLabs hasta el 28 de enero: como máximo 50
 - Sonidos reales: falta que Pedro diga si están bien de volumen.
 
 ## Pendiente
-(Alternar: 30 dic fue 3D, 31 dic fue 2D, 1 ene toca 3D.)
+(Alternar: 31 dic fue 2D, 1 ene fue 3D, 2 ene toca 2D. Pieza mecánica de la semana: hecha el 1 ene.)
 1. (medido, no insistir) Velocidad del 3D: 0,9 a 1 s por cuadro. El acabado final se lleva dos tercios; las mallas casi nada. SS 1,1 en vez de 1,35 ahorra solo 13 % y empeora las líneas; sin sombra 8 %; sin desenfoque 12 %. La única forma de ir más rápido es dibujar menos segundos y no poner dos videos a la vez. `motor/ayuda/perfil3d.py` mide.
-2. **(3D siguiente, 1 ene)** RayosX sobre el auto entero, para mostrar dónde va cada pieza.
-3. (2D siguiente) Actor2D: que camine y corra con peso, vista de perfil o tres cuartos, y objetos en la mano (celular, llave). Después, sentado en el auto.
+2. (3D siguiente) AutoEntero: asientos y tablero, correa de accesorios con alternador y compresor del aire, y una falla por sistema (fuga, pastilla gastada, catalizador tapado) con humo o goteo.
+3. **(2D siguiente, 2 ene)** Actor2D: que camine y corra con peso, vista de perfil o tres cuartos, y objetos en la mano (celular, llave). Después, sentado en el auto.
 4. Sombra y brillo de contacto donde la ropa toca el agua de la Lavadora; hoy el agua es una placa simple.
 5. Modelar: calefont, refrigerador cortado, turbo cortado.
 6. Bajar explosiones y humo dibujados (cgheven.com: 118 gratis CC0 sin cuenta, pero casi nada de humo ni explosión de dibujo).
@@ -54,6 +58,7 @@ Quedan unos 14.900 créditos de ElevenLabs hasta el 28 de enero: como máximo 50
 8. Seguir qué publican: fisicaescondida (chistoso con dato), beltrix.ai (inventos), todoyaentendi, animadosiaco, camiloclip_, explicado3d (portugués).
 
 ## Descartado
+- 1 ene 2027: mostrar la caja de cambios con el auto cerrado alrededor (las líneas de luz de la carrocería tapan todo de cerca): se esconde la carrocería en los acercamientos. No se bajaron modelos ni sonidos nuevos: hoy no hacían falta.
 - 31 dic 2026: "Pop sounds" de OpenGameArt (es CC-BY 3.0, obliga a nombrar al autor en cada video). No se bajó ningún sonido nuevo: el pack "100 CC0 SFX" ya está en el motor.
 - saturaai.com y brainrotshorts.com como fuentes: venden su herramienta y no traen mediciones.
 - Descargar modelos con cuenta o pago. vidIQ para mirar videos: sin créditos hasta el 29 ene 2027.
