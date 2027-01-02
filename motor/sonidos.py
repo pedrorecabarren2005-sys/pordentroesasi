@@ -96,7 +96,7 @@ for s in S[1:-1]:put(whoosh(),s-.3,.14 if G.get('habla') else .5) # en los cuent
 for q in G.get('sonidos',[]):
     k,s=q[0],q[1]
     if k=='motor':put(motor(S[s+1]-S[s]+(.1 if s else 0)),max(0,S[s]-.15),.09);continue
-    t=D['scenes'][s]['b']-G['huecos'][str(s)] if q[2]=='@hueco' else at(s,q[2],q[3] if len(q)>3 else 0);d=q[4] if len(q)>4 else 1.5
+    t=q[3] if q[2]=='@seg' else D['scenes'][s]['b']-G['huecos'][str(s)] if q[2]=='@hueco' else at(s,q[2],q[3] if len(q)>3 else 0);d=q[4] if len(q)>4 else 1.5
     t+=q[6] if len(q)>6 else 0
     if k=='pop':put(pop(),t,.28)
     elif k=='golpe':put(golpe(),t,.8)
@@ -125,6 +125,9 @@ for q in G.get('sonidos',[]):
     elif k=='miau':x,q2=sf.read('motor/efectos/miau.wav');x=x if x.ndim==1 else x.mean(1);x=resample_poly(x,SR,q2);x/=abs(x).max();put(x,t,.62)
     elif os.path.exists(f'{EF}/{k}.ogg'):x,_=sf.read(f'{EF}/{k}.ogg');put(x,t-(len(x) if k in('subida','redoble') else np.argmax(abs(x)>.3*abs(x).max()))/SR,(q[5] if len(q)>5 else 1)*.8)
     else:sys.exit('sonido desconocido: '+k)
+# pasos de Actor2D (los escribe render.py carpeta pasos): [segundo,'camina'|'corre','paso'|'pasto',volumen]
+for i,(t,m,su,vo) in enumerate(G.get('pasos',[])):
+    x,_=sf.read(f'{EF}/{su}_{i%4+1}.ogg');x=x/(abs(x).max()+1e-9);put(x,t-np.argmax(abs(x)>.3)/SR,vo*(.34 if m=='corre' else .2)*(1 if i%2 else .88))
 def musica(bpm=94):
     # base suave propia: acordes, bajo, bombo y platillo
     z=np.zeros(N+SR*3);b=60/bpm;A=[[57,60,64,67],[53,57,60,64],[60,64,67,71],[55,59,62,65]];hz=lambda m:440*2**((m-69)/12);G2=np.random.default_rng(7)

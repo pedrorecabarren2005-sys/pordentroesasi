@@ -179,11 +179,22 @@ Reglas: el objeto o animal tiene cara y reacciona (mucha risa está en la reacci
 Reemplaza a `cara` + `torso` + `brazo` en los videos nuevos; los viejos siguen igual. Ejemplo: videos/_ejemplos/actor2d.js.
 - `const ana=Actor2D({peinado:'cola',polera:'#ff7a45'})` y en la escena `ana.dibuja(t,[[0,'calma'],[1.2,'susto'],[2.6,'risa']],{x:540,y:1500,s:1})`. `y` es el suelo; mide unos 800 px con s=1 y necesita unos 150 px libres arriba para el salto y el pelo.
 - **El golpe del gesto cae justo en su segundo**: poner ahí `at(...)` y el sonido. La preparación (se agacha y cierra los ojos) parte 0,3 s antes. Dejar 1 s o más entre gestos fuertes.
-- 14 gestos: calma, susto, miedo, risa, enojo, pena, orgullo, duda, piensa, apunta, celebra, cansado, plancha (mano en la cara), pillo. Se retocan con un tercer valor: `[4,'apunta',{gx:.6,px:.8}]` (gx gira la cara, px mueve la mirada, e:0..1 fuerza del salto).
+- 16 gestos: celu (mira el celular), llama (celular al oído), calma, susto, miedo, risa, enojo, pena, orgullo, duda, piensa, apunta, celebra, cansado, plancha (mano en la cara), pillo. Se retocan con un tercer valor: `[4,'apunta',{gx:.6,px:.8}]` (gx gira la cara, px mueve la mirada, e:0..1 fuerza del salto).
 - Peinados: corto, cola, melena, pelado, gorro. `lentes:1`: en los sustos se le caen y se ven los ojos, así el Maykol 2D puede actuar.
 - `habla:habla(t)` mueve la boca, `mira:[-1..1,-1..1]` dirige ojos y cara. Devuelve `manos` y `cabeza` en pantalla, para poner un objeto en la mano.
 - Dos personajes: `semilla` distinta en cada uno, y la reacción 0,1 a 0,2 s después de lo que la provoca.
-- Todavía no camina ni se ve de perfil: si se cambia `x`, se desliza.
+- **Camina y corre (2 ene 2027):** en vez de `x`, `va:[[0,200],[1,200],[3,700],[4.2,-100,'corre']]` (segundo, x). Los pies se clavan en el suelo, gira solo, se agacha antes de partir, se echa atrás al frenar y levanta polvo al correr. Ejemplo: videos/_ejemplos/caminar2d.js.
+  - Ritmo natural con s=1: caminar 250 a 350 px por segundo, correr 900 a 1.200. Dejar 0,3 s quieto antes de devolverse; si no, la pierna se estira de más.
+  - `lado:-1` o `lado:1` lo deja en tres cuartos estando quieto: usarlo para dos que conversan. No hay perfil completo ni espalda.
+  - `cosa:'celular'|'llave'|'llaves'|'caja'|'bolsa'` en la mano que mira a la cámara (`{d:1,tipo:...}` para elegir mano, o una función propia).
+  - Cámara que lo sigue: `X=Actor2D.sigue(va,t,s)-540; patio(X/1.2,1500); c.translate(-X,0)`.
+  - Sonido de pasos: `window.PASOS=[[va,s,'paso'|'pasto',volumen]]`, y `python3 motor/render.py carpeta pasos` ANTES de sonidos.py. En `sonidos` ahora también se puede poner un segundo exacto: `["bien",0,"@seg",7.45,.5,.5]`.
+
+## Cómo camina y corre un personaje (2 ene 2027)
+- Caminar: 12 cuadros por paso a 24 por segundo (lento 14 a 18, rápido 8 a 10). Contacto, abajo (justo después), paso, arriba. Talón, planta, y la punta es lo último que se levanta (blog.animschool.edu, cursa.app).
+- Correr: 8 a 12 cuadros por paso según cursa.app; Adobe habla de 8 dibujos por ciclo. Uso 6 a 7 porque en dibujo animado se ve con más apuro: criterio mío. Siempre uno o dos cuadros con los dos pies en el aire, codos doblados (estirados parece marcha), todo el cuerpo inclinado y no solo la cintura.
+- Brazo contrario a la pierna, y la mano llega un poco después. El pie resbala cuando el cuerpo avanza distinto que el paso: por eso aquí se calcula desde las pisadas.
+- Ninguna fuente da grados de inclinación ni cuánto sube la cadera: esos números son míos, a ojo.
 
 ## Cómo reacciona un personaje (31 dic 2026)
 - Orden del susto: quieto → preparación al revés (cabeza abajo, hombros arriba, ojos cerrados) → golpe (todo estirado, ojos abiertos) → asentarse en una versión más suave. A 24 cuadros: 4 + 7 + 7; versión de dibujo animado clásico: 6 de preparación y 1 de golpe. El golpe va recto, sin suavizar; lo otro sí (schoolofmotion.com/blog/how-to-animate-character-takes).
@@ -312,6 +323,18 @@ Qué hacer en cada video nuevo:
 - El largo por sí solo casi no cambia las vistas (176 mil TikToks de más de mil me gusta, datos de Revid, que vende una herramienta).
 Fuentes: danielrusnok.substack.com/p/how-a-faceless-channel-engineered, blendernation.com/2018/11/19/meet-the-artist-jared-owen, 80.lv (KelTec PLR-16 y Mechanical Animation), alici.ai/formulas/creators/scroll-engineer, xo3d.co.uk, revid.ai/blog/the-anatomy-of-a-viral-short-2026.
 
+## Ritmo de cortes medido en 4 canales animados (leído el 2 ene 2027, no visto cuadro a cuadro)
+| Canal | Largo típico | Segundos por plano | Palabras por minuto | Inicio más usado |
+|---|---|---|---|---|
+| Zack D. Films (3D) | 35 s | 2,5 | 168 | historia ya empezada |
+| Low Poly Shorts (3D) | 44 s | 2,45 | 213 | imagen rara |
+| The Infographics Show (2D) | 34 s | 3 | 205 | tema prohibido o choque |
+| Kurzgesagt (2D) | 71 s | 3,5 | 159 | pregunta |
+- Primer plano de 1,7 a 2,45 s. El 2D aguanta planos más largos que el 3D, siempre que algo se mueva adentro. El texto en pantalla cambia unas 40 a 55 veces por minuto en los de 3D y 11 a 14 en los de 2D.
+- Son 8 videos por canal, medidos por reelpantry.com, que vende una herramienta: pista, no regla. Nadie publica compartidos.
+- Kurzgesagt: una docena de versiones del guion para sacar lo que sobra, una comparación visual por escena, y la voz manda los tiempos del dibujo (kurzgesagt.org/youtube).
+- Cámara, luz y sonido: ninguna de estas páginas los mide.
+
 ## Aprender solo: medir y repetir lo que pega (Pedro, 29 dic 2026)
 Pedro: "la idea es que tú mismo te des cuenta que pega y que no y con eso hacer más vídeos de lo mismo".
 1. Cada noche, pedir a Metricool (blogId 9379034) los campos IGRE02,03,23,11,10,07,12,21,24,27,28,30,29 de los últimos 30 días, con resultado a archivo, y correr `python3 motor/ayuda/mide.py archivo.json`. Guarda resultados.json y muestra el ranking. Los reels salen ahí aunque se publiquen por vidIQ.
@@ -323,6 +346,7 @@ Pedro: "la idea es que tú mismo te des cuenta que pega y que no y con eso hacer
 7. Anotar aquí abajo, en una línea con fecha, qué se aprendió y qué se cambió.
 
 ### Bitácora
+- 2 ene 2027 (investigación, 03:50, 50 reels por Metricool): igual que la medición de la 01:30, sin cambios de rumbo. Inicio sano (salta 16 a 40 %); flojo compartir (mediana 1 por video) y comentar. El Salchicamión sigue con 55 compartidos. Los más compartidos tienen un personaje o una persona reconocible, así que se trabajó en que los personajes 2D caminen, corran y lleven cosas. Que eso suba los compartidos no está probado: medirlo cuando se use.
 - 2 ene 2027 (01:30, 50 reels por Metricool, más 052 por vidIQ porque todavía no salía ahí): sigue la prueba hasta la comparación de esta noche, así que no se hizo ni programó nada. **Se despegó el SALCHICAMIÓN (052): con 12 h lleva 4.047 vistas (mediana de la cuenta 1.539), 220 me gusta, 15 guardados y 55 compartidos; el segundo más compartido, 037 playa, tiene 17.** También es el más compartido de TikTok (10 con 271 vistas). Es un solo video, con menos de 24 h: pista fuerte, no conclusión. Ojo: cambió todo a la vez (animal + máquina con palabra inventada, Blender "de película", dos voces), no se sabe cuál de esas cosas pesa; 048 burrodózer usó animal + palabra inventada y quedó en 105. Su inicio es de los flojos (salta 37 %): no ganó por el gancho. El resto casi no se movió desde ayer. Notas: mitos 146 (5), fallas 131 (5), datos 123 (7), inventos 106 (9), humor 100 (9), cuentos con varias voces 88 (4). Comentarios: 5 en los 51 reels. Propuesta para la comparación (no aplicada, los chistosos siguen en pausa hasta que Pedro elija): 1 de la familia del Salchicamión, y fallas o mitos en lista guardable.
 - 2 ene 2027, TikTok (25 videos): siguen en 0 vistas exactas 7 (excavadora, presión, aire, RETRO, turbo, caja, vecino) más amigo, y check en 1; todo lo publicado desde el 31 sí salió (68 a 271). Arriba: ventanas 822, Maykol BM 743 (7 compartidos), bencina 97 660. Ninguna publicación fallida; quedan 15 agendadas hasta el 6 de enero.
 - 1 ene 2027 (investigación, 03:46, 49 reels por Metricool): igual que la medición de la 01:30. Inicio sano (salta 16 a 40 %), comentarios casi 0 y compartir flojo. Fallas y mitos siguen siendo lo más guardado, así que hoy se hizo el auto entero por dentro, que sirve para todos ellos. Que eso suba compartidos no está probado.

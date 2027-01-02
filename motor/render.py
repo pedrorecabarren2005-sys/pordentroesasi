@@ -1,5 +1,6 @@
 """python3 motor/render.py videos/NNN-nombre                 -> video.mp4 completo
-python3 motor/render.py videos/NNN-nombre cuadros 1.5 8 ... -> imágenes de prueba en /tmp/cuadros y hoja.jpg"""
+python3 motor/render.py videos/NNN-nombre cuadros 1.5 8 ... -> imágenes de prueba en /tmp/cuadros y hoja.jpg
+python3 motor/render.py videos/NNN-nombre pasos          -> anota en guion.json los pasos de Actor2D (correr antes de sonidos.py)"""
 import sys,os,json,base64,subprocess,shutil
 from playwright.sync_api import sync_playwright
 M=os.path.dirname(os.path.abspath(__file__));C=sys.argv[1].rstrip('/');D3=os.path.exists(C+'/escena3d.js')
@@ -44,6 +45,10 @@ if len(sys.argv)>2 and sys.argv[2]=='gancho':
         g=pagina(p);os.makedirs('/tmp/gan',exist_ok=True);n=os.path.basename(C)[:3]
         for i,u in enumerate([0,.35,.75,G0['d']-.18]):open(f'/tmp/gan/{n}_{i}.jpg','wb').write(base64.b64decode(g.evaluate('([u,G])=>shotG(u,G)',[u,G0])))
     subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-i',f'/tmp/gan/{n}_%d.jpg','-vf','scale=300:-1,tile=4x1','-frames:v','1',f'/tmp/gan/h_{n}.jpg'],check=True)
+elif len(sys.argv)>2 and sys.argv[2]=='pasos':
+    # window.PASOS=[[va,s,'paso'|'pasto',volumen],...] en escenas.js -> guion.json "pasos", que sonidos.py mezcla
+    with sync_playwright() as p:L=pagina(p).evaluate("(window.PASOS||[]).flatMap(([va,s,su,v])=>Actor2D.pasos(va,s||1).map(q=>[+q[0].toFixed(3),q[2],su||'paso',v==null?1:v])).sort((a,b)=>a[0]-b[0])")
+    q=json.load(open(C+'/guion.json'));q['pasos']=L;json.dump(q,open(C+'/guion.json','w'),ensure_ascii=False,indent=1);print(len(L),'pasos')
 elif len(sys.argv)>2 and sys.argv[2]=='tramog':tramo(0,int(round(G0['d']*30)),sys.argv[3],G0)
 elif len(sys.argv)>2 and sys.argv[2]=='cuadros':
     shutil.rmtree('/tmp/cuadros',ignore_errors=True);os.makedirs('/tmp/cuadros')
